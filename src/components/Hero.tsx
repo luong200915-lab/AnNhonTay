@@ -107,7 +107,7 @@ export const Hero: React.FC<HeroProps> = ({
         
         <div className="absolute inset-0 w-full h-full">
           <video className="w-full h-full object-cover opacity-80" autoPlay muted loop playsInline>
-            <source src="/CuChi/assets/aistudio/hero-background.mp4" type="video/mp4" />
+            <source src="/annhontay/assets/aistudio/hero-background.mp4" type="video/mp4" />
           </video>
           <div className="absolute inset-0 bg-gradient-to-b from-[#243D2B]/90 via-[#243D2B]/30 to-[#F2E8D5]"></div>
         </div>
@@ -136,35 +136,102 @@ export const Hero: React.FC<HeroProps> = ({
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center mb-12">
             <div className="lg:col-start-3 lg:col-span-8 space-y-6">
               <p className="anim-desc font-body text-base md:text-lg text-white/95 leading-relaxed text-center drop-shadow-md">
-                Nằm ở cửa ngõ Tây Bắc Thành phố Hồ Chí Minh, An Nhơn Tây là bản trường
-                ca bất tử của lòng dũng cảm với mạng lưới địa đạo dài hơn 250km
-                xuyên lòng đất, đền tưởng niệm linh thiêng bên bờ sông Sài Gòn,
-                làng nghề bánh tráng trăm năm và những vườn cây trái trĩu ngọt phù
-                sa.
+                Xã An Nhơn Tây được chính thức hình thành trên cơ sở sáp nhập các đơn vị hành chính trước đây bao gồm Xã Phú Mỹ Hưng, Xã An Phú, Xã An Nhơn Tây. Nằm ở phía Tây Bắc của Thành phố Hồ Chí Minh, cách phường{' '}
+                <a
+                  href="https://vi.wikipedia.org/wiki/B%C3%ACnh_D%C6%B0%C6%A1ng_(ph%C6%B0%E1%BB%9Dng)"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-[#D9A85B] hover:text-[#FAF6ED] underline underline-offset-4 decoration-[#D9A85B]/60 transition-colors font-medium"
+                >
+                  Bình Dương
+                </a>{' '}
+                khoảng 37 km về phía Tây và cách phường{' '}
+                <a
+                  href="https://vi.wikipedia.org/wiki/S%C3%A0i_G%C3%B2n_(ph%C6%B0%E1%BB%9Dng)"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-[#D9A85B] hover:text-[#FAF6ED] underline underline-offset-4 decoration-[#D9A85B]/60 transition-colors font-medium"
+                >
+                  Sài Gòn
+                </a>{' '}
+                khoảng 47 km về phía Bắc, thuộc khu vực{' '}
+                <a
+                  href="https://vi.wikipedia.org/wiki/C%E1%BB%A7_Chi_(huy%E1%BB%87n)"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-[#D9A85B] hover:text-[#FAF6ED] underline underline-offset-4 decoration-[#D9A85B]/60 transition-colors font-medium"
+                >
+                  Củ Chi
+                </a>{' '}
+                trước đây. Sau khi sáp nhập địa giới hành chính, địa bàn hiện sở hữu diện tích tự nhiên rộng khoảng 77.7 km² với mật độ dân cư đạt mức 526 người/km².
               </p>
             </div>
           </div>
 
-          <div className="anim-stats pt-6 border-t border-white/30 grid grid-cols-2 md:grid-cols-4 gap-4 mb-12 bg-white/10 backdrop-blur-md rounded-xl p-5 shadow-lg">
-            <div className="border-l-2 border-[#C76B45] pl-3">
-              <div className="text-xs font-mono text-white/90 uppercase">Chiều dài địa đạo</div>
-              <div className="font-heading text-3xl md:text-4xl text-white mt-0.5">&gt; 250 KM</div>
-              <div className="text-[11px] text-white/80">3 tầng ngầm kiên cố</div>
-            </div>
-            <div className="border-l-2 border-[#617A50] pl-3">
-              <div className="text-xs font-mono text-white/90 uppercase">Ghi danh Đền Bến Dược</div>
-              <div className="font-heading text-3xl md:text-4xl text-white mt-0.5">44.752</div>
-              <div className="text-[11px] text-white/80">Anh hùng Liệt sĩ</div>
-            </div>
-            <div className="border-l-2 border-[#C76B45] pl-3">
-              <div className="text-xs font-mono text-white/90 uppercase">Diện tích tự nhiên</div>
-              <div className="font-heading text-3xl md:text-4xl text-white mt-0.5">434,77 KM²</div>
-              <div className="text-[11px] text-white/80">20 xã và 1 thị trấn</div>
-            </div>
-            <div className="border-l-2 border-[#617A50] pl-3">
-              <div className="text-xs font-mono text-white/90 uppercase">Danh hiệu cao quý</div>
-              <div className="font-heading text-2xl md:text-3xl text-white mt-0.5">ĐẤT THÉP</div>
-              <div className="text-[11px] text-white/80">Trao tặng ngày 17/9/1967</div>
+          {/* KHỐI THỐNG KÊ HERO BANNER - GLASSMORPHISM 4 CỘT CĂN GIỮA */}
+          <div className="anim-stats w-full max-w-6xl mx-auto mb-14 bg-[#243D2B]/45 hover:bg-[#243D2B]/55 backdrop-blur-md border border-white/20 rounded-2xl p-5 sm:p-6 lg:p-7 shadow-2xl transition-all duration-300">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-0 lg:divide-x lg:divide-white/20">
+              
+              {/* CỘT 1 – VÙNG ĐẤT LỊCH SỬ */}
+              <div className="flex flex-col justify-between text-center lg:px-4 space-y-1.5">
+                <div>
+                  <span className="text-[11px] sm:text-xs font-mono uppercase tracking-wider text-[#D9A85B] font-bold block whitespace-nowrap">
+                    VÙNG ĐẤT AN NHƠN TÂY
+                  </span>
+                  <div className="font-heading text-lg sm:text-xl lg:text-[18px] xl:text-xl font-extrabold text-white tracking-wide uppercase mt-1 drop-shadow-md whitespace-nowrap">
+                    ANH HÙNG
+                  </div>
+                </div>
+                <p className="text-xs text-[#FAF6ED]/80 font-body leading-relaxed pt-1">
+                  Vùng đất giàu truyền thống cách mạng.
+                </p>
+              </div>
+
+              {/* CỘT 2 – DI TÍCH LỊCH SỬ */}
+              <div className="flex flex-col justify-between text-center lg:px-4 space-y-1.5">
+                <div>
+                  <span className="text-[11px] sm:text-xs font-mono uppercase tracking-wider text-[#D9A85B] font-bold block whitespace-nowrap">
+                    DI TÍCH LỊCH SỬ
+                  </span>
+                  <div className="font-heading text-lg sm:text-xl lg:text-[18px] xl:text-xl font-extrabold text-white tracking-wide uppercase mt-1 drop-shadow-md whitespace-nowrap">
+                    ĐỊA ĐẠO CỦ CHI
+                  </div>
+                </div>
+                <p className="text-xs text-[#FAF6ED]/80 font-body leading-relaxed pt-1">
+                  Di sản lịch sử gắn liền với vùng đất thép thành đồng.
+                </p>
+              </div>
+
+              {/* CỘT 3 – GIÁ TRỊ VĂN HÓA */}
+              <div className="flex flex-col justify-between text-center lg:px-4 space-y-1.5">
+                <div>
+                  <span className="text-[11px] sm:text-xs font-mono uppercase tracking-wider text-[#D9A85B] font-bold block whitespace-nowrap">
+                    BẢN SẮC VĂN HÓA
+                  </span>
+                  <div className="font-heading text-lg sm:text-xl lg:text-[18px] xl:text-xl font-extrabold text-white tracking-wide uppercase mt-1 drop-shadow-md whitespace-nowrap">
+                    TRUYỀN THỐNG
+                  </div>
+                </div>
+                <p className="text-xs text-[#FAF6ED]/80 font-body leading-relaxed pt-1">
+                  Gìn giữ và phát huy những giá trị văn hóa địa phương.
+                </p>
+              </div>
+
+              {/* CỘT 4 – DANH HIỆU CAO QUÝ */}
+              <div className="flex flex-col justify-between text-center lg:px-4 space-y-1.5">
+                <div>
+                  <span className="text-[11px] sm:text-xs font-mono uppercase tracking-wider text-[#D9A85B] font-bold block whitespace-nowrap">
+                    DANH HIỆU CAO QUÝ
+                  </span>
+                  <div className="font-heading text-base sm:text-lg lg:text-[16px] xl:text-[18px] font-extrabold text-white tracking-wide uppercase mt-1 drop-shadow-md whitespace-nowrap">
+                    ĐẤT THÉP THÀNH ĐỒNG
+                  </div>
+                </div>
+                <p className="text-xs text-[#FAF6ED]/80 font-body leading-relaxed pt-1">
+                  Niềm tự hào về truyền thống đấu tranh cách mạng.
+                </p>
+              </div>
+
             </div>
           </div>
 
@@ -175,7 +242,7 @@ export const Hero: React.FC<HeroProps> = ({
             <div
               ref={(el) => { if (el) cardsRef.current[0] = el; }}
               onClick={() => onHistory()}
-              className="absolute top-1/2 left-1/2 opacity-0 group cursor-pointer w-[280px] h-[340px] rounded-2xl overflow-hidden flex flex-col justify-between bg-[url('/CuChi/assets/aistudio/hero_img/lsdt.jpg')] bg-cover bg-center transition-all duration-300 hover:scale-105 border border-white/30 shadow-2xl"
+              className="absolute top-1/2 left-1/2 opacity-0 group cursor-pointer w-[280px] h-[340px] rounded-2xl overflow-hidden flex flex-col justify-between bg-[url('/annhontay/assets/aistudio/hero_img/lsdt.jpg')] bg-cover bg-center transition-all duration-300 hover:scale-105 border border-white/30 shadow-2xl"
             >
               <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent transition-colors duration-300 group-hover:from-[#243D2B]/90" />
               <div className="relative z-10 flex flex-col justify-end h-full p-6 text-white text-center">
@@ -188,7 +255,7 @@ export const Hero: React.FC<HeroProps> = ({
             <div
               ref={(el) => { if (el) cardsRef.current[1] = el; }}
               onClick={() => onCulture()}
-              className="absolute top-1/2 left-1/2 opacity-0 group cursor-pointer w-[280px] h-[340px] rounded-2xl overflow-hidden flex flex-col justify-between bg-[url('/CuChi/assets/aistudio/hero_img/vhln.jpg')] bg-cover bg-center transition-all duration-300 hover:scale-105 border border-white/30 shadow-2xl"
+              className="absolute top-1/2 left-1/2 opacity-0 group cursor-pointer w-[280px] h-[340px] rounded-2xl overflow-hidden flex flex-col justify-between bg-[url('/annhontay/assets/aistudio/hero_img/vhln.jpg')] bg-cover bg-center transition-all duration-300 hover:scale-105 border border-white/30 shadow-2xl"
             >
               <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent transition-colors duration-300 group-hover:from-[#243D2B]/90" />
               <div className="relative z-10 flex flex-col justify-end h-full p-6 text-white text-center">
@@ -201,7 +268,7 @@ export const Hero: React.FC<HeroProps> = ({
             <div
               ref={(el) => { if (el) cardsRef.current[2] = el; }}
               onClick={() => onCuisine()}
-              className="absolute top-1/2 left-1/2 opacity-0 group cursor-pointer w-[280px] h-[340px] rounded-2xl overflow-hidden flex flex-col justify-between bg-[url('/CuChi/assets/aistudio/hero_img/atds.jpg')] bg-cover bg-center transition-all duration-300 hover:scale-105 border border-white/30 shadow-2xl"
+              className="absolute top-1/2 left-1/2 opacity-0 group cursor-pointer w-[280px] h-[340px] rounded-2xl overflow-hidden flex flex-col justify-between bg-[url('/annhontay/assets/aistudio/hero_img/atds.jpg')] bg-cover bg-center transition-all duration-300 hover:scale-105 border border-white/30 shadow-2xl"
             >
               <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent transition-colors duration-300 group-hover:from-[#243D2B]/90" />
               <div className="relative z-10 flex flex-col justify-end h-full p-6 text-white text-center">

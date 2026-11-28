@@ -4,6 +4,9 @@ import {
   X,
   ExternalLink,
   MapPin,
+  Calendar,
+  ShieldCheck,
+  BookOpen,
 } from "lucide-react";
 
 interface ArticleDetailModalProps {
@@ -88,13 +91,26 @@ export const ArticleDetailModal: React.FC<ArticleDetailModalProps> = ({
               <h4 className="font-heading text-lg text-[#243D2B] tracking-wider mb-2 uppercase">
                 Dữ Kiện Trọng Tâm Đã Xác Minh
               </h4>
-              <ul className="grid grid-cols-1 md:grid-cols-2 gap-2 text-sm text-[#352C24]">
-                {article.highlights.map((h, i) => (
-                  <li key={i} className="flex items-start gap-2">
-                    <span className="text-[#C76B45] font-bold">›</span>
-                    <span>{h}</span>
-                  </li>
-                ))}
+              <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm text-[#352C24]">
+                {article.highlights.map((h, i) => {
+                  const colonIdx = h.indexOf(':');
+                  const hasTitle = colonIdx > 0 && colonIdx < 60;
+                  return (
+                    <li key={i} className="flex items-start gap-2 bg-[#FAF6ED]/70 p-2.5 rounded border border-[#243D2B]/10">
+                      <span className="text-[#C76B45] font-bold mt-0.5">›</span>
+                      <span className="leading-relaxed">
+                        {hasTitle ? (
+                          <>
+                            <strong className="text-[#243D2B]">{h.slice(0, colonIdx)}:</strong>
+                            {h.slice(colonIdx + 1)}
+                          </>
+                        ) : (
+                          h
+                        )}
+                      </span>
+                    </li>
+                  );
+                })}
               </ul>
             </div>
           )}

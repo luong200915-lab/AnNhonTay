@@ -28,7 +28,7 @@ import {
 import { LoadingScreen } from "./components/LoadingScreen";
 import { Navbar } from "./components/Navbar";
 import { Hero } from "./components/Hero";
-import { InteractiveMap } from "./components/InteractiveMap";
+import { AnNhonTayAtlasMap } from "./components/AnNhonTayAtlasMap";
 import { ArticleCard } from "./components/ArticleCard";
 import { ArticleDetailModal } from "./components/ArticleDetailModal";
 import { AIAssistant } from "./components/AIAssistant";
@@ -38,6 +38,7 @@ import { AdminCMS } from "./components/AdminCMS";
 import { SearchModal } from "./components/SearchModal";
 import { OverviewSection } from "./components/OverviewTabs";
 import { MetricSection } from "./components/MetricsTimeline";
+import { HoChiMinhSpaceSection } from "./components/HoChiMinhSpaceSection";
 import { Footer } from "./components/Footer";
 import { ScrollReveal } from "./components/ScrollReveal"; // Import chuẩn
 
@@ -210,28 +211,15 @@ export default function App() {
           </ScrollReveal>
         </div>
 
-        {/* 3. Bản đồ */}
-        <section id="map" className="scroll-mt-24 space-y-4">
-          <ScrollReveal>
-            <div className="flex flex-col md:flex-row md:items-end justify-between gap-2 border-b-2 border-[#243D2B]/20 pb-3">
-              <div>
-                <span className="text-xs font-mono uppercase tracking-widest text-[#C76B45] font-bold">
-                  Địa Không Gian & Di Tích Lịch Sử
-                </span>
-                <h2 className="font-heading text-4xl md:text-5xl text-[#243D2B] tracking-wide mt-5">
-                  BẢN ĐỒ VĂN HÓA TƯƠNG TÁC
-                </h2>
-              </div>
-              <p className="text-xs md:text-sm text-[#352C24]/75 max-w-md font-body">
-                Hệ thống bản đồ số với tọa độ GPS đã xác minh, cho phép định vị
-                trực quan các di tích kháng chiến, làng nghề và địa điểm du lịch
-                sinh thái An Nhơn Tây.
-              </p>
-            </div>
-          </ScrollReveal>
-          
+        {/* 2.5. Không gian văn hóa Hồ Chí Minh ở xã An Nhơn Tây */}
+        <ScrollReveal delay={120}>
+          <HoChiMinhSpaceSection />
+        </ScrollReveal>
+
+        {/* 3. Bản đồ văn hóa */}
+        <section id="map" className="scroll-mt-24">
           <ScrollReveal delay={150}>
-            <InteractiveMap
+            <AnNhonTayAtlasMap
               locations={locations.filter((l) => l.status === "verified")}
               onSelectArticle={handleSelectArticleBySlug}
             />

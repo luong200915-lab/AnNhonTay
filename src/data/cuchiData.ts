@@ -1,4 +1,4 @@
-import {
+﻿import {
   Article,
   LocationPoint,
   MediaItem,
@@ -58,564 +58,711 @@ export const OFFICIAL_SOURCES: VerificationSource[] = [
     ],
   },
   {
-    id: "src-11",
-    name: " ",
-    organization: "",
-    url: "",
-    publishDate: "  ",
-    verifiedDate: " ",
+    id: "src-5",
+    name: "Cổng thông tin tra cứu bản đồ đơn vị hành chính sau sáp nhập 2025",
+    organization: "Nhà xuất bản Tài nguyên - Môi trường và Bản đồ Việt Nam (NARENCA) & Quốc hội",
+    url: "https://sapnhap.bando.com.vn",
+    publishDate: "2025-07-01",
+    verifiedDate: "2026-11-04",
     supportedFacts: [
-      "",
+      "Bản đồ hành chính Việt Nam theo Nghị quyết số 202/2025/QH15 với 34 đơn vị hành chính cấp tỉnh (28 tỉnh, 6 thành phố trực thuộc Trung ương)",
+      "Thành phố Hồ Chí Minh hình thành sau sắp xếp mở rộng từ TP.HCM, Bình Dương và Bà Rịa - Vũng Tàu, trong đó xã An Nhơn Tây bảo tồn nguyên vẹn các di tích lịch sử",
     ],
   },
 ];
 
 export const INITIAL_ARTICLES: Article[] = [
+
   {
-    id: "art-1",
-    slug: "dia-dao-cu-chi-huyen-thoai-dat-thep",
-    title: "ĐỊA ĐẠO AN NHƠN TÂY — HUYỀN THOẠI TRONG LÒNG ĐẤT THÉP",
-    subtitle:
-      "Kỳ quan quân sự dài hơn 250km biểu tượng cho ý chí kiên cường của quân dân An Nhơn Tây",
-    category: "history",
-    categoryName: "Lịch sử & Truyền thống",
-    summary:
-      "Hệ thống địa đạo An Nhơn Tây là một công trình quân sự kỳ vĩ độc nhất vô nhị, dài hơn 250km xuyên lòng đất với 3 tầng ngầm liên hoàn, phòng họp, bệnh xá và bếp Hoàng Cầm.",
-    content: [
+    "id": "art-1",
+    "slug": "dia-dao-cu-chi-huyen-thoai-dat-thep",
+    "title": "ĐỊA ĐẠO CỦ CHI — HUYỀN THOẠI TRONG LÒNG ĐẤT THÉP",
+    "subtitle": "Kỳ quan quân sự dài hơn 250km biểu tượng cho ý chí kiên cường của quân dân An Nhơn Tây",
+    "category": "history",
+    "categoryName": "Lịch sử & Truyền thống",
+    "summary": "Hệ thống địa đạo An Nhơn Tây là một công trình quân sự kỳ vĩ độc nhất vô nhị, dài hơn 250km xuyên lòng đất với 3 tầng ngầm liên hoàn, phòng họp, bệnh xá và bếp Hoàng Cầm.",
+    "content": [
       "Địa đạo An Nhơn Tây được hình thành trong thời kỳ kháng chiến chống thực dân Pháp, khoảng năm 1948, ban đầu tại hai xã Tân Phú Trung và Phước Vĩnh An. Lúc đầu, địa đạo chỉ gồm những đoạn hầm ngắn, phục vụ việc trú ẩn và hoạt động của lực lượng cách mạng trong vùng địch kiểm soát.",
       "Bước sang thời kỳ kháng chiến chống Mỹ, từ năm 1961, hệ thống địa đạo được mở rộng và phát triển mạnh mẽ. Đến khoảng năm 1963–1966, nhiều đoạn hầm đã được nối liền thành mạng lưới liên hoàn, đặc biệt tại các xã phía Bắc An Nhơn Tây. Hệ thống này trở thành căn cứ chiến đấu, trú ẩn và bảo vệ lực lượng cách mạng, thể hiện sự sáng tạo, mưu trí của quân và dân địa phương.",
       "Địa đạo có những đoạn được xây dựng ở nhiều độ sâu khác nhau, với hệ thống đường hầm, phòng trú ẩn, nơi hội họp, khu vực sinh hoạt và các lỗ thông hơi được ngụy trang khéo léo. Những công trình này giúp quân dân An Nhơn Tây duy trì hoạt động trong điều kiện chiến tranh ác liệt.",
       "Bên cạnh đó, bếp Hoàng Cầm là một sáng kiến quan trọng trong sinh hoạt thời chiến. Nhờ hệ thống dẫn khói qua các đường rãnh, khói được phân tán và giảm khả năng bị đối phương phát hiện, góp phần bảo đảm an toàn cho lực lượng hoạt động trong địa đạo.",
-      "Với tinh thần chiến đấu kiên cường, mưu trí và sáng tạo, ngày 17/9/1967, tại Đại hội Anh hùng, Chiến sĩ thi đua và Dũng sĩ các lực lượng vũ trang nhân dân giải phóng toàn miền Nam lần thứ II, quân và dân An Nhơn Tây vinh dự được Ủy ban Trung ương Mặt trận Dân tộc Giải phóng miền Nam Việt Nam tuyên dương danh hiệu “Đất thép thành đồng” và tặng thưởng Huân chương Thành đồng hạng Ba.",
+      "Với tinh thần chiến đấu kiên cường, mưu trí và sáng tạo, ngày 17/9/1967, tại Đại hội Anh hùng, Chiến sĩ thi đua và Dũng sĩ các lực lượng vũ trang nhân dân giải phóng toàn miền Nam lần thứ II, quân và dân An Nhơn Tây vinh dự được Ủy ban Trung ương Mặt trận Dân tộc Giải phóng miền Nam Việt Nam tuyên dương danh hiệu “Đất thép thành đồng” và tặng thưởng Huân chương Thành đồng hạng Ba."
     ],
-    coverImage: "/CuChi/assets/aistudio/media_articles/media1.jpg",
-    imageCaption:
-      "Cửa ngầm địa đạo được ngụy trang bằng nắp gỗ phủ lá khô giữa rừng chồi An Nhơn Tây",
-    imageCredit: "Tư liệu Khu Di tích Lịch sử Địa đạo An Nhơn Tây",
-    author: "Trần Đức Lương (Lớp 12A5)",
-    locationId: "loc-1",
-    sources: [OFFICIAL_SOURCES[1], OFFICIAL_SOURCES[3]],
-    tags: [
+    "coverImage": "/annhontay/assets/aistudio/media_articles/media1.jpg",
+    "imageCaption": "Cửa ngầm địa đạo được ngụy trang bằng nắp gỗ phủ lá khô giữa rừng chồi An Nhơn Tây",
+    "imageCredit": "Tư liệu Khu Di tích Lịch sử Địa đạo An Nhơn Tây",
+    "author": "Trần Đức Lương (Lớp 12A5)",
+    "sources": [
+      {
+        "id": "src-2",
+        "name": "Khu Di tích Lịch sử Địa đạo An Nhơn Tây",
+        "organization": "Ban Quản lý Di tích Lịch sử Địa đạo An Nhơn Tây",
+        "url": "http://diadaocuchi.com.vn",
+        "publishDate": "2023-12-10",
+        "verifiedDate": "2026-10-19",
+        "supportedFacts": [
+          "Tổng chiều dài hệ thống địa đạo hơn 250km được đào trong kháng chiến chống Mỹ và chống Pháp",
+          "Cấu trúc 3 tầng địa đạo chịu được bom pháo và hệ thống bếp Hoàng Cầm không khói",
+          "Khu Đền Tưởng niệm Liệt sĩ Bến Dược khắc tên 44.752 liệt sĩ hy sinh vì Tổ quốc"
+        ]
+      },
+      {
+        "id": "src-4",
+        "name": "Cục Di sản Văn hóa Việt Nam",
+        "organization": "Bộ Văn hóa, Thể thao và Du lịch",
+        "url": "http://dsvh.gov.vn",
+        "publishDate": "2015-12-23",
+        "verifiedDate": "2026-10-15",
+        "supportedFacts": [
+          "Địa đạo An Nhơn Tây được xếp hạng Di tích Quốc gia Đặc biệt theo Quyết định số 2367/QĐ-TTg ngày 23/12/2015"
+        ]
+      }
+    ],
+    "tags": [
       "Địa đạo",
       "Đất thép thành đồng",
       "Bến Dược",
       "Bến Đình",
-      "Di tích Quốc gia đặc biệt",
+      "Di tích Quốc gia đặc biệt"
     ],
-    status: "verified",
-    updatedAt: "2026-10-18",
-    featured: true,
-    highlights: [
-      "Tổng chiều dài công trình: hơn 250km qua nhiều xã",
-      "Độ sâu 3 tầng liên hoàn: từ 3m đến 12m",
-      "Danh hiệu vinh danh: Đất Thép Thành Đồng (17/9/1967)",
-      "Xếp hạng: Di tích Quốc gia Đặc biệt (2015)",
-    ],
+    "status": "verified",
+    "updatedAt": "2026-11-17",
+    "highlights": [
+      "Khởi nguồn từ kháng chiến chống Pháp: Hình thành khoảng năm 1948 tại Tân Phú Trung và Phước Vĩnh An, sau đó mở rộng mạnh mẽ từ năm 1961 thành mạng lưới liên hoàn tại các xã phía Bắc Củ Chi (1963–1966).",
+      "Kiến trúc ngầm đa tầng: Gồm nhiều độ sâu với hệ thống đường hầm, phòng họp, phòng trú ẩn, khu sinh hoạt và các lỗ thông hơi ngụy trang kín đáo.",
+      "Sáng kiến bếp Hoàng Cầm: Hệ thống rãnh dẫn khói giúp phân tán khói bếp dưới lòng đất, giữ bí mật và đảm bảo an toàn sinh hoạt trong thời chiến.",
+      "Danh hiệu Đất Thép Thành Đồng: Ngày 17/9/1967, quân và dân Củ Chi được tuyên dương danh hiệu cao quý này cùng Huân chương Thành đồng hạng Ba; di tích được xếp hạng Di tích Quốc gia Đặc biệt (2015)."
+    ]
   },
   {
-    id: "art-2",
-    slug: "den-tuong-niem-liet-si-ben-duoc",
-    title: "ĐỀN BẾN DƯỢC — KHẮC GHI 44.752 ANH HÙNG LIỆT SĨ",
-    subtitle: "Nơi hội tụ linh khí thiêng liêng bên dòng sông Sài Gòn lịch sử",
-    category: "history",
-    categoryName: "Lịch sử & Truyền thống",
-    summary:
-      "Đền Tưởng niệm Liệt sĩ Bến Dược là công trình văn hóa - tâm linh quy mô lớn tọa lạc bên bờ sông Sài Gòn, nơi khắc tên 44.752 người con ưu tú đã ngã xuống trên chiến trường Sài Gòn - Chợ Lớn - Gia Định.",
-    content: [
+    "id": "art-2",
+    "slug": "den-tuong-niem-liet-si-ben-duoc",
+    "title": "ĐỀN BẾN DƯỢC — KHẮC GHI 44.752 ANH HÙNG LIỆT SĨ",
+    "subtitle": "Nơi hội tụ linh khí thiêng liêng bên dòng sông Sài Gòn lịch sử",
+    "category": "history",
+    "categoryName": "Lịch sử & Truyền thống",
+    "summary": "Đền Tưởng niệm Liệt sĩ Bến Dược là công trình văn hóa - tâm linh quy mô lớn tọa lạc bên bờ sông Sài Gòn, nơi khắc tên 44.752 người con ưu tú đã ngã xuống trên chiến trường Sài Gòn - Chợ Lớn - Gia Định.",
+    "content": [
       "Đền Tưởng niệm Liệt sĩ Bến Dược là công trình văn hóa, lịch sử có ý nghĩa đặc biệt, nằm tại vùng đất An Nhơn Tây anh hùng, gắn liền với truyền thống đấu tranh kiên cường của quân và dân Sài Gòn – Gia Định trong hai cuộc kháng chiến chống thực dân Pháp và đế quốc Mỹ.",
       "Mang đậm nét kiến trúc truyền thống Việt Nam, đền là nơi tưởng niệm Chủ tịch Hồ Chí Minh, các Mẹ Việt Nam anh hùng, các anh hùng liệt sĩ và đồng bào, chiến sĩ đã hy sinh vì độc lập, tự do của Tổ quốc. Trong không gian trang nghiêm của đền, những tên tuổi được khắc ghi trên bia đá là minh chứng cho sự hy sinh cao cả của các thế hệ đi trước.",
       "Theo thông tin của Ủy ban Mặt trận Tổ quốc Việt Nam TP.HCM năm 2024, Đền Bến Dược ghi danh 44.520 liệt sĩ, trong đó có 9.322 liệt sĩ quê ở 40 tỉnh, thành khác đã chiến đấu và hy sinh trên vùng đất Sài Gòn – Gia Định.",
-      "Ngày nay, Đền Bến Dược không chỉ là nơi để các thế hệ tưởng nhớ và tri ân những người đã ngã xuống vì Tổ quốc, mà còn là địa chỉ đỏ có giá trị giáo dục sâu sắc, góp phần bồi đắp lòng yêu nước, niềm tự hào dân tộc và ý thức trách nhiệm của thế hệ trẻ đối với sự nghiệp xây dựng, bảo vệ đất nước.",
+      "Ngày nay, Đền Bến Dược không chỉ là nơi để các thế hệ tưởng nhớ và tri ân những người đã ngã xuống vì Tổ quốc, mà còn là địa chỉ đỏ có giá trị giáo dục sâu sắc, góp phần bồi đắp lòng yêu nước, niềm tự hào dân tộc và ý thức trách nhiệm của thế hệ trẻ đối với sự nghiệp xây dựng, bảo vệ đất nước."
     ],
-    coverImage: "/CuChi/assets/aistudio/media_articles/media2.jpg",
-    imageCaption:
-      "Khuôn viên thanh tịnh và cổng tam quan Đền Tưởng niệm Liệt sĩ Bến Dược",
-    imageCredit: "Ban Quản lý Di tích Địa đạo An Nhơn Tây",
-    author: "Trần Đức Lương & Phan Khánh Linh (Lớp 12A5)",
-    locationId: "loc-2",
-    sources: [OFFICIAL_SOURCES[1]],
-    tags: [
+    "coverImage": "/annhontay/assets/aistudio/media_articles/media2.jpg",
+    "imageCaption": "Khuôn viên thanh tịnh và cổng tam quan Đền Tưởng niệm Liệt sĩ Bến Dược",
+    "imageCredit": "Ban Quản lý Di tích Địa đạo An Nhơn Tây",
+    "author": "Trần Đức Lương & Phan Khánh Linh (Lớp 12A5)",
+    "locationId": "loc-2",
+    "sources": [
+      {
+        "id": "src-2",
+        "name": "Khu Di tích Lịch sử Địa đạo An Nhơn Tây",
+        "organization": "Ban Quản lý Di tích Lịch sử Địa đạo An Nhơn Tây",
+        "url": "http://diadaocuchi.com.vn",
+        "publishDate": "2023-12-10",
+        "verifiedDate": "2026-10-19",
+        "supportedFacts": [
+          "Tổng chiều dài hệ thống địa đạo hơn 250km được đào trong kháng chiến chống Mỹ và chống Pháp",
+          "Cấu trúc 3 tầng địa đạo chịu được bom pháo và hệ thống bếp Hoàng Cầm không khói",
+          "Khu Đền Tưởng niệm Liệt sĩ Bến Dược khắc tên 44.752 liệt sĩ hy sinh vì Tổ quốc"
+        ]
+      }
+    ],
+    "tags": [
       "Đền Bến Dược",
       "Tri ân liệt sĩ",
       "Giáo sư Trần Văn Giàu",
-      "Sông Sài Gòn",
+      "Sông Sài Gòn"
     ],
-    status: "verified",
-    updatedAt: "2026-10-18",
-    featured: true,
-    highlights: [
-      "Khởi công: 19/5/1993, khánh thành: 19/12/1995",
-      "Số lượng liệt sĩ được khắc tên: 44.752 liệt sĩ",
-      "Tác giả bài văn bia: Cố Giáo sư Trần Văn Giàu",
-    ],
+    "status": "verified",
+    "updatedAt": "2026-10-18",
+    "featured": true,
+    "highlights": [
+      "Công trình tưởng niệm quy mô tại Bến Dược: Tọa lạc tại xã An Nhơn Tây bên bờ sông Sài Gòn, mang kiến trúc truyền thống Việt Nam để tưởng niệm Chủ tịch Hồ Chí Minh, các Mẹ Việt Nam anh hùng và liệt sĩ.",
+      "Ghi danh 44.520 liệt sĩ: Theo số liệu Ủy ban MTTQ Việt Nam TP.HCM (2024), đền khắc tên 44.520 liệt sĩ đã hy sinh trên chiến trường Sài Gòn – Chợ Lớn – Gia Định, trong đó có 9.322 liệt sĩ quê ở 40 tỉnh, thành.",
+      "Địa chỉ đỏ giáo dục truyền thống: Không gian văn bia trang nghiêm giúp thế hệ trẻ và học sinh tìm hiểu lịch sử đấu tranh, bồi đắp lòng tri ân và trách nhiệm với quê hương."
+    ]
   },
   {
-    id: "art-3",
-    slug: "lang-banh-trang-phu-hoa-dong",
-    title: "LÀNG NGHỀ BÁNH TRÁNG PHÚ HÒA ĐÔNG — HƯƠNG GẠO TRĂM NĂM",
-    subtitle: "Nét tinh hoa ẩm thực đất An Nhơn Tây bay xa khắp năm châu bốn biển",
-    category: "culture",
-    categoryName: "Văn hóa & Đời sống",
-    summary:
-      "Trải qua hơn một thế kỷ thăng trầm, làng nghề bánh tráng Phú Hòa Đông vẫn giữ vững lửa nghề, biến hạt gạo quê hương thành những mẻ bánh tráng mỏng dẻo, thơm lừng.",
-    content: [
-      "Đền Tưởng niệm Liệt sĩ Bến Dược là công trình văn hóa, lịch sử có ý nghĩa đặc biệt, nằm tại vùng đất An Nhơn Tây anh hùng, gắn liền với truyền thống đấu tranh kiên cường của quân và dân Sài Gòn – Gia Định trong hai cuộc kháng chiến chống thực dân Pháp và đế quốc Mỹ.",
-      "Mang đậm nét kiến trúc truyền thống Việt Nam, đền là nơi tưởng niệm Chủ tịch Hồ Chí Minh, các Mẹ Việt Nam anh hùng, các anh hùng liệt sĩ và đồng bào, chiến sĩ đã hy sinh vì độc lập, tự do của Tổ quốc. Trong không gian trang nghiêm của đền, những tên tuổi được khắc ghi trên bia đá là minh chứng cho sự hy sinh cao cả của các thế hệ đi trước.",
-      "Theo thông tin của Ủy ban Mặt trận Tổ quốc Việt Nam TP.HCM năm 2024, Đền Bến Dược ghi danh 44.520 liệt sĩ, trong đó có 9.322 liệt sĩ quê ở 40 tỉnh, thành khác đã chiến đấu và hy sinh trên vùng đất Sài Gòn – Gia Định.",
-      "Ngày nay, Đền Bến Dược không chỉ là nơi để các thế hệ tưởng nhớ và tri ân những người đã ngã xuống vì Tổ quốc, mà còn là địa chỉ đỏ có giá trị giáo dục sâu sắc, góp phần bồi đắp lòng yêu nước, niềm tự hào dân tộc và ý thức trách nhiệm của thế hệ trẻ đối với sự nghiệp xây dựng, bảo vệ đất nước.",
-    ],
-    coverImage: "/CuChi/assets/aistudio/media_articles/media3.jpg",
-    imageCaption:
-      "Nghệ nhân tráng từng lớp bánh mỏng đều tay trên nồi hơi truyền thống tại Phú Hòa Đông",
-    imageCredit: "Tạp chí Du lịch TP.HCM",
-    author: "Trần Hà Phụng Nhi (Lớp 12A5)",
-    locationId: "loc-4",
-    sources: [OFFICIAL_SOURCES[0], OFFICIAL_SOURCES[2]],
-    tags: [
-      "Bánh tráng",
-      "Phú Hòa Đông",
-      "Làng nghề truyền thống",
-      "Ẩm thực Việt",
-    ],
-    status: "verified",
-    updatedAt: "2026-10-17",
-    featured: true,
-    highlights: [
-      "Lịch sử hình thành: hơn 100 năm",
-      "Đặc trưng: dẻo dai tự nhiên, thơm mùi gạo mới, cuốn không rách",
-      "Thị trường tiêu thụ: nội địa và xuất khẩu trên 30 quốc gia",
-    ],
-  },
-  {
-    id: "art-4",
-    slug: "dac-san-am-thuc-bo-to-cu-chi",
-    title: "BÒ TƠ AN NHƠN TÂY — VỊ NGỌT TINH TÚY ĐỒNG QUÊ",
-    subtitle:
-      "Món ngon nức tiếng chinh phục thực khách bốn phương với lớp da giòn sần sật và thớ thịt mềm ngọt",
-    category: "cuisine",
-    categoryName: "Ẩm thực & Đặc sản",
-    summary:
-      "Bò tơ An Nhơn Tây từ lâu đã trở thành một thương hiệu ẩm thực trứ danh. Thịt bò tơ non mềm, da mỏng giòn nướng vàng rộm cuốn bánh tráng rau rừng chấm mắm nêm đậm đà.",
-    content: [
-      "Nhắc đến ẩm thực An Nhơn Tây, không thể không nhắc đến bò tơ — món đặc sản nổi tiếng bởi vị ngọt tự nhiên, độ mềm và hương thơm đặc trưng. Bò tơ thường được tuyển chọn ở độ tuổi khoảng 5–6 tháng, với trọng lượng phù hợp để thịt giữ được độ mềm, săn chắc và không bị bở.",
-      "Điểm hấp dẫn của bò tơ An Nhơn Tây nằm ở phần thịt mềm ngọt, lớp da tương đối mỏng và phần mỡ vừa phải. Qua bàn tay chế biến khéo léo của người đầu bếp, thịt bò có thể được luộc, hấp hoặc nướng trên than hồng, làm nổi bật hương vị tự nhiên của nguyên liệu.",
-      "Một trong những món được nhiều thực khách yêu thích là bò tơ luộc cuốn rau rừng. Những lát thịt chín tới được ăn cùng bánh tráng, các loại rau sống như quế vị, lá lụa, đọt xoài và những loại rau theo mùa, sau đó chấm với mắm đồng hoặc mắm nêm pha đậm đà. Sự kết hợp giữa vị ngọt của thịt, độ dai mềm của bánh tráng, vị thanh mát của rau và vị mặn mà của nước chấm tạo nên nét hấp dẫn riêng cho món ăn.",
-      "Bên cạnh món luộc cuốn rau rừng, bò tơ còn được chế biến thành nhiều món khác như bò nướng than hồng, bò nhúng, lẩu bò, chảo bò và bò kho cơm cháy. Mỗi cách chế biến đem đến một hương vị riêng, góp phần làm phong phú thêm văn hóa ẩm thực địa phương.",
-      "Ngày nay, bò tơ đã trở thành một trong những món ăn được nhiều du khách tìm thưởng thức khi đến An Nhơn Tây. Không chỉ hấp dẫn bởi hương vị, món ăn còn gợi lên nét mộc mạc, gần gũi của ẩm thực đồng quê Nam Bộ.",
-    ],
-    coverImage: "/CuChi/assets/aistudio/media_articles/media4.jpg",
-    imageCaption:
-      "Bò tơ nướng than hồng thơm phức cuốn cùng rau rừng và bánh tráng An Nhơn Tây",
-    imageCredit: "Sở Du lịch TP.HCM",
-    author: "Trần Hà Phụng Nhi & Nguyễn Thị Quỳnh Như (Lớp 12A5)",
-    locationId: "loc-8",
-    sources: [OFFICIAL_SOURCES[2]],
-    tags: ["Bò tơ", "Món ngon An Nhơn Tây", "Bò tơ Xuân Đào", "Rau rừng", "Mắm nêm"],
-    status: "verified",
-    updatedAt: "2026-10-18",
-    featured: true,
-    highlights: [
-      "Độ tuổi bò đạt chuẩn: 5 - 6 tháng tuổi",
-      "Đặc sản đi kèm: Rau rừng sông Sài Gòn, mắm nêm chua ngọt",
-      "Món ăn tiêu biểu: Bò luộc cuốn bánh tráng, bò tơ nướng y",
-    ],
-  },
-  {
-    id: "art-5",
-    slug: "cu-mi-hap-nuoc-cot-dua-mon-an-khang-chien",
-    title: "CỦ MÌ NƯỚC CỐT DỪA — TỪ MÓN ĂN KHÁNG CHIẾN ĐẾN ĐẶC SẢN NỨC TIẾNG",
-    subtitle:
-      "Món ăn thắm đượm tình đồng chí dưới hầm sâu nay là kỷ niệm ngọt ngào khó quên của du khách",
-    category: "cuisine",
-    categoryName: "Ẩm thực & Đặc sản",
-    summary:
-      "Trong những năm tháng gian khổ chống giặc, củ khoai mì là lương thực chính nuôi sống chiến sĩ. Ngày nay, củ mì hấp nước cốt dừa chấm muối mè là món quà không thể thiếu của An Nhơn Tây.",
-    content: [
+    "id": "art-5",
+    "slug": "cu-mi-hap-nuoc-cot-dua-mon-an-khang-chien",
+    "title": "CỦ MÌ NƯỚC CỐT DỪA — TỪ MÓN ĂN KHÁNG CHIẾN ĐẾN ĐẶC SẢN NỨC TIẾNG",
+    "subtitle": "Món ăn thắm đượm tình đồng chí dưới hầm sâu nay là kỷ niệm ngọt ngào khó quên của du khách",
+    "category": "cuisine",
+    "categoryName": "Ẩm thực & Đặc sản",
+    "summary": "Trong những năm tháng gian khổ chống giặc, củ khoai mì là lương thực chính nuôi sống chiến sĩ. Ngày nay, củ mì hấp nước cốt dừa chấm muối mè là món quà không thể thiếu của An Nhơn Tây.",
+    "content": [
       "Trong những năm tháng kháng chiến gian khổ, khi nguồn lương thực khan hiếm, khoai mì (củ mì) trở thành nguồn thực phẩm quan trọng, góp phần nuôi sống quân và dân An Nhơn Tây. Loại củ dân dã này gắn liền với ký ức về những bữa ăn đạm bạc nhưng đong đầy tinh thần vượt khó của người dân vùng đất thép.",
       "Từ nguyên liệu quen thuộc ấy, người dân đã chế biến thành nhiều món ăn giản dị như khoai mì luộc chấm muối mè, khoai mì hấp lá dứa hay khoai mì hấp nước cốt dừa. Mỗi cách chế biến đều làm nổi bật vị bùi, thơm và độ dẻo đặc trưng của củ mì.",
       "Ngày nay, khi tham quan địa đạo Bến Dược hay Bến Đình, du khách có thể thưởng thức món khoai mì luộc nóng hổi, gợi nhớ những bữa ăn thời kháng chiến. Bên cạnh đó, khoai mì hấp nước cốt dừa cũng là một cách thưởng thức hấp dẫn, kết hợp vị bùi của khoai mì với vị béo thơm của dừa; món ăn có thể dùng kèm muối mè để tăng thêm hương vị.",
       "Sự hòa quyện giữa vị bùi dẻo của khoai mì, vị béo của nước cốt dừa và chút mặn thơm của muối mè tạo nên nét hấp dẫn mộc mạc của món ăn đồng quê Nam Bộ.",
-      "Không cầu kỳ về nguyên liệu hay cách chế biến, củ mì An Nhơn Tây ngày nay không chỉ là món ăn dân dã mà còn gợi nhắc một thời gian khó, thể hiện sức sống bền bỉ và tinh thần vượt lên gian khổ của quân dân vùng đất thép.",
+      "Không cầu kỳ về nguyên liệu hay cách chế biến, củ mì An Nhơn Tây ngày nay không chỉ là món ăn dân dã mà còn gợi nhắc một thời gian khó, thể hiện sức sống bền bỉ và tinh thần vượt lên gian khổ của quân dân vùng đất thép."
     ],
-    coverImage: "/CuChi/assets/aistudio/media_articles/media5.png",
-    imageCaption: "Củ mì dẻo bùi hấp nóng hổi chấm muối mè vừng thơm nức mũi",
-    imageCredit: "Khu Di tích Địa đạo An Nhơn Tây",
-    author: "Nguyễn Thị Quỳnh Như (Lớp 12A5)",
-    sources: [OFFICIAL_SOURCES[4]],
-    tags: ["Khoai mì", "Ẩm thực kháng chiến", "Muối mè", "Nước cốt dừa"],
-    status: "verified",
-    updatedAt: "2026-10-16",
-    featured: false,
-    highlights: [
-      "Ý nghĩa: Lương thực cứu đói cách mạng thời chiến tranh",
-      "Cách chế biến: Hấp cùng nước cốt dừa tươi và lá dứa thơm",
-      "Gia vị kèm theo: Muối mè vừng rang vàng",
+    "coverImage": "/annhontay/assets/aistudio/media_articles/media5.png",
+    "imageCaption": "Củ mì dẻo bùi hấp nóng hổi chấm muối mè vừng thơm nức mũi",
+    "imageCredit": "Khu Di tích Địa đạo An Nhơn Tây",
+    "author": "Nguyễn Thị Quỳnh Như (Lớp 12A5)",
+    "sources": [
+      {
+        "id": "src-5",
+        "name": "Cổng thông tin tra cứu bản đồ đơn vị hành chính sau sáp nhập 2025",
+        "organization": "Nhà xuất bản Tài nguyên - Môi trường và Bản đồ Việt Nam (NARENCA) & Quốc hội",
+        "url": "https://sapnhap.bando.com.vn",
+        "publishDate": "2025-07-01",
+        "verifiedDate": "2026-11-04",
+        "supportedFacts": [
+          "Bản đồ hành chính Việt Nam theo Nghị quyết số 202/2025/QH15 với 34 đơn vị hành chính cấp tỉnh (28 tỉnh, 6 thành phố trực thuộc Trung ương)",
+          "Thành phố Hồ Chí Minh hình thành sau sắp xếp mở rộng từ TP.HCM, Bình Dương và Bà Rịa - Vũng Tàu, trong đó xã An Nhơn Tây bảo tồn nguyên vẹn các di tích lịch sử"
+        ]
+      }
     ],
+    "tags": [
+      "Khoai mì",
+      "Ẩm thực kháng chiến",
+      "Muối mè",
+      "Nước cốt dừa"
+    ],
+    "status": "verified",
+    "updatedAt": "2026-10-16",
+    "featured": false,
+    "highlights": [
+      "Ký ức lương thực thời kháng chiến: Khoai mì (củ mì) từng là nguồn lương thực thiết yếu nuôi sống quân và dân An Nhơn Tây trong những năm tháng chiến tranh gian khổ.",
+      "Nguyên liệu dân dã, chế biến mộc mạc: Củ mì được luộc hoặc hấp cùng lá dứa, nước cốt dừa tươi để làm nổi bật độ dẻo và vị bùi tự nhiên.",
+      "Cách thưởng thức đặc trưng vùng Đất Thép: Dùng nóng cùng muối mè (vừng rang vàng) tạo sự cân bằng giữa vị bùi của khoai mì, vị béo của nước cốt dừa và vị mặn thơm của mè.",
+      "Món ăn gắn với hành trình về nguồn: Hiện diện phổ biến tại khu vực Địa đạo Bến Dược và Bến Đình như một nét ký ức ẩm thực mộc mạc của người dân địa phương."
+    ]
   },
   {
-    id: "art-6",
-    slug: "nong-trang-xanh-green-noen-va-du-lich-sinh-thai",
-    title: "NÔNG TRANG XANH GREEN NOEN — MẢNH XANH NÔNG NGHIỆP AN NHƠN TÂY",
-    subtitle:
-      "Điểm hẹn sinh thái ngập tràn sắc hoa, nấm ăn công nghệ cao và trang trại dê cừu thân thiện",
-    category: "nature",
-    categoryName: "Thiên nhiên & Cảnh quan",
-    summary:
-      "Nằm tại ấp Bến Đinh, xã An Nhơn Tây, Nông trang Xanh Green Noen là mô hình trang trại nông nghiệp công nghệ cao kết hợp du lịch trải nghiệm sinh thái trong lành bậc nhất An Nhơn Tây.",
-    content: [
-      "Tọa lạc tại xã An Nhơn Tây, An Nhơn Tây, Nông trang Xanh Green Noen là mô hình kết hợp giữa sản xuất nông nghiệp sạch, chăn nuôi và du lịch sinh thái. Được hình thành từ năm 2010, nông trang phát triển theo định hướng tham khảo các mô hình trang trại của Nhật Bản và Hàn Quốc, mang đến không gian xanh mát, gần gũi với thiên nhiên.",
-      "Nổi bật tại đây là khu trồng nấm với nhiều loại nấm ăn và nấm có giá trị kinh tế như nấm bào ngư, nấm mèo và nấm linh chi. Theo các tài liệu giới thiệu trước đây, nông trang từng phát triển hệ thống 33 nhà trồng nấm, kết hợp với khu chăn nuôi bò sữa và các khu trồng rau sạch, dưa lưới trong nhà màng.",
-      "Không chỉ chú trọng sản xuất nông nghiệp, Green Noen còn mang đến những hoạt động trải nghiệm thú vị cho du khách. Tùy chương trình và điều kiện hoạt động, khách tham quan có thể tìm hiểu quy trình trồng nấm, thu hoạch nông sản, trải nghiệm vắt sữa bò và tiếp xúc với các vật nuôi như dê, cừu, hươu, nai. Những hoạt động này giúp người tham gia hiểu hơn về công việc của người nông dân cũng như quá trình tạo ra các sản phẩm nông nghiệp.",
-      "Với không gian đồng quê rộng rãi, vườn cây, khu chăn nuôi và các phân khu sản xuất, Nông trang Xanh còn là điểm đến phù hợp cho các chuyến tham quan trải nghiệm của gia đình và học sinh. Qua những hoạt động thực tế, các bạn trẻ có cơ hội tìm hiểu về sản xuất nông nghiệp, ý thức bảo vệ môi trường và giá trị của lao động.",
-      "Nông trang Xanh Green Noen góp phần tạo nên nét đa dạng cho du lịch sinh thái An Nhơn Tây, nơi du khách có thể tạm rời xa nhịp sống đô thị để khám phá thiên nhiên và trải nghiệm cuộc sống nông trại.",
+    "id": "art-7",
+    "slug": "vuon-trai-cay-trung-an-ven-song-sai-gon",
+    "title": "Nông Trang Xanh (Green Noen)",
+    "subtitle": "Thưởng ngoạn miệt vườn ven sông với chôm chôm, măng cụt và sầu riêng sum suê trái ngọt",
+    "category": "nature",
+    "categoryName": "Thiên nhiên & Cảnh quan",
+    "summary": "Là một khu du lịch sinh thái kết hợp mô hình sản xuất nông nghiệp sạch tại xã An Nhơn Tây, TP.HCM. Ra đời từ năm 2010 với quy mô rộng lớn, nơi đây được xây dựng theo ý tưởng trang trại của Nhật Bản và Hàn Quốc để du khách trải nghiệm cuộc sống làm nông dân.",
+    "content": [
+      "Các trải nghiệm nổi bật:",
+      "Trồng và thu hoạch nấm sạch: Nông trại sở hữu hệ thống nhà trồng nấm quy mô lớn với các loại như nấm linh chi, nấm bào ngư và nấm mèo. Du khách được hướng dẫn cách chăm sóc và tự tay hái nấm tươi tại vườn.",
+      "Chăm sóc vật nuôi & vắt sữa bò: Khu chăn nuôi có bò sữa, dê, cừu và ngựa. Bạn có thể cho cừu ăn, trải nghiệm vắt sữa bò trực tiếp và thưởng thức sữa tươi ngay tại chỗ.",
+      "Trò chơi dân gian & dã ngoại: Du khách có thể thuê đồ bà ba để chụp ảnh, tham gia tát mương bắt cá, cưỡi ngựa hoặc đi xe điện, xe trâu dạo quanh khuôn viên nhiều cây xanh.",
+      "Tham quan vườn lan & rau sạch: Khuôn viên có khu vực trồng hoa phong lan Mokara, vườn hoa theo mùa và nhà màng trồng dưa lưới, rau củ quả sạch.\n"
     ],
-    coverImage: "/CuChi/assets/aistudio/media_articles/media6.png",
-    imageCaption:
-      "Thảo nguyên xanh mướt và đàn cừu thân thiện tại Green Noen An Nhơn Tây",
-    imageCredit: "Trung tâm Du lịch Sinh thái An Nhơn Tây",
-    author: "Nguyễn Tường Lam (Lớp 12A5)",
-    locationId: "loc-6",
-    sources: [OFFICIAL_SOURCES[0], OFFICIAL_SOURCES[2]],
-    tags: [
-      "Nông nghiệp xanh",
-      "Green Noen",
+    "coverImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReSED6BHTzdBZ19yjg49wJZYcpOfKJjwvPgCISsj_xbg&s=10",
+    "imageCaption": "Chùm chôm chôm chín mọng ngọt lịm trong vườn sinh thái Trung An An Nhơn Tây",
+    "imageCredit": "Hội Nông dân Xã Trung An, An Nhơn Tây",
+    "author": "Phan Khánh Linh (Lớp 12A5)",
+    "sources": [
+      {
+        "id": "src-1",
+        "name": "Cổng thông tin điện tử UBND Huyện An Nhơn Tây",
+        "organization": "Ủy ban Nhân dân Huyện An Nhơn Tây, TP. Hồ Chí Minh",
+        "url": "https://cuchi.hochiminhcity.gov.vn",
+        "publishDate": "2026-01-15",
+        "verifiedDate": "2026-10-18",
+        "supportedFacts": [
+          "Thông tin đơn vị hành chính, địa giới, dân số và cơ cấu kinh tế địa phương",
+          "Định hướng phát triển du lịch sinh thái nông nghiệp và làng nghề truyền thống"
+        ]
+      },
+      {
+        "id": "src-3",
+        "name": "Sở Du lịch Thành phố Hồ Chí Minh",
+        "organization": "Trung tâm Xúc tiến Du lịch TP.HCM (Visit HCMC)",
+        "url": "https://visithcmc.vn",
+        "publishDate": "2026-03-20",
+        "verifiedDate": "2026-10-19",
+        "supportedFacts": [
+          "Hành trình du lịch đường sông Sài Gòn đi An Nhơn Tây",
+          "Làng nghề Bánh tráng Phú Hòa Đông và đan lát mây tre Thái Mỹ",
+          "Đặc sản ẩm thực Bò tơ An Nhơn Tây và củ mì luộc chấm muối mè"
+        ]
+      }
+    ],
+    "tags": [
+      "Vườn trái cây",
+      "Trung An",
+      "Sông Sài Gòn",
+      "Miệt vườn Nam Bộ"
+    ],
+    "status": "verified",
+    "updatedAt": "2026-11-20",
+    "highlights": [
+      "Mô hình nông nghiệp sạch từ năm 2010: Tọa lạc tại xã An Nhơn Tây với khuôn viên nhiều cây xanh, kết hợp sản xuất nông nghiệp công nghệ cao và trải nghiệm nông thôn.",
+      "Trồng và thu hoạch nấm sạch: Sở hữu hệ thống nhà trồng nấm quy mô lớn với nấm linh chi, nấm bào ngư, nấm mèo cho phép khách tham quan trực tiếp tìm hiểu và hái nấm.",
+      "Khu chăn nuôi & nhà màng nông sản: Có bò sữa, dê, cừu, ngựa (trải nghiệm vắt sữa bò, cho vật nuôi ăn), cùng khu trồng hoa phong lan Mokara, dưa lưới và rau sạch.",
+      "Hoạt động dã ngoại dân gian: Tổ chức tát mương bắt cá, cưỡi ngựa, đi xe trâu hoặc xe điện tham quan không gian sinh thái."
+    ]
+  },
+  {
+    "id": "art-8",
+    "slug": "lang-nghe-dan-dat-ap-got-chang",
+    "title": "LÀNG NGHỀ ĐAN ĐÁT TRUYỀN THỐNG (ẤP GÓT CHÀNG)",
+    "subtitle": "Làng nghề thủ công bản địa lâu đời gắn liền với đời sống nông nghiệp mộc mạc xã An Nhơn Tây",
+    "category": "culture",
+    "categoryName": "Văn hóa & Đời sống",
+    "summary": "Nghề đan đát truyền thống tại ấp Gót Chàng, xã An Nhơn Tây là di sản thủ công bản địa lâu đời, nơi những đôi bàn tay khéo léo của các nghệ nhân biến tre, trúc, nứa thành những vật dụng gia đình mộc mạc, đậm hồn quê Đất Thép.",
+    "content": [
+      "Làng nghề đan đát truyền thống ấp Gót Chàng là làng nghề thủ công bản địa lâu đời gắn liền với đời sống nông nghiệp của người dân xã An Nhơn Tây, TP.HCM.",
+      "Nghề được truyền qua nhiều thế hệ trong các hộ gia đình. Để bảo tồn và vực dậy nghề trước sự cạnh tranh của các sản phẩm công nghiệp, địa phương đã thành lập Tổ hợp tác đan đát ấp Gót Chàng và ứng dụng chuyển đổi số nhằm quảng bá sản phẩm rộng rãi hơn.",
+      "Người thợ sử dụng các loại cây tự nhiên sẵn có tại địa phương như tre già vừa độ, trúc, nứa. Quá trình thực hiện hoàn toàn thủ công qua nhiều công đoạn tỉ mỉ: từ chọn tre, chẻ nan, chuốt nan cho nhẵn mịn, đều tăm tắp, rồi mới tiến hành đan hoa văn và cạp vành kiên cố.",
+      "Sản phẩm đặc trưng chủ yếu là các vật dụng phục vụ sinh hoạt gia đình và sản xuất nông nghiệp truyền thống như rổ, rá, rế, nia, sàng, thúng và giỏ đựng đồ.",
+      "Hiện nay, nghề đan đát tại ấp Gót Chàng chủ yếu do các nghệ nhân và người lớn tuổi bám trụ giữ nghề, kết hợp cùng các hoạt động du lịch trải nghiệm cộng đồng 'Sắc màu làng quê' để đón tiếp du khách và học sinh đến tham quan, học tập."
+    ],
+    "coverImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD6OBcmWrVXjvJ6cytyfrvFFFkCE_qdyD3239uKNUing&s=10",
+    "imageCaption": "Nghệ nhân cao niên tỉ mỉ chuốt nan và đan lát sản phẩm thủ công tại Ấp Gót Chàng, xã An Nhơn Tây",
+    "imageCredit": "Báo Dân Việt & Tổ hợp tác đan đát Ấp Gót Chàng",
+    "author": "Nguyễn Tường Lam (Lớp 12A5)",
+    "sources": [
+      {
+        "id": "src-1",
+        "name": "Cổng thông tin điện tử UBND Huyện An Nhơn Tây",
+        "organization": "Ủy ban Nhân dân Huyện An Nhơn Tây, TP. Hồ Chí Minh",
+        "url": "https://cuchi.hochiminhcity.gov.vn",
+        "publishDate": "2026-01-15",
+        "verifiedDate": "2026-10-18",
+        "supportedFacts": [
+          "Thông tin đơn vị hành chính, địa giới, dân số và cơ cấu kinh tế địa phương",
+          "Định hướng phát triển du lịch sinh thái nông nghiệp và làng nghề truyền thống"
+        ]
+      }
+    ],
+    "tags": [
+      "Đan đát",
+      "Ấp Gót Chàng",
       "An Nhơn Tây",
-      "Trải nghiệm sinh thái",
+      "Làng nghề truyền thống",
+      "Thủ công mỹ nghệ"
     ],
-    status: "verified",
-    updatedAt: "2026-10-15",
-    featured: false,
-    highlights: [
-      "Diện tích: hơn 20 hecta nông nghiệp công nghệ cao",
-      "Đặc điểm: Trồng nấm sạch, vườn dưa lưới và nông trại gia súc thân thiện",
-      "Phù hợp: Du lịch trải nghiệm sinh thái, dã ngoại cuối tuần",
-    ],
+    "status": "verified",
+    "updatedAt": "2026-11-20",
+    "highlights": [
+      "Nghề thủ công truyền thống nhiều thế hệ: Được các hộ gia đình tại ấp Gót Chàng, xã An Nhơn Tây gìn giữ gắn liền với đời sống sinh hoạt và sản xuất nông nghiệp địa phương.",
+      "Quy trình chế tác hoàn toàn thủ công: Sử dụng tre già vừa độ, trúc, nứa bản địa qua các công đoạn tỉ mỉ từ chọn tre, chẻ nan, chuốt nan nhẵn mịn đến đan hoa văn và cạp vành chắc chắn.",
+      "Sản phẩm gắn với đời sống nông thôn: Chuyên sản xuất các vật dụng bền chắc như rổ, rá, rế, nia, sàng, thúng và giỏ đựng đồ.",
+      "Bảo tồn gắn với Tổ hợp tác & du lịch cộng đồng: Thành lập Tổ hợp tác đan đát ấp Gót Chàng, ứng dụng chuyển đổi số quảng bá sản phẩm và kết hợp mô hình “Sắc màu làng quê” cho học sinh, du khách trải nghiệm."
+    ]
   },
   {
-    id: "art-7",
-    slug: "vuon-trai-cay-trung-an-ven-song-sai-gon",
-    title: "VƯỜN TRÁI CÂY TRUNG AN — PHÙ SA NẶNG HẠT, TRÁI NGỌT ĐẦU CÀNH",
-    subtitle:
-      "Thưởng ngoạn miệt vườn ven sông với chôm chôm, măng cụt và sầu riêng sum suê trái ngọt",
-    category: "nature",
-    categoryName: "Thiên nhiên & Cảnh quan",
-    summary:
-      "Được bồi đắp bởi nguồn phù sa màu mỡ từ con sông Sài Gòn, xã Trung An sở hữu những miệt vườn cây trái trĩu quả quanh năm, là điểm dã ngoại xanh mát của An Nhơn Tây.",
-    content: [
-      'Chỉ cách trung tâm TP.HCM khoảng 40km, xã Trung An được mệnh danh là "vương quốc cây trái" vùng đất thép. Nhờ hệ thống kênh rạch chằng chịt dẫn nước phù sa từ sông Sài Gòn, đất đai nơi đây luôn trù phú, tươi tốt.',
-      "Mỗi độ từ tháng 5 đến tháng 8 âm lịch hàng năm, Trung An vào mùa trái chín rộ nhất. Những vườn chôm chôm chín đỏ rực cả một góc trời, xen lẫn những chùm măng cụt tím thẫm mọng nước, mít tố nữ thơm lừng và dâu da ngọt thanh.",
-      "Khách tham quan có thể mua vé vào vườn tự tay bẻ trái chín ăn ngay tại gốc, mắc võng nằm dưới bóng râm mát rượi nghe gió sông thổi vào và thưởng thức món gà thả vườn nấu cháo môn lươn đồng đặc sắc.",
+    "id": "art-9",
+    "slug": "banh-xeo-bep-trau-an-nhon-tay",
+    "title": "BÁNH XÈO BẾP TRẤU ",
+    "subtitle": "Món ngon truyền thống đậm đà phong vị đồng quê thuộc mô hình du lịch Sắc màu làng quê",
+    "category": "cuisine",
+    "categoryName": "Ẩm thực & Đặc sản",
+    "summary": "Bánh xèo bếp trấu tại xã An Nhơn Tây là điểm nhấn ẩm thực đặc sắc thuộc mô hình du lịch cộng đồng 'Sắc màu làng quê', nơi du khách vừa thưởng thức bánh xèo giòn rụm vừa trực tiếp trải nghiệm đời sống nông thôn Nam Bộ.",
+    "content": [
+      "Bánh xèo bếp trấu tại xã An Nhơn Tây là một điểm nhấn ẩm thực truyền thống thuộc mô hình du lịch cộng đồng An Nhơn Tây - Sắc màu làng quê (TP.HCM). Món ăn này tái hiện không gian bếp núc miệt vườn Nam Bộ xưa, nơi du khách vừa được thưởng thức đặc sản dân dã vừa trực tiếp trải nghiệm đời sống nông thôn vùng đất thép.",
+      "Cách chế biến thủ công truyền thống: Người dân địa phương sử dụng lò đất đun bằng vỏ trấu và củi khô thay cho bếp hiện đại. Nhiệt lượng từ tro trấu âm ỉ, giữ chảo gang nóng đều, giúp vỏ bánh chín vàng ươm, giòn rụm tự nhiên và thoang thoảng mùi khói bếp đặc trưng.",
+      "Nguyên liệu đậm chất vườn nhà: Bột bánh làm từ gạo xay pha nước cốt dừa béo ngậy kết hợp cùng bột nghệ vàng óng. Phần nhân tận dụng nguồn sản vật sẵn có tại địa phương như tép đồng, thịt ba rọi, đậu xanh, giá đỗ hoặc măng tươi Củ Chi, ăn kèm rổ rau rừng và rau vườn tươi non hái tại chỗ.",
+      "Trải nghiệm 'tự tay đổ bánh': Thay vì chỉ ngồi chờ phục vụ, du khách đến đây có thể trực tiếp ngồi bên bếp lửa hồng, tự tay tráng bột, lắng nghe tiếng bánh nổ 'xèo xèo' vui tai và thưởng thức thành quả nóng hổi ngay khi vừa ra lò."
     ],
-    coverImage: "/CuChi/assets/aistudio/media_articles/media7.jpg",
-    imageCaption:
-      "Chùm chôm chôm chín mọng ngọt lịm trong vườn sinh thái Trung An An Nhơn Tây",
-    imageCredit: "Hội Nông dân Xã Trung An, An Nhơn Tây",
-    author: "Phan Khánh Linh (Lớp 12A5)",
-    locationId: "loc-7",
-    sources: [OFFICIAL_SOURCES[0], OFFICIAL_SOURCES[2]],
-    tags: ["Vườn trái cây", "Trung An", "Sông Sài Gòn", "Miệt vườn Nam Bộ"],
-    status: "verified",
-    updatedAt: "2026-10-14",
-    featured: false,
-    highlights: [
-      "Thời điểm lý tưởng: Tháng 5 – Tháng 8 (mùa trái cây chín rộ)",
-      "Loại quả chủ lực: Măng cụt, chôm chôm, dâu da, mít nghệ",
-      "Trải nghiệm: Hái trái tại vườn, thưởng thức ẩm thực đồng quê",
+    "coverImage": "https://cdn2.tuoitre.vn/tcdulichtphcm/media/upload/1-2024/images/2024-01-02/b--nh-x--o-qu---nh---1-1704185989-848-width660height440.jpg",
+    "imageCaption": "Chảo bánh xèo vàng ươm giòn rụm trên bếp lò trấu truyền thống tại xã An Nhơn Tây",
+    "imageCredit": "Tạp chí Du lịch TP.HCM & Du lịch cộng đồng Sắc màu làng quê",
+    "author": "Trần Hà Phụng Nhi (Lớp 12A5)",
+    "sources": [
+      {
+        "id": "src-3",
+        "name": "Sở Du lịch Thành phố Hồ Chí Minh",
+        "organization": "Trung tâm Xúc tiến Du lịch TP.HCM (Visit HCMC)",
+        "url": "https://visithcmc.vn",
+        "publishDate": "2026-03-20",
+        "verifiedDate": "2026-10-19",
+        "supportedFacts": [
+          "Hành trình du lịch đường sông Sài Gòn đi An Nhơn Tây",
+          "Làng nghề Bánh tráng Phú Hòa Đông và đan lát mây tre Thái Mỹ",
+          "Đặc sản ẩm thực Bò tơ An Nhơn Tây và củ mì luộc chấm muối mè"
+        ]
+      }
     ],
+    "tags": [
+      "Bánh xèo bếp trấu",
+      "An Nhơn Tây",
+      "Ẩm thực Nam Bộ",
+      "Sắc màu làng quê",
+      "Rau rừng"
+    ],
+    "status": "verified",
+    "updatedAt": "2026-11-20",
+    "highlights": [
+      "Điểm nhấn mô hình “Sắc màu làng quê”: Bánh xèo bếp trấu tái hiện không gian bếp núc miệt vườn Nam Bộ xưa trong hoạt động du lịch cộng đồng tại xã An Nhơn Tây.",
+      "Kỹ thuật đun bằng lò đất và vỏ trấu: Nhiệt lượng từ tro trấu cháy âm ỉ giữ chảo gang nóng đều, giúp vỏ bánh chín vàng, giòn tự nhiên và mang hương khói bếp đặc trưng.",
+      "Nguyên liệu bản địa phong phú: Bột gạo xay pha nước cốt dừa và bột nghệ; nhân bánh dùng tép đồng, thịt ba rọi, đậu xanh, giá đỗ hoặc măng tươi Củ Chi, ăn kèm rau rừng và rau vườn.",
+      "Trải nghiệm tự tay đổ bánh tại bếp: Người tham gia được ngồi bên bếp trấu tự tráng bột trên chảo gang và thưởng thức bánh nóng ngay khi vừa chín."
+    ]
   },
   {
-    id: "art-8",
-    slug: "lang-nghe-dan-lat-may-tre-thai-my",
-    title: "LÀNG NGHỀ ĐAN LÁT THÁI MỸ — TÀI HOA BÀN TAY NGHỆ NHÂN",
-    subtitle: "Nghề thủ công mỹ nghệ mộc mạc gìn giữ cốt cách thôn dã Nam Bộ",
-    category: "culture",
-    categoryName: "Văn hóa & Đời sống",
-    summary:
-      "Xã Thái Mỹ nằm ở vùng giáp ranh tỉnh Tây Ninh, nổi tiếng với nghề đan lát mây tre lá truyền thống. Từ những nan tre mộc mạc, bàn tay nghệ nhân tạo nên những sản phẩm gia dụng và mỹ nghệ tinh xảo.",
-    content: [
-      "Nghề đan lát ở Thái Mỹ đã có từ thế kỷ 19, gắn liền với cuộc sống mưu sinh của nhiều thế hệ nông dân. Từ cọng tre, cọng trúc, sợi mây lấy từ rừng gò, người thợ Thái Mỹ đã khéo léo chuốt vót, phơi nắng rồi đan thành thúng, mủng, xảo, bồ, rế, giỏ xách.",
-      "Trong thời kỳ kháng chiến, người thợ đan lát Thái Mỹ còn bí mật đan những chiếc giỏ ngụy trang, phên tre gia cố vách hầm địa đạo giúp bộ đội ẩn nấp an toàn.",
-      "Ngày nay, sản phẩm đan lát Thái Mỹ không chỉ phục vụ đời sống nông nghiệp mà đã vươn lên thành hàng thủ công mỹ nghệ trang trí nội thất cao cấp và đồ lưu niệm cho du khách quốc tế.",
+    "id": "art-10",
+    "slug": "rach-bu-cap-net-duyen-song-nuoc-an-nhon-tay",
+    "title": "RẠCH BÙ CẠP — NÉT DUYÊN SÔNG NƯỚC MỘC MẠC GIỮA LÒNG AN NHƠN TÂY",
+    "subtitle": "Nhịp chèo khua nhẹ dưới tán dừa nước xanh rì, mở ra không gian miệt vườn bình yên ven sông Sài Gòn",
+    "category": "nature",
+    "categoryName": "Thiên nhiên & Sinh thái",
+    "summary": "Rạch Bù Cạp mang vẻ đẹp sông nước nguyên sơ, yên bình với hệ sinh thái thực vật phong phú và những rặng dừa nước xanh mát, là điểm đến du lịch sinh thái cộng đồng tiêu biểu của xã An Nhơn Tây.",
+    "content": [
+      "Rạch Bù Cạp là nhánh rạch tự nhiên thông ra sông Sài Gòn, nằm trên địa bàn xã An Nhơn Tây, mang vẻ đẹp sông nước nguyên sơ, êm ả và thanh bình quanh năm.",
+      "Cảnh quan đặc trưng nơi đây là những rặng dừa nước bản địa xanh mướt trải dài hai bên bờ, thảm thực vật phù sa trù phú và không gian thiên nhiên trong lành, mộc mạc.",
+      "Du khách đến Rạch Bù Cạp có thể trải nghiệm các hoạt động dân dã thú vị như chèo xuồng ba lá lướt nhẹ dưới tán dừa nước, câu cá thư giãn, khám phá hệ sinh thái miệt vườn Nam Bộ và hòa mình vào nhịp sống bình dị của người dân quê.",
+      "Ẩm thực miệt vườn tại đây vô cùng phong phú với các món ăn đồng quê như cá nướng trui, gỏi ngó sen tôm thịt, khoai mì hấp nước cốt dừa và các loại trái cây hái tại vườn.",
+      "Rạch Bù Cạp đang trở thành điểm đến sinh thái cộng đồng hấp dẫn, góp phần giới thiệu vẻ đẹp thiên nhiên và văn hóa sông nước của vùng đất An Nhơn Tây đến bạn bè gần xa."
     ],
-    coverImage: "/CuChi/assets/aistudio/media_articles/media8.jpg",
-    imageCaption:
-      "Sản phẩm mây tre đan lát thủ công tinh tế mộc mạc tại xã Thái Mỹ",
-    imageCredit: "UBND Xã Thái Mỹ, An Nhơn Tây",
-    author: "Nguyễn Tường Lam (Lớp 12A5)",
-    locationId: "loc-5",
-    sources: [OFFICIAL_SOURCES[0]],
-    tags: ["Đan lát", "Thái Mỹ", "Mây tre đan", "Thủ công mỹ nghệ"],
-    status: "verified",
-    updatedAt: "2026-10-12",
-    featured: false,
-    highlights: [
-      "Nguyên liệu chính: Tre gai, trúc, mây rừng tự nhiên",
-      "Sản phẩm tiêu biểu: Thúng, bồ, xảo mây tre, đèn thủ công mỹ nghệ",
-      "Ý nghĩa: Lưu giữ bản sắc văn hóa làng quê Nam Bộ",
+    "coverImage": "https://images2.thanhnien.vn/528068263637045248/2026/2/8/82-du-lic-4-17705407568831689997757.jpg",
+    "imageCaption": "Khung cảnh sông nước thanh bình rợp bóng dừa nước tại Rạch Bù Cạp, xã An Nhơn Tây",
+    "imageCredit": "Báo Thanh Niên & Du lịch cộng đồng An Nhơn Tây",
+    "author": "Phan Khánh Linh (Lớp 12A5)",
+    "sources": [
+      {
+        "id": "src-1",
+        "name": "Cổng thông tin điện tử UBND Huyện An Nhơn Tây",
+        "organization": "Ủy ban Nhân dân Huyện An Nhơn Tây, TP. Hồ Chí Minh",
+        "url": "https://cuchi.hochiminhcity.gov.vn",
+        "publishDate": "2026-01-15",
+        "verifiedDate": "2026-10-18",
+        "supportedFacts": [
+          "Thông tin đơn vị hành chính, địa giới, dân số và cơ cấu kinh tế địa phương",
+          "Định hướng phát triển du lịch sinh thái nông nghiệp và làng nghề truyền thống"
+        ]
+      },
+      {
+        "id": "src-3",
+        "name": "Sở Du lịch Thành phố Hồ Chí Minh",
+        "organization": "Trung tâm Xúc tiến Du lịch TP.HCM (Visit HCMC)",
+        "url": "https://visithcmc.vn",
+        "publishDate": "2026-03-20",
+        "verifiedDate": "2026-10-19",
+        "supportedFacts": [
+          "Hành trình du lịch đường sông Sài Gòn đi An Nhơn Tây",
+          "Làng nghề Bánh tráng Phú Hòa Đông và đan lát mây tre Thái Mỹ",
+          "Đặc sản ẩm thực Bò tơ An Nhơn Tây và củ mì luộc chấm muối mè"
+        ]
+      }
     ],
+    "tags": [
+      "Rạch Bù Cạp",
+      "An Nhơn Tây",
+      "Dừa nước",
+      "Du lịch sinh thái",
+      "Sông Sài Gòn"
+    ],
+    "status": "verified",
+    "updatedAt": "2026-11-19",
+    "featured": true,
+    "highlights": [
+      "Nhánh rạch tự nhiên thông ra sông Sài Gòn: Nằm trên địa bàn xã An Nhơn Tây, giữ được nét sông nước nguyên sơ, êm ả với thảm thực vật phù sa ven bờ.",
+      "Cảnh quan rặng dừa nước đặc trưng: Hai bên bờ rạch phủ xanh bởi những rặng dừa nước bản địa, tạo không gian miệt vườn yên bình và trong lành.",
+      "Trải nghiệm sinh thái cộng đồng: Du khách có thể chèo xuồng ba lá dưới tán dừa nước, câu cá thư giãn và thưởng thức ẩm thực đồng quê như cá nướng trui, gỏi ngó sen tôm thịt, khoai mì hấp."
+    ]
   },
+  {
+    "id": "art-1795156177354",
+    "slug": "-a-o-c-chi-b-n-nh",
+    "title": "ĐỊA ĐẠO CỦ CHI BẾN ĐÌNH",
+    "subtitle": "",
+    "category": "history",
+    "categoryName": "Lịch sử & Truyền thống",
+    "summary": " Địa đạo Bến Đình là một phần của hệ thống địa đạo Củ Chi nổi tiếng, nằm cách trung tâm thành phố Hồ Chí Minh khoảng 50km về phía Tây Bắc. Đây là một trong những địa đạo lớn nhất và phức tạp nhất trong cuộc chiến tranh Việt Nam với diện tích 17ha, do quân và dân Củ Chi đào xây dựng và phát triển từ thời kháng chiến chống Pháp cho đến chiến tranh Việt Nam.Với hệ thống hầm rộng gần 250km, bao gồm nhiều tầng và ngách khác nhau.",
+    "content": [
+      "Địa đạo Bến Đình là một phần quan trọng của hệ thống địa đạo Củ Chi, được hình thành và phát triển trong thời kỳ kháng chiến chống thực dân Pháp từ năm 1946 đến 1948. Ban đầu, hệ thống này chỉ là những đường hầm đơn giản, nhưng sau đó đã được mở rộng và phức tạp hơn trong thời kỳ chiến tranh chống Mỹ, phục vụ cho các hoạt động quân sự và sinh hoạt của quân và dân ta.",
+      " Địa đạo Bến Đình không chỉ là một hệ thống hầm trú an toàn mà còn là nơi sinh hoạt, học tập và thậm chí là bệnh viện dã chiến. Đường hầm còn có khả năng chống chịu đạn pháo và xe tăng nhờ cấu trúc 2-3 tầng. Ngoài ra, các lối ra vào bí mật và các cửa thông hơi cũng được ngụy trang kỹ lưỡng. Đặc biệt, các đoạn địa đạo chính có thể mở rộng ra sông Sài Gòn, giúp người dân có thể thoát hiểm sang vùng căn cứ Bến Cát trong tình huống nguy cấp.",
+      " Di tích địa đạo Bến Đình không chỉ là chứng nhân cho những chiến công vang dội trong dịp Tết Mậu Thân năm 1968 và chiến thắng mùa xuân năm 1975, mà còn là một kiệt tác kiến trúc có giá trị lịch sử đặc biệt. Được UNESCO vinh danh là Di sản thế giới, di tích này không chỉ giáo dục thế hệ trẻ về tinh thần quật cường của dân tộc mà còn là điểm sáng trong bản đồ di sản văn hóa toàn cầu.\n"
+    ],
+    "coverImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX6Jgz7Gl5I33mhk5Kxvvv02hNV9fgN_9PXm7Jn9LPWA&s=10",
+    "imageCaption": "ĐỊA ĐẠO CỦ CHI BẾN ĐÌNH",
+    "imageCredit": "Tư liệu Lớp 12A5",
+    "author": "Ban Biên tập Lớp 12A5",
+    "sources": [
+      {
+        "id": "src-1795156177354",
+        "name": "Cổng thông tin UBND Huyện An Nhơn Tây",
+        "organization": "UBND Huyện An Nhơn Tây",
+        "url": "https://cuchi.hochiminhcity.gov.vn",
+        "verifiedDate": "2026-11-20",
+        "supportedFacts": [
+          "Dữ liệu đã qua kiểm chứng"
+        ]
+      }
+    ],
+    "tags": [
+      "An Nhơn Tây"
+    ],
+    "status": "verified",
+    "updatedAt": "2026-11-20",
+    "highlights": [
+      "Căn cứ Huyện ủy Củ Chi: Hình thành từ giai đoạn 1946–1948 và mở rộng trong kháng chiến chống Mỹ, giữ vai trò đầu não chỉ huy và trú ẩn của lực lượng cách mạng tại địa phương.",
+      "Cấu trúc 2–3 tầng chịu đạn pháo: Đường hầm kết hợp khu sinh hoạt, học tập, bệnh viện dã chiến cùng hệ thống cửa thông hơi và lối thoát hiểm bí mật.",
+      "Kết nối chiến lược ra sông Sài Gòn: Các đoạn địa đạo chính có hướng mở ra sông Sài Gòn, tạo tuyến cơ động sang vùng căn cứ Bến Cát trong tình huống khẩn cấp.",
+      "Dấu ấn lịch sử Tết Mậu Thân 1968 – 1975: Là chứng nhân quan trọng của quần thể Di tích Quốc gia Đặc biệt Địa đạo Củ Chi, phục vụ công tác giáo dục truyền thống."
+    ]
+  },
+  {
+    "id": "art-1794922324395",
+    "slug": "ngh-a-trang-li-t-s-huy-n-c-chi-gi-c-ng-ng-n-thu-gi-a-l-ng-t-th-p-",
+    "title": "NGHĨA TRANG LIỆT SĨ HUYỆN CỦ CHI — GIẤC NGỦ NGÀN THU GIỮA LÒNG \"ĐẤT THÉP\"",
+    "subtitle": "",
+    "category": "history",
+    "categoryName": "Lịch sử & Truyền thống",
+    "summary": "Nghĩa trang Liệt sĩ huyện Củ Chi là nơi an nghỉ trang nghiêm của hàng ngàn anh hùng liệt sĩ đã hy sinh vì độc lập dân tộc trên vùng đất anh hùng. Công trình tọa lạc tại xã An Nhơn Tây, huyện Củ Chi, TP. Hồ Chí Minh.",
+    "content": [
+      "Tọa lạc: Mặt tiền Tỉnh lộ 15, xã An Nhơn Tây, huyện Củ Chi, TP. Hồ Chí Minh",
+      "Tổng diện tích: 9,4 hecta (được trùng tu, mở rộng khang trang giai đoạn 2011 – 2012)",
+      "Quy mô an nghỉ: Gần 8.000 phần mộ liệt sĩ (bao gồm gần 5.000 mộ có danh tính và hơn 3.000 mộ chưa xác định thông tin)\nNằm lặng lẽ bên tuyến đường Tỉnh lộ 15 lịch sử thuộc xã An Nhơn Tây, Nghĩa trang Liệt sĩ huyện Củ Chi là mái nhà chung thiêng liêng của hàng vạn chiến sĩ, đồng bào đã ngã xuống vì sự nghiệp giải phóng dân tộc. Giữa vùng đất Củ Chi từng hứng chịu mưa bom bão đạn, không gian nơi đây như một khoảng lặng bình yên, ôm ấp giấc ngủ ngàn thu của những người con trung hiếu.",
+      "Khác với các công trình đền đài tưởng niệm thuần túy, điểm nhấn xúc động nhất tại nghĩa trang chính là những dãy mộ phần thẳng tắp trải dài trên khuôn viên rộng hơn 9 hecta, hướng về Đài tưởng niệm Tổ quốc ghi công uy nghiêm. Bên cạnh những bia mộ khắc rõ họ tên, quê quán từ khắp mọi miền Tổ quốc, khu vực nhà thờ và bia ghi danh các liệt sĩ chưa xác định được thông tin luôn nghi ngút khói hương, gợi nhắc về những hy sinh thầm lặng mà vĩ đại.",
+      "Trải qua đợt nâng cấp, tôn tạo toàn diện vào những năm 2011 – 2012, cảnh quan nghĩa trang ngày càng xanh mát và trang trọng, trở thành điểm tựa tâm linh ấm áp cho thân nhân các gia đình chính sách mỗi dịp tìm về thăm viếng.",
+      "Vượt lên ý nghĩa của một nơi an táng, Nghĩa trang Liệt sĩ huyện Củ Chi hôm nay là một \"bài học lịch sử không lời\" sống động. Từng nén nhang được thắp lên nơi đây không chỉ là lời tri ân sâu sắc gửi đến thế hệ cha anh, mà còn nhắc nhở thế hệ trẻ về giá trị của hòa bình và trách nhiệm gìn giữ từng tấc đất quê hương.  \n"
+    ],
+    "coverImage": "https://salagardenhcm.com/wp-content/uploads/2024/10/nghia-trang-cu-chi-1.jpg",
+    "imageCaption": "NGHĨA TRANG LIỆT SĨ HUYỆN CỦ CHI — GIẤC NGỦ NGÀN THU GIỮA LÒNG \"ĐẤT THÉP\"",
+    "imageCredit": "Tư liệu Lớp 12A5",
+    "author": "Ban Biên tập Lớp 12A5",
+    "sources": [
+      {
+        "id": "src-1794922324395",
+        "name": "Cổng thông tin UBND Huyện An Nhơn Tây",
+        "organization": "UBND Huyện An Nhơn Tây",
+        "url": "https://cuchi.hochiminhcity.gov.vn",
+        "verifiedDate": "2026-11-17",
+        "supportedFacts": [
+          "Dữ liệu đã qua kiểm chứng"
+        ]
+      }
+    ],
+    "tags": [
+      "An Nhơn Tây"
+    ],
+    "status": "verified",
+    "updatedAt": "2026-11-17",
+    "highlights": [
+      "Không gian an nghỉ quy mô 9,4 ha: Tọa lạc mặt tiền Tỉnh lộ 15 (xã An Nhơn Tây), được trùng tu, mở rộng khang trang trong giai đoạn 2011–2012.",
+      "Gần 8.000 phần mộ liệt sĩ: Quy tụ gần 5.000 phần mộ có danh tính từ nhiều miền Tổ quốc và hơn 3.000 phần mộ chưa xác định thông tin hướng về Đài tưởng niệm Tổ quốc ghi công.",
+      "Khu nhà thờ & bia ghi danh trang nghiêm: Là điểm tựa tâm linh để thân nhân gia đình chính sách thăm viếng và là không gian giáo dục truyền thống “uống nước nhớ nguồn” cho thế hệ trẻ."
+    ]
+  }
+
 ];
 
 export const INITIAL_LOCATIONS: LocationPoint[] = [
+
   {
-    id: "loc-1",
-    name: "Địa đạo Bến Dược An Nhơn Tây",
-    category: "history",
-    categoryName: "Lịch sử & Di tích",
-    shortDescription:
-      "Căn cứ Khu ủy và Bộ Tư lệnh Quân khu Sài Gòn - Gia Định với đường hầm nguyên bản.",
-    fullDescription:
-      "Địa đạo Bến Dược là khu căn cứ đầu não được phục dựng và bảo tồn nguyên trạng. Nơi đây tái hiện chân thực đời sống sinh hoạt, cứu chữa thương binh và hội họp dưới lòng đất kiên cố.",
-    lat: 11.1444,
-    lng: 106.4631,
-    address: "Ấp Phú Hiệp, Xã Phú Mỹ Hưng, Huyện An Nhơn Tây, TP. Hồ Chí Minh",
-    coverImage: "/CuChi/assets/aistudio/media_articles/media1.jpg",
-    openingHours: "07:00 – 17:00 hằng ngày",
-    ticketPrice: "35.000 VNĐ (Khách Việt Nam) / 125.000 VNĐ (Khách quốc tế)",
-    sources: [OFFICIAL_SOURCES[1], OFFICIAL_SOURCES[3]],
-    verifiedDate: "2026-10-18",
-    status: "verified",
-    articleSlug: "dia-dao-cu-chi-huyen-thoai-dat-thep",
+    "id": "loc-1",
+    "name": "Đền Bến Dược",
+    "category": "history",
+    "categoryName": "Di tích",
+    "shortDescription": "Công trình tưởng niệm các anh hùng, liệt sĩ đã hy sinh vì sự nghiệp giải phóng dân tộc trên vùng đất Củ Chi – Sài Gòn – Chợ Lớn – Gia Định.",
+    "fullDescription": "Đền Bến Dược tọa lạc tại ấp Phú Hiệp, xã An Nhơn Tây (thuộc khuôn viên Khu Di tích Lịch sử Địa đạo Củ Chi). Công trình gồm cổng tam quan, nhà văn bia khắc bài văn bia của cố Giáo sư Trần Văn Giàu và tháp 9 tầng cao 39m. Bên trong đền chính khắc ghi tên tuổi 44.752 anh hùng, liệt sĩ đã ngã xuống qua hai cuộc kháng chiến.",
+    "lat": 11.1461,
+    "lng": 106.4597,
+    "address": "Ấp Phú Hiệp, xã An Nhơn Tây, TP. Hồ Chí Minh",
+    "coverImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRX-6rZBuYe9bChuJZg4uNzxNwjbsy3TELrZ5cY6VL7PA&s=10",
+    "openingHours": "07:00 – 17:00 hằng ngày",
+    "ticketPrice": "Miễn phí vào viếng đền",
+    "sources": [
+      {
+        "id": "src-2",
+        "name": "Khu Di tích Lịch sử Địa đạo Củ Chi",
+        "organization": "Ban Quản lý Khu Di tích Lịch sử Địa đạo Củ Chi",
+        "url": "http://diadaocuchi.com.vn",
+        "publishDate": "2023-12-10",
+        "verifiedDate": "2026-11-28",
+        "supportedFacts": [
+          "Tọa lạc tại ấp Phú Hiệp, xã An Nhơn Tây, TP. Hồ Chí Minh",
+          "Đền Tưởng niệm Liệt sĩ Bến Dược ghi danh 44.752 liệt sĩ hy sinh vì Tổ quốc"
+        ]
+      }
+    ],
+    "verifiedDate": "2026-11-28",
+    "status": "verified"
   },
   {
-    id: "loc-2",
-    name: "Đền Tưởng niệm Liệt sĩ Bến Dược",
-    category: "history",
-    categoryName: "Lịch sử & Di tích",
-    shortDescription:
-      "Đền thiêng khắc tên 44.752 liệt sĩ hy sinh trên chiến trường Sài Gòn - Chợ Lớn - Gia Định.",
-    fullDescription:
-      "Công trình kiến trúc tưởng niệm tôn nghiêm với cổng tam quan, nhà bia khắc văn bia của cố Giáo sư Trần Văn Giàu và tháp 9 tầng cao 39m vút lên trời xanh.",
-    lat: 11.1462,
-    lng: 106.4645,
-    address:
-      "Bên bờ sông Sài Gòn, Xã Phú Mỹ Hưng, Huyện An Nhơn Tây, TP. Hồ Chí Minh",
-    coverImage: "/CuChi/assets/aistudio/media_articles/media2.jpg",
-    openingHours: "07:30 – 17:00 hằng ngày",
-    ticketPrice: "Miễn phí vào viếng đền",
-    sources: [OFFICIAL_SOURCES[1]],
-    verifiedDate: "2026-10-18",
-    status: "verified",
-    articleSlug: "den-tuong-niem-liet-si-ben-duoc",
+    "id": "loc-2",
+    "name": "Địa đạo Bến Đình",
+    "category": "history",
+    "categoryName": "Di tích",
+    "shortDescription": "Căn cứ Huyện ủy Củ Chi trong thời kỳ kháng chiến, thuộc quần thể Di tích Quốc gia Đặc biệt Địa đạo Củ Chi.",
+    "fullDescription": "Địa đạo Bến Đình nằm tại ấp Bến Đình, xã Nhuận Đức, TP. Hồ Chí Minh (nằm dọc tuyến Tỉnh lộ 15 bên sông Sài Gòn, thuộc huyện Củ Chi cũ, tiếp giáp lân cận xã An Nhơn Tây). Đây từng là căn cứ lãnh đạo của Huyện ủy Củ Chi với hệ thống đường hầm 3 tầng, bếp Hoàng Cầm và các công sự chiến đấu kiên cố.",
+    "lat": 11.0502,
+    "lng": 106.51,
+    "address": "Ấp Bến Đình, xã Nhuận Đức, TP. Hồ Chí Minh (ngoài ranh giới xã An Nhơn Tây)",
+    "coverImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE4G1Tc0Rtc-FVtNwDVCcKQivayBc1Tn1eOoJaMxqwOQ&s=10",
+    "openingHours": "07:00 – 17:00 hằng ngày",
+    "ticketPrice": "35.000 VNĐ (Khách Việt Nam) / 125.000 VNĐ (Khách quốc tế)",
+    "sources": [
+      {
+        "id": "src-2",
+        "name": "Khu Di tích Lịch sử Địa đạo Củ Chi",
+        "organization": "Ban Quản lý Khu Di tích Lịch sử Địa đạo Củ Chi",
+        "url": "http://diadaocuchi.com.vn",
+        "publishDate": "2023-12-10",
+        "verifiedDate": "2026-11-28",
+        "supportedFacts": [
+          "Tọa lạc tại ấp Bến Đình, xã Nhuận Đức, huyện Củ Chi cũ, dọc Tỉnh lộ 15",
+          "Thuộc quần thể Di tích Quốc gia Đặc biệt Địa đạo Củ Chi"
+        ]
+      }
+    ],
+    "verifiedDate": "2026-11-28",
+    "status": "verified"
   },
   {
-    id: "loc-3",
-    name: "Địa đạo Bến Đình An Nhơn Tây",
-    category: "history",
-    categoryName: "Lịch sử & Di tích",
-    shortDescription:
-      "Căn cứ Huyện ủy An Nhơn Tây nằm bên sông Sài Gòn, gần trung tâm thành phố hơn.",
-    fullDescription:
-      "Nằm tại xã Nhuận Đức, Bến Đình là căn cứ của Huyện ủy An Nhơn Tây trong những năm tháng chống càn quét khốc liệt. Nơi đây có trường bắn thể thao quốc phòng và hệ thống bẫy hầm phong phú.",
-    lat: 11.0561,
-    lng: 106.5273,
-    address:
-      "Xã Nhuận Đức, Huyện An Nhơn Tây, TP. Hồ Chí Minh (Cách Bến Dược khoảng 13km)",
-    coverImage: "/CuChi/assets/aistudio/media_articles/media3.jpg",
-    openingHours: "07:30 – 17:00 hằng ngày",
-    ticketPrice: "35.000 VNĐ / vé tham quan",
-    sources: [OFFICIAL_SOURCES[1]],
-    verifiedDate: "2026-10-18",
-    status: "verified",
-    articleSlug: "dia-dao-cu-chi-huyen-thoai-dat-thep",
+    "id": "loc-3",
+    "name": "Nghĩa trang Liệt sĩ huyện Củ Chi",
+    "category": "history",
+    "categoryName": "Di tích",
+    "shortDescription": "Nơi an nghỉ và tưởng niệm hàng nghìn anh hùng, liệt sĩ đã hy sinh qua các cuộc kháng chiến tại vùng Đất Thép Củ Chi.",
+    "fullDescription": "Nghĩa trang Liệt sĩ huyện Củ Chi tọa lạc ven tuyến đường Tỉnh lộ 15 thuộc địa bàn xã An Nhơn Tây, TP. Hồ Chí Minh. Đây là nơi quy tụ, an nghỉ của hàng nghìn liệt sĩ đã chiến đấu và hy sinh trên chiến trường Củ Chi, mang giá trị sâu sắc về truyền thống uống nước nhớ nguồn của nhân dân địa phương.",
+    "lat": 11.097,
+    "lng": 106.51,
+    "address": "Đường Tỉnh lộ 15, xã An Nhơn Tây, TP. Hồ Chí Minh",
+    "coverImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoGBhLtQlXflYVFSNIzQu9h9dazUNBGaZKF409pBUpmQ&s=10",
+    "openingHours": "07:00 – 17:00 hằng ngày",
+    "ticketPrice": "Miễn phí",
+    "sources": [
+      {
+        "id": "src-1",
+        "name": "Cổng thông tin điện tử & Ban Quản lý Nghĩa trang",
+        "organization": "Xã An Nhơn Tây, TP. Hồ Chí Minh",
+        "url": "https://hochiminhcity.gov.vn",
+        "publishDate": "2024-07-27",
+        "verifiedDate": "2026-11-28",
+        "supportedFacts": [
+          "Nằm trên tuyến đường Tỉnh lộ 15, xã An Nhơn Tây, TP. Hồ Chí Minh",
+          "Nơi yên nghỉ của hàng nghìn anh hùng, liệt sĩ vùng Đất Thép"
+        ]
+      }
+    ],
+    "verifiedDate": "2026-11-28",
+    "status": "verified"
   },
   {
-    id: "loc-4",
-    name: "Làng nghề Bánh tráng Phú Hòa Đông",
-    category: "culture",
-    categoryName: "Văn hóa & Làng nghề",
-    shortDescription:
-      "Làng nghề bánh tráng thủ công trăm năm nổi tiếng dẻo thơm khắp cả nước.",
-    fullDescription:
-      "Tập trung hàng trăm hộ gia đình làm nghề tráng bánh truyền thống kết hợp công nghệ hiện đại. Du khách có thể tận mắt xem và thử tự tay tráng bánh.",
-    lat: 11.0542,
-    lng: 106.5925,
-    address: "Tỉnh lộ 15, Xã Phú Hòa Đông, Huyện An Nhơn Tây, TP. Hồ Chí Minh",
-    coverImage: "/CuChi/assets/aistudio/media_articles/media4.jpg",
-    openingHours: "06:00 – 18:00 hằng ngày",
-    ticketPrice: "Miễn phí tham quan lò bánh",
-    sources: [OFFICIAL_SOURCES[0], OFFICIAL_SOURCES[2]],
-    verifiedDate: "2026-10-17",
-    status: "verified",
-    articleSlug: "lang-banh-trang-phu-hoa-dong",
-  },
-  {
-    id: "loc-5",
-    name: "Làng nghề Mây tre đan Thái Mỹ",
-    category: "culture",
-    categoryName: "Văn hóa & Làng nghề",
-    shortDescription:
-      "Làng nghề đan lát thủ công mỹ nghệ mộc mạc giàu truyền thống.",
-    fullDescription:
-      "Nơi sản xuất các vật dụng tre nứa tinh xảo từ bàn tay khéo léo của các nghệ nhân cao niên xã Thái Mỹ.",
-    lat: 10.9835,
-    lng: 106.4217,
-    address: "Xã Thái Mỹ, Huyện An Nhơn Tây, TP. Hồ Chí Minh",
-    coverImage: "/CuChi/assets/aistudio/media_articles/media5.png",
-    openingHours: "08:00 – 17:00 hằng ngày",
-    ticketPrice: "Miễn phí tham quan",
-    sources: [OFFICIAL_SOURCES[0]],
-    verifiedDate: "2026-10-17",
-    status: "verified",
-    articleSlug: "lang-nghe-dan-lat-may-tre-thai-my",
-  },
-  {
-    id: "loc-6",
-    name: "Nông trang Xanh Green Noen",
-    category: "nature",
-    categoryName: "Thiên nhiên & Sinh thái",
-    shortDescription:
-      "Trang trại nông nghiệp hữu cơ công nghệ cao kết hợp dã ngoại sinh thái.",
-    fullDescription:
-      "Trải rộng hơn 20 hecta với khu nuôi trồng nấm ăn, vườn dưa lưới mát lành, đồi cừu xinh xắn và các hoạt động trải nghiệm làm nông dân thực thụ.",
-    lat: 11.1092,
-    lng: 106.5188,
-    address: "Ấp Bến Đinh, Xã An Nhơn Tây, Huyện An Nhơn Tây, TP. Hồ Chí Minh",
-    coverImage: "/CuChi/assets/aistudio/media_articles/media6.png",
-    openingHours: "08:00 – 17:30",
-    ticketPrice: "50.000 VNĐ / Người lớn",
-    sources: [OFFICIAL_SOURCES[0], OFFICIAL_SOURCES[2]],
-    verifiedDate: "2026-10-18",
-    status: "verified",
-    articleSlug: "nong-trang-xanh-green-noen-va-du-lich-sinh-thai",
-  },
-  {
-    id: "loc-7",
-    name: "Vườn cây ăn trái Trung An",
-    category: "nature",
-    categoryName: "Thiên nhiên & Sinh thái",
-    shortDescription:
-      "Vựa trái cây miệt vườn ven sông Sài Gòn với chôm chôm, măng cụt trĩu cành.",
-    fullDescription:
-      "Khu vực tập trung nhiều nhà vườn sinh thái thoáng mát đón gió sông, nơi du khách vừa thưởng thức trái chín vừa đắm chìm trong không gian thanh bình.",
-    lat: 11.0664,
-    lng: 106.6358,
-    address: "Đường Sông Lu, Xã Trung An, Huyện An Nhơn Tây, TP. Hồ Chí Minh",
-    coverImage: "/CuChi/assets/aistudio/media_articles/media7.jpg",
-    openingHours: "07:00 – 18:00",
-    ticketPrice: "30.000 – 50.000 VNĐ (tùy mùa vụ và nhà vườn)",
-    sources: [OFFICIAL_SOURCES[0], OFFICIAL_SOURCES[2]],
-    verifiedDate: "2026-10-18",
-    status: "verified",
-    articleSlug: "vuon-trai-cay-trung-an-ven-song-sai-gon",
-  },
-  {
-    id: "loc-8",
-    name: "Quán Bò Tơ Xuân Đào An Nhơn Tây",
-    category: "cuisine",
-    categoryName: "Ẩm thực & Đặc sản",
-    shortDescription:
-      "Địa chỉ ẩm thực bò tơ An Nhơn Tây gia truyền nổi danh dọc tuyến Quốc lộ 22.",
-    fullDescription:
-      "Nơi phục vụ các món bò tơ luộc cuốn rau rừng, bò nướng y than hoa, lẩu bò tơ thơm lừng với chất lượng thịt bò mềm ngọt chuẩn vị truyền thống.",
-    lat: 10.9702,
-    lng: 106.5054,
-    address:
-      "Khu phố 2, Quốc lộ 22, Thị trấn An Nhơn Tây, Huyện An Nhơn Tây, TP. Hồ Chí Minh",
-    coverImage: "/CuChi/assets/aistudio/media_articles/media8.jpg",
-    openingHours: "08:30 – 21:00 hằng ngày",
-    ticketPrice: "150.000 – 300.000 VNĐ / người",
-    sources: [OFFICIAL_SOURCES[2]],
-    verifiedDate: "2026-10-18",
-    status: "verified",
-    articleSlug: "dac-san-am-thuc-bo-to-cu-chi",
-  },
+    "id": "loc-4",
+    "name": "Làng nghề đan đát truyền thống Ấp Gót Chàng",
+    "category": "culture",
+    "categoryName": "Văn hóa",
+    "shortDescription": "Nghề thủ công đan lát tre, trúc, mây truyền thống lâu đời được các hộ gia đình tại ấp Gót Chàng, xã An Nhơn Tây gìn giữ.",
+    "fullDescription": "Làng nghề đan đát truyền thống tại ấp Gót Chàng, xã An Nhơn Tây gắn liền với đời sống nông thôn vùng Củ Chi qua nhiều thế hệ. Từ nguyên liệu tre, trúc, mây tự nhiên, người thợ tạo nên các sản phẩm thủ công phục vụ sinh hoạt và sản xuất nông nghiệp như rổ, rá, thúng, nia, giỏ tráp. Địa phương đã thành lập Tổ hợp tác đan đát ấp Gót Chàng nhằm liên kết các hộ làm nghề, bảo tồn nét văn hóa truyền thống và ổn định sinh kế cho người dân.",
+    "lat": 11.0825,
+    "lng": 106.485,
+    "address": "Ấp Gót Chàng, xã An Nhơn Tây, TP. Hồ Chí Minh",
+    "coverImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTg6xcwJiMUdgcjrEcVz7a1H7CJycTnDfmW9z_XdVskTg&s=10",
+    "sources": [
+      {
+        "id": "src-3",
+        "name": "Báo Dân Việt — Bảo tồn nghề đan đát ấp Gót Chàng",
+        "organization": "Hội Nông dân Việt Nam",
+        "url": "https://danviet.vn",
+        "publishDate": "2024-05-15",
+        "verifiedDate": "2026-11-28",
+        "supportedFacts": [
+          "Tổ hợp tác đan đát tại ấp Gót Chàng, xã An Nhơn Tây tập hợp các hộ gia đình giữ nghề thủ công truyền thống",
+          "Sản phẩm thủ công từ tre, trúc, mây như rổ, rá, thúng, nia phục vụ đời sống và nông nghiệp"
+        ]
+      }
+    ],
+    "verifiedDate": "2026-11-28",
+    "status": "verified"
+  }
+
 ];
 
 export const INITIAL_MEDIA_GALLERY: MediaItem[] = [
   {
-    id: "med-1",
-    title: "Cửa hầm bí mật Địa đạo An Nhơn Tây",
-    url: "/CuChi/assets/aistudio/media_articles/media1.jpg",
-    type: "image",
-    category: "Lịch sử",
-    caption:
-      "Du khách trải nghiệm khám phá cửa hầm ngụy trang tinh vi tại Địa đạo Bến Dược",
-    source: "Tư liệu Ban Quản lý Khu Di tích Lịch sử Địa đạo An Nhơn Tây",
-    credit: "Khu Di tích Địa đạo An Nhơn Tây",
-    verifiedDate: "2026-10-18",
+    "id": "med-1795156570318",
+    "title": "NGHĨA TRANG LIỆT SĨ HUYỆN CỦ CHI",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXXNMRjg2rvoeAFn3LaLKIeEjtwO7BP1l6r2yvn8ltyQ&s=10",
+    "type": "image",
+    "category": "Lịch sử",
+    "caption": "NGHĨA TRANG LIỆT SĨ HUYỆN CỦ CHI",
+    "source": "Lớp 12A5",
+    "credit": "Học sinh 12A5 chụp thực tế",
+    "verifiedDate": "2026-11-20"
   },
   {
-    id: "med-2",
-    title: "Toàn cảnh Đền Bến Dược bên sông Sài Gòn",
-    url: "/CuChi/assets/aistudio/media_articles/media2.jpg",
-    type: "image",
-    category: "Lịch sử",
-    caption:
-      "Kiến trúc đền tưởng niệm uy nghiêm với ngói đỏ truyền thống và cây xanh rợp bóng",
-    source: "Sở Du lịch Thành phố Hồ Chí Minh",
-    credit: "Visit HCMC",
-    verifiedDate: "2026-10-18",
+    "id": "med-1795156539250",
+    "title": "RẠCH BÙ CẠP",
+    "url": "https://images2.thanhnien.vn/528068263637045248/2026/2/8/82-du-lich-8-17705413421011294751792.jpg",
+    "type": "image",
+    "category": "Lịch sử",
+    "caption": "RẠCH BÙ CẠP",
+    "source": "Lớp 12A5",
+    "credit": "Học sinh 12A5 chụp thực tế",
+    "verifiedDate": "2026-11-20"
   },
   {
-    id: "med-3",
-    title: "Phơi bánh tráng tại Phú Hòa Đông",
-    url: "/CuChi/assets/aistudio/media_articles/media3.jpg",
-    type: "image",
-    category: "Văn hóa",
-    caption: "Những liếp bánh tráng phơi nối dài dưới nắng vàng ngoại ô An Nhơn Tây",
-    source: "Hội Nông dân Xã Phú Hòa Đông",
-    credit: "UBND Xã Phú Hòa Đông",
-    verifiedDate: "2026-10-17",
+    "id": "med-1795156493956",
+    "title": "BÁNH XÈO BẾP TRẤU",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuAsVW8tEsAJIX-H8UX_U5ChBwvPTVNQweGx7ox4qVug&s=10",
+    "type": "image",
+    "category": "Lịch sử",
+    "caption": "BÁNH XÈO BẾP TRẤU",
+    "source": "Lớp 12A5",
+    "credit": "Học sinh 12A5 chụp thực tế",
+    "verifiedDate": "2026-11-20"
   },
   {
-    id: "med-4",
-    title: "Thịt bò tơ cuốn bánh tráng rau rừng",
-    url: "/CuChi/assets/aistudio/media_articles/media4.jpg",
-    type: "image",
-    category: "Ẩm thực",
-    caption:
-      "Đĩa bò tơ cuốn bánh tráng kèm rau sông An Nhơn Tây và chén mắm nêm thơm nồng",
-    source: "Hiệp hội Ẩm thực TP. Hồ Chí Minh",
-    credit: "Sở Du lịch TP.HCM",
-    verifiedDate: "2026-10-18",
+    "id": "med-1795156436200",
+    "title": "LÀNG NGHỀ ĐAN ĐÁT TRUYỀN THỐNG ẤP GÓT CHÀNG",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjvbqrXop4KrNb1YfYCLD7USP6mtM2t8d7TjrINIy47g&s=10",
+    "type": "image",
+    "category": "Lịch sử",
+    "caption": "LÀNG NGHỀ ĐAN ĐÁT TRUYỀN THỐNG ẤP GÓT CHÀNG",
+    "source": "Lớp 12A5",
+    "credit": "Học sinh 12A5 chụp thực tế",
+    "verifiedDate": "2026-11-20"
   },
   {
-    id: "med-5",
-    title: "Củ mì luộc chấm muối mè kháng chiến",
-    url: "/CuChi/assets/aistudio/media_articles/media5.png",
-    type: "image",
-    category: "Ẩm thực",
-    caption: "Món củ mì hấp nước cốt dừa dân dã nhưng đậm sâu ký ức lịch sử",
-    source: "Khu Di tích Địa đạo An Nhơn Tây",
-    credit: "Khu Di tích An Nhơn Tây",
-    verifiedDate: "2026-10-16",
+    "id": "med-1795156379368",
+    "title": "Nông Trang Xanh (Green Noen)",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCUpLeDghf5S2ntehHmHwCccPA-m8laBTguNZwiHNK3Q&s=10",
+    "type": "image",
+    "category": "Lịch sử",
+    "caption": "Nông Trang Xanh (Green Noen)",
+    "source": "Lớp 12A5",
+    "credit": "Học sinh 12A5 chụp thực tế",
+    "verifiedDate": "2026-11-20"
   },
   {
-    id: "med-6",
-    title: "Nông trại sinh thái Green Noen",
-    url: "/CuChi/assets/aistudio/media_articles/media6.png",
-    type: "image",
-    category: "Thiên nhiên",
-    caption:
-      "Cảnh quan thảo nguyên thanh bình cùng đàn dê cừu tại Green Noen An Nhơn Tây",
-    source: "Nông trang Xanh Green Noen",
-    credit: "Ban Quản trị Green Noen",
-    verifiedDate: "2026-10-15",
+    "id": "med-1795156355679",
+    "title": "CỦ MÌ NƯỚC CỐT DỪA",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOw9edTJ_e3MMSYOudD45gOSya55gEpF0QGHWjnIg7mg&s=10",
+    "type": "image",
+    "category": "Lịch sử",
+    "caption": "CỦ MÌ NƯỚC CỐT DỪA",
+    "source": "Lớp 12A5",
+    "credit": "Học sinh 12A5 chụp thực tế",
+    "verifiedDate": "2026-11-20"
   },
   {
-    id: "med-7",
-    title: "Miệt vườn cây trái Trung An trĩu cành",
-    url: "/CuChi/assets/aistudio/media_articles/media7.jpg",
-    type: "image",
-    category: "Thiên nhiên",
-    caption: "Vườn chôm chôm chín đỏ rực đón du khách trải nghiệm ngày hè",
-    source: "Trung tâm Khuyến nông An Nhơn Tây",
-    credit: "Hội Làm vườn Xã Trung An",
-    verifiedDate: "2026-10-18",
+    "id": "med-1795156338021",
+    "title": "ĐỀN BẾN DƯỢC",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2Wy_xWQsq7LvvR8gip4UaUNxMfIbaYJwVw2-0uyG4cQ&s=10",
+    "type": "image",
+    "category": "Lịch sử",
+    "caption": "ĐỀN BẾN DƯỢC",
+    "source": "Lớp 12A5",
+    "credit": "Học sinh 12A5 chụp thực tế",
+    "verifiedDate": "2026-11-20"
   },
   {
-    id: "med-8",
-    title: "Sản phẩm mây tre đan lát mỹ nghệ Thái Mỹ",
-    url: "/CuChi/assets/aistudio/media_articles/media8.jpg",
-    type: "image",
-    category: "Văn hóa",
-    caption:
-      "Các sản phẩm mây tre thủ công tinh xảo của nghệ nhân lão làng Thái Mỹ",
-    source: "Hợp tác xã Mây Tre Thái Mỹ",
-    credit: "UBND Xã Thái Mỹ",
-    verifiedDate: "2026-10-17",
+    "id": "med-1795156274802",
+    "title": "ĐỊA ĐẠO CỦ CHI ",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXUBrc_p47M-h8qx0RFFjKmqKKzQ3ZkyzomTYYmQuUXg&s=10",
+    "type": "image",
+    "category": "Lịch sử",
+    "caption": "ĐỊA ĐẠO CỦ CHI ",
+    "source": "Lớp 12A5",
+    "credit": "Học sinh 12A5 chụp thực tế",
+    "verifiedDate": "2026-11-20"
   },
+  {
+    "id": "med-1795156238867",
+    "title": "ĐỊA ĐẠO CỦ CHI BẾN ĐÌNH",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgrYsQ63a9-Q9olXmQynmIRMrv0sQWUUicl9mSmZ0G7g&s=10",
+    "type": "image",
+    "category": "Lịch sử",
+    "caption": "ĐỊA ĐẠO CỦ CHI BẾN ĐÌNH",
+    "source": "Lớp 12A5",
+    "credit": "Học sinh 12A5 chụp thực tế",
+    "verifiedDate": "2026-11-20"
+  }
 ];
 
 export const CLASS_12A5_MEMBERS: TeamMember[] = [
@@ -629,7 +776,7 @@ export const CLASS_12A5_MEMBERS: TeamMember[] = [
       "",
       "",
     ],
-    img: "/CuChi/assets/aistudio/luong_63bc9be9.JPG",
+    img: "/annhontay/assets/aistudio/luong_63bc9be9.JPG",
   },
   {
     id: 2,
@@ -641,7 +788,7 @@ export const CLASS_12A5_MEMBERS: TeamMember[] = [
       "",
       "",
     ],
-    img: "/CuChi/assets/aistudio/nhi.jpg",
+    img: "/annhontay/assets/aistudio/nhi.jpg",
   },
   {
     id: 3,
@@ -653,7 +800,7 @@ export const CLASS_12A5_MEMBERS: TeamMember[] = [
       "",
       "",
     ],
-    img: "/CuChi/assets/aistudio/khanh_linh.jpg",
+    img: "/annhontay/assets/aistudio/khanh_linh.jpg",
   },
   {
     id: 4,
@@ -665,7 +812,7 @@ export const CLASS_12A5_MEMBERS: TeamMember[] = [
       "",
       "",
     ],
-    img: "/CuChi/assets/aistudio/tuong_lam.jpg",
+    img: "/annhontay/assets/aistudio/tuong_lam.jpg",
   },
   {
     id: 5,
@@ -677,7 +824,7 @@ export const CLASS_12A5_MEMBERS: TeamMember[] = [
       "",
       "",
     ],
-    img: "/CuChi/assets/aistudio/quynh_nhu.jpg",
+    img: "/annhontay/assets/aistudio/quynh_nhu.jpg",
   },
   {
     id: 6,
@@ -689,52 +836,70 @@ export const CLASS_12A5_MEMBERS: TeamMember[] = [
       "",
       "",
     ],
-    img: "/CuChi/assets/aistudio/tran_anh.jpg",
+    img: "/annhontay/assets/aistudio/tran_anh.jpg",
   },
 ];
 
 export const TIMELINE_DATA: HistoricalEvent[] = [
   {
+    year: '1880 - 1944',
+    title: 'Thời kỳ thuộc địa & Khơi nguồn ngọn lửa cách mạng',
+    description: 'Thôn An Nhơn Tây lần lượt thuộc hạt Sài Gòn rồi quận Hóc Môn (tỉnh Gia Định). Người dân vùng đất thuần nông kiên cường, giàu lòng yêu nước, sớm tiếp thu ánh sáng cách mạng và che chở cho các cơ sở cách mạng tiền khởi nghĩa.',
+    source: 'Địa chí Văn hóa Lịch sử Sài Gòn - Gia Định'
+  },
+  {
     year: '1948',
-    title: 'Khởi đầu xây dựng Địa đạo An Nhơn Tây',
-    description: 'Phong trào đào hầm bí mật bắt đầu tại xã Tân Phú Trung và Phước Vĩnh Nhĩ, ban đầu là những căn hầm cá nhân tránh càn.',
-    source: 'Lịch sử Địa đạo An Nhơn Tây'
+    title: 'Khởi nguồn xây dựng hệ thống địa đạo kháng chiến chống Pháp',
+    description: 'Phong trào đào hầm bí mật nhen nhóm và phát triển mạnh mẽ tại vùng đất Củ Chi - An Nhơn Tây. Các đoạn công sự, hầm ngầm phân tán từng bước được nối liền liên hoàn, trở thành căn cứ vững chắc bảo vệ an toàn cho cán bộ, chiến sĩ.',
+    source: 'Lịch sử Di tích Lịch sử Địa đạo Củ Chi - Ban Quản lý Di tích'
   },
   {
     year: '1961 - 1965',
-    title: 'Phát triển hệ thống địa đạo liên hoàn',
-    description: 'Địa đạo được mở rộng liên thông giữa các xã "ấp liền ấp, xã liền xã" với tổng chiều dài ngầm hơn 200 km.',
-    source: 'Tài liệu Lịch sử Đất Thép Thành Đồng'
+    title: 'Phát triển Căn cứ đầu não Địa đạo Bến Dược kháng chiến chống Mỹ',
+    description: 'Sau phong trào Đồng Khởi năm 1960, vùng giải phóng Bắc Củ Chi được mở rộng liên hoàn. Địa đạo Bến Dược (An Nhơn Tây) được xây dựng kiên cố 3 tầng ngầm, trở thành căn cứ đầu não của Khu ủy và Bộ Tư lệnh Quân khu Sài Gòn - Chợ Lớn - Gia Định.',
+    source: 'Hồ sơ Di tích Lịch sử Căn cứ Khu ủy Sài Gòn - Gia Định'
   },
   {
-    year: '1967',
-    title: 'An Nhơn Tây được phong tặng danh hiệu Đất Thép Thành Đồng',
-    description: 'Ủy ban Trung ương Mặt trận Dân tộc Giải phóng miền Nam Việt Nam phong tặng An Nhơn Tây danh hiệu vinh dự cao quý cùng Huân chương Thành đồng hạng Nhất.',
-    source: 'Hồ sơ Di tích Quốc gia Đặc biệt'
+    year: '17/9/1967',
+    title: 'Tuyên dương danh hiệu vẻ vang "Đất Thép Thành Đồng"',
+    description: 'Tại Đại hội Anh hùng và Chiến sĩ thi đua toàn miền Nam lần thứ II, Ủy ban Trung ương Mặt trận Dân tộc Giải phóng miền Nam Việt Nam long trọng phong tặng quân dân Củ Chi - An Nhơn Tây danh hiệu vinh dự cao quý cùng Huân chương Thành đồng hạng Nhất.',
+    source: 'Văn kiện Lịch sử Kháng chiến Nam Bộ & Báo Quân Giải phóng'
   },
   {
-    year: '2015',
-    title: 'Địa đạo An Nhơn Tây được xếp hạng Di tích Quốc gia Đặc biệt',
-    description: 'Thủ tướng Chính phủ ký quyết định xếp hạng Địa đạo An Nhơn Tây là Di tích Quốc gia Đặc biệt.',
-    source: 'Quyết định của Thủ tướng Chính phủ'
+    year: '1975 - 1976',
+    title: 'Hợp nhất huyện Củ Chi trực thuộc TP. Hồ Chí Minh',
+    description: 'Sau ngày 30/4/1975 thống nhất non sông, quận Phú Hòa (Bình Dương) và quận Củ Chi (Hậu Nghĩa) hợp nhất thành huyện Củ Chi trực thuộc TP.HCM. Xã An Nhơn Tây chính thức là đơn vị hành chính cấp xã của TP.HCM, bước vào công cuộc rà phá bom mìn và kiến thiết quê hương.',
+    source: 'Lịch sử Hành chính Thành phố Hồ Chí Minh'
+  },
+  {
+    year: '1993 - 1995',
+    title: 'Khánh thành Đền tưởng niệm liệt sĩ Bến Dược',
+    description: 'Công trình lịch sử - văn hóa - tâm linh quy mô lớn được khởi công xây dựng và long trọng khánh thành tại ấp Phú Hiệp, xã An Nhơn Tây, đời đời khắc ghi danh tính 44.752 anh hùng liệt sĩ đã hy sinh vì nền độc lập, tự do của Tổ quốc.',
+    source: 'Khu Di tích Lịch sử Địa đạo Bến Dược'
+  },
+  {
+    year: '23/12/2015',
+    title: 'Xếp hạng Di tích Quốc gia Đặc biệt',
+    description: 'Thủ tướng Chính phủ ký Quyết định số 2367/QĐ-TTg xếp hạng Di tích lịch sử Địa đạo Củ Chi (với trung tâm bảo tồn trọng điểm là Địa đạo Bến Dược - An Nhơn Tây) là Di tích Quốc gia Đặc biệt, khẳng định giá trị lịch sử và quân sự vô giá.',
+    source: 'Quyết định số 2367/QĐ-TTg của Thủ tướng Chính phủ'
+  },
+  {
+    year: '2020',
+    title: 'Đạt chuẩn Xã Nông thôn mới nâng cao',
+    description: 'Xã An Nhơn Tây được UBND TP.HCM công nhận đạt chuẩn Xã Nông thôn mới nâng cao. Cơ sở hạ tầng giao thông nhựa hóa đồng bộ, trường học trạm y tế chuẩn hóa, đời sống vật chất và tinh thần của người dân được nâng cao toàn diện.',
+    source: 'Quyết định công nhận của UBND Thành phố Hồ Chí Minh'
   },
   {
     year: '11/11/2022',
     title: 'Ra mắt Không gian VH Hồ Chí Minh tại Chùa Hoằng Linh',
-    description: 'Một trong những cơ sở Phật giáo đầu tiên trên địa bàn Thành phố Hồ Chí Minh ra mắt Không gian văn hóa Hồ Chí Minh trong khuôn viên chùa.',
-    source: 'Tài liệu Giới thiệu Xã An Nhơn Tây (trang 2)'
+    description: 'Chùa Hoằng Linh (ấp Chợ Củ, xã An Nhơn Tây) là một trong những cơ sở Phật giáo đầu tiên trên địa bàn TP.HCM ra mắt Không gian văn hóa Hồ Chí Minh, lan tỏa sâu rộng tinh thần đại đoàn kết dân tộc, gắn kết đạo pháp với tình yêu Tổ quốc.',
+    source: 'Báo Quân khu 7 & Báo Giác Ngộ TP.HCM'
   },
   {
-    year: '27/07/2025',
-    title: 'Khánh thành Không gian VH Hồ Chí Minh tại Địa đạo An Nhơn Tây',
-    description: 'Công trình diện tích gần 240 m² trưng bày hệ thống tư liệu, hình ảnh quý giá về Bác Hồ trong lòng di tích lịch sử.',
-    source: 'Tài liệu Giới thiệu Xã An Nhơn Tây (trang 1)'
-  },
-  {
-    year: '07/2026',
-    title: 'Khánh thành Thư viện điện tử 776 đầu sách tại UBND Xã An Nhơn Tây',
-    description: 'Thư viện số và điểm dừng chân du lịch với 100% vốn xã hội hóa, tra cứu 776 đầu sách điện tử về Chủ tịch Hồ Chí Minh và đất nước.',
-    source: 'Tài liệu Giới thiệu Xã An Nhơn Tây (trang 1)'
+    year: '2024 - 2025',
+    title: 'Nghị quyết thành lập Xã An Nhơn Tây mới sáp nhập 3 xã',
+    description: 'Thực hiện Nghị quyết số 1685/NQ-UBTVQH15 của Ủy ban Thường vụ Quốc hội về sắp xếp ĐVHC cấp xã tại TP.HCM, chính thức hợp nhất toàn diện 3 xã An Nhơn Tây, An Phú và Phú Mỹ Hưng thành Xã An Nhơn Tây mới với diện tích 77,70 km², dân số 40.896 người và 14 ấp, mở ra không gian phát triển đột phá.',
+    source: 'Nghị quyết số 1685/NQ-UBTVQH15 & Đề án sắp xếp ĐVHC của UBND TP.HCM'
   }
 ];
 

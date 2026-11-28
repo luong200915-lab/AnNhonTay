@@ -41,6 +41,7 @@ export const Navbar: React.FC<NavbarProps> = ({
     { id2: "", id: 'hero', label: 'Trang chủ', icon: Landmark },
     { id2: "", id: 'overview', label: 'Tổng quan', icon: LayoutGrid },
     { id2: "", id: 'metrics', label: 'Chỉ tiêu phát triển', icon: BarChart2 },
+    { id2: "", id: 'ho-chi-minh-space', label: 'Không gian HCM', icon: Landmark },
     { id2: "", id: 'map', label: 'Bản đồ văn hóa', icon: MapPin },
     { id2: 'explore', id: 'history', label: 'Lịch sử & Di tích', icon: BookOpen },
     { id2: 'explore', id: 'culture', label: 'Văn hóa & Làng nghề', icon: Compass },
@@ -86,7 +87,7 @@ export const Navbar: React.FC<NavbarProps> = ({
         >
           <div className="h-10 px-2 py-0.5 rounded flex items-center justify-center transition-all shadow shrink-0">
             <img
-              src="/CuChi/assets/aistudio/logo.png"
+              src="/annhontay/assets/aistudio/logo.png"
               alt="Logo Lớp 12A5"
               className="h-8 w-auto object-contain"
             />
