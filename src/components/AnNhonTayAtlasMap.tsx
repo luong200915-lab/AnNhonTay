@@ -246,8 +246,7 @@ export const AnNhonTayAtlasMap: React.FC<AnNhonTayAtlasMapProps> = ({
             BẢN ĐỒ SỐ · THÀNH PHỐ HỒ CHÍ MINH
           </span>
           <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl text-[#352C24] tracking-tight leading-tight">
-            Chạm vào một{" "}
-            <em className="italic text-[#C76B45] font-normal">vùng đất.</em>
+            Bản đồ xã An Nhơn Tây
           </h2>
           <p className="text-sm sm:text-base text-[#352C24]/80">
             Từ An Nhơn Tây, mở những góc nhìn về di tích, văn hóa và đời sống vùng Đất Thép.

@@ -192,15 +192,6 @@ export const HoChiMinhSpaceSection: React.FC = () => {
                   >
                     {space.category}
                   </span>
-                  <span
-                    className={`text-[10px] font-mono px-1.5 py-0.5 rounded-full ${
-                      isActive
-                        ? "bg-[#FAF6ED]/15 text-[#FAF6ED]"
-                        : "bg-[#243D2B]/10 text-[#243D2B]"
-                    }`}
-                  >
-                    {space.launchedAt}
-                  </span>
                 </div>
                 <div className="font-heading text-lg tracking-wide">
                   {space.name}
@@ -221,10 +212,6 @@ export const HoChiMinhSpaceSection: React.FC = () => {
                 <span className="inline-flex items-center gap-1">
                   <MapPin className="w-3.5 h-3.5 text-[#C76B45]" />
                   {activeSpace.location}
-                </span>
-                <span className="inline-flex items-center gap-1">
-                  <Calendar className="w-3.5 h-3.5 text-[#356B4B]" />
-                  Triển khai: <strong>{activeSpace.launchedAt}</strong>
                 </span>
               </div>
             </div>

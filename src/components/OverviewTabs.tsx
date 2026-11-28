@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Layers, Shield, Sparkles, Sprout, Landmark } from "lucide-react";
+import { Layers, Shield, Sprout, Landmark } from "lucide-react";
 
 export const OverviewSection: React.FC = () => {
   const [activeTopic, setActiveTopic] = useState<
@@ -187,15 +187,9 @@ export const OverviewSection: React.FC = () => {
 
         {/* Selected Topic Detailed Narrative Card */}
         <div className="p-6 sm:p-8 rounded-2xl bg-white border border-[#356B4B]/20 shadow-sm">
-          <div className="flex items-center gap-3 mb-4">
+          <div className="flex items-center gap-3 mb-3">
             <span className="text-xs uppercase tracking-widest font-bold text-[#D9A85B]">
               Hồ sơ chuyên đề
-            </span>
-            <span aria-hidden="true" className="text-[#687267]">
-              ·
-            </span>
-            <span className="text-xs text-[#687267] font-medium">
-              Kiểm chứng từ tài liệu địa chất & lịch sử Đảng bộ An Nhơn Tây
             </span>
           </div>
 
@@ -211,18 +205,6 @@ export const OverviewSection: React.FC = () => {
             ) : (
               currentTopic.content
             )}
-          </div>
-
-          <div className="mt-6 pt-4 border-t border-[#356B4B]/10 flex flex-wrap items-center justify-between gap-4 text-xs text-[#687267]">
-            <div className="flex items-center gap-2">
-              <Sparkles className="w-3.5 h-3.5 text-[#D9A85B]" />
-              <span>
-                Chủ đề được tích hợp vào cơ sở tri thức Trợ lý AI An Nhơn Tây
-              </span>
-            </div>
-            <span className="italic">
-              Nguồn: Viện Khoa học Xã hội Vùng Nam Bộ & UBND Huyện An Nhơn Tây
-            </span>
           </div>
         </div>
       </div>

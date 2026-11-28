@@ -34,7 +34,6 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenAdmin }) => {
             <div className="text-xs font-mono text-[#FAF6ED]/70 space-y-1">
               <div>📍 Địa bàn nghiên cứu: Huyện An Nhơn Tây, TP. Hồ Chí Minh</div>
               <div>📅 Niên khóa: 2026 — 2027</div>
-              <div>⭐ Phong cách: Retro Vintage kết hợp Editorial Magazine</div>
             </div>
           </div>
 
@@ -106,14 +105,6 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenAdmin }) => {
                   className="hover:text-[#C76B45] transition-colors"
                 >
                   › Bảng kiểm chứng tư liệu
-                </button>
-              </li>
-              <li>
-                <button
-                  onClick={onOpenAdmin}
-                  className="text-[#C76B45] font-bold hover:underline transition-colors flex items-center gap-1 mt-1"
-                >
-                  › Bảng quản trị CMS (Admin)
                 </button>
               </li>
             </ul>

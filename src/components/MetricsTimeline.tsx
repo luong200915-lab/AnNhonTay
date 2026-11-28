@@ -459,9 +459,6 @@ export const MetricSection: React.FC = () => {
                 <p className="text-sm text-[#687267] mt-1 leading-relaxed">
                   {item.description}
                 </p>
-                <div className="mt-1 text-[11px] text-[#687267]/80 italic">
-                  Nguồn: {item.source}
-                </div>
               </div>
             ))}
           </div>

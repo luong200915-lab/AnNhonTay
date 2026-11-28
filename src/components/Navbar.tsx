@@ -4,7 +4,6 @@ import {
   MapPin,
   Bot,
   Award,
-  Lock,
   Search,
   Menu,
   X,
@@ -126,17 +125,6 @@ export const Navbar: React.FC<NavbarProps> = ({
 
         {/* Action Controls */}
         <div className="flex items-center gap-2">
-          {/* Admin CMS Trigger */}
-          <button
-            onClick={onOpenAdmin}
-            className="px-2.5 py-1.5 rounded bg-[#C76B45] hover:bg-[#b05834] text-[#FAF6ED] transition-colors flex items-center gap-1.5 text-xs font-mono font-medium shadow-sm"
-            title="Bảng Quản trị Nội dung (Admin CMS)"
-            aria-label="Bảng Quản trị"
-          >
-            <Lock className="w-3.5 h-3.5" />
-            <span className="hidden sm:inline">Quản trị</span>
-          </button>
-
           {/* Search Trigger */}
           <button
             onClick={onOpenSearch}
@@ -182,16 +170,6 @@ export const Navbar: React.FC<NavbarProps> = ({
                 </button>
               );
             })}
-            <button
-              onClick={() => {
-                onOpenAdmin();
-                setMobileMenuOpen(false);
-              }}
-              className="w-full text-left px-3 py-2 rounded text-xs flex items-center gap-2.5 bg-[#C76B45]/20 text-[#C76B45] hover:bg-[#C76B45]/30 font-bold border border-[#C76B45]/40 mt-2"
-            >
-              <Lock className="w-4 h-4 text-[#C76B45]" />
-              <span>Bảng Quản trị (Admin CMS)</span>
-            </button>
           </div>
         </div>
       )}
