@@ -60,7 +60,7 @@ Trả lời bằng tiếng Việt tự nhiên, thân thiện, dễ hiểu, có c
 
 // Model ưu tiên sử dụng (theo thứ tự ưu tiên khi có lỗi)
 const PRIMARY_MODEL = 'gemini-3.5-flash';
-const FALLBACK_MODEL = 'gemini-3.5-flash-lite';
+const FALLBACK_MODEL = 'gemini-2.5-flash';
 
 async function callGeminiREST(
   model: string,
