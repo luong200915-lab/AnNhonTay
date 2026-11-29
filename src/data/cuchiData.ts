@@ -88,7 +88,7 @@ export const INITIAL_ARTICLES: Article[] = [
       "Bên cạnh đó, bếp Hoàng Cầm là một sáng kiến quan trọng trong sinh hoạt thời chiến. Nhờ hệ thống dẫn khói qua các đường rãnh, khói được phân tán và giảm khả năng bị đối phương phát hiện, góp phần bảo đảm an toàn cho lực lượng hoạt động trong địa đạo.",
       "Với tinh thần chiến đấu kiên cường, mưu trí và sáng tạo, ngày 17/9/1967, tại Đại hội Anh hùng, Chiến sĩ thi đua và Dũng sĩ các lực lượng vũ trang nhân dân giải phóng toàn miền Nam lần thứ II, quân và dân An Nhơn Tây vinh dự được Ủy ban Trung ương Mặt trận Dân tộc Giải phóng miền Nam Việt Nam tuyên dương danh hiệu “Đất thép thành đồng” và tặng thưởng Huân chương Thành đồng hạng Ba."
     ],
-    "coverImage": "/test/assets/aistudio/media_articles/media1.jpg",
+    "coverImage": "/AnNhonTay/assets/aistudio/media_articles/media1.jpg",
     "imageCaption": "Cửa ngầm địa đạo được ngụy trang bằng nắp gỗ phủ lá khô giữa rừng chồi An Nhơn Tây",
     "imageCredit": "Tư liệu Khu Di tích Lịch sử Địa đạo An Nhơn Tây",
     "author": "Trần Đức Lương (Lớp 12A5)",
@@ -148,7 +148,7 @@ export const INITIAL_ARTICLES: Article[] = [
       "Theo thông tin của Ủy ban Mặt trận Tổ quốc Việt Nam TP.HCM năm 2024, Đền Bến Dược ghi danh 44.520 liệt sĩ, trong đó có 9.322 liệt sĩ quê ở 40 tỉnh, thành khác đã chiến đấu và hy sinh trên vùng đất Sài Gòn – Gia Định.",
       "Ngày nay, Đền Bến Dược không chỉ là nơi để các thế hệ tưởng nhớ và tri ân những người đã ngã xuống vì Tổ quốc, mà còn là địa chỉ đỏ có giá trị giáo dục sâu sắc, góp phần bồi đắp lòng yêu nước, niềm tự hào dân tộc và ý thức trách nhiệm của thế hệ trẻ đối với sự nghiệp xây dựng, bảo vệ đất nước."
     ],
-    "coverImage": "/test/assets/aistudio/media_articles/media2.jpg",
+    "coverImage": "/AnNhonTay/assets/aistudio/media_articles/media2.jpg",
     "imageCaption": "Khuôn viên thanh tịnh và cổng tam quan Đền Tưởng niệm Liệt sĩ Bến Dược",
     "imageCredit": "Ban Quản lý Di tích Địa đạo An Nhơn Tây",
     "author": "Trần Đức Lương & Phan Khánh Linh (Lớp 12A5)",
@@ -198,7 +198,7 @@ export const INITIAL_ARTICLES: Article[] = [
       "Sự hòa quyện giữa vị bùi dẻo của khoai mì, vị béo của nước cốt dừa và chút mặn thơm của muối mè tạo nên nét hấp dẫn mộc mạc của món ăn đồng quê Nam Bộ.",
       "Không cầu kỳ về nguyên liệu hay cách chế biến, củ mì An Nhơn Tây ngày nay không chỉ là món ăn dân dã mà còn gợi nhắc một thời gian khó, thể hiện sức sống bền bỉ và tinh thần vượt lên gian khổ của quân dân vùng đất thép."
     ],
-    "coverImage": "/test/assets/aistudio/media_articles/media5.png",
+    "coverImage": "/AnNhonTay/assets/aistudio/media_articles/media5.png",
     "imageCaption": "Củ mì dẻo bùi hấp nóng hổi chấm muối mè vừng thơm nức mũi",
     "imageCredit": "Khu Di tích Địa đạo An Nhơn Tây",
     "author": "Nguyễn Thị Quỳnh Như (Lớp 12A5)",
@@ -776,7 +776,7 @@ export const CLASS_12A5_MEMBERS: TeamMember[] = [
       "",
       "",
     ],
-    img: "/test/assets/aistudio/luong_63bc9be9.JPG",
+    img: "/AnNhonTay/assets/aistudio/luong_63bc9be9.JPG",
   },
   {
     id: 2,
@@ -788,7 +788,7 @@ export const CLASS_12A5_MEMBERS: TeamMember[] = [
       "",
       "",
     ],
-    img: "/test/assets/aistudio/nhi.jpg",
+    img: "/AnNhonTay/assets/aistudio/nhi.jpg",
   },
   {
     id: 3,
@@ -800,7 +800,7 @@ export const CLASS_12A5_MEMBERS: TeamMember[] = [
       "",
       "",
     ],
-    img: "/test/assets/aistudio/khanh_linh.jpg",
+    img: "/AnNhonTay/assets/aistudio/khanh_linh.jpg",
   },
   {
     id: 4,
@@ -812,7 +812,7 @@ export const CLASS_12A5_MEMBERS: TeamMember[] = [
       "",
       "",
     ],
-    img: "/test/assets/aistudio/tuong_lam.jpg",
+    img: "/AnNhonTay/assets/aistudio/tuong_lam.jpg",
   },
   {
     id: 5,
@@ -824,7 +824,7 @@ export const CLASS_12A5_MEMBERS: TeamMember[] = [
       "",
       "",
     ],
-    img: "/test/assets/aistudio/quynh_nhu.jpg",
+    img: "/AnNhonTay/assets/aistudio/quynh_nhu.jpg",
   },
   {
     id: 6,
@@ -836,7 +836,7 @@ export const CLASS_12A5_MEMBERS: TeamMember[] = [
       "",
       "",
     ],
-    img: "/test/assets/aistudio/tran_anh.jpg",
+    img: "/AnNhonTay/assets/aistudio/tran_anh.jpg",
   },
 ];
 

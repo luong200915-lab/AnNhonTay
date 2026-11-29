@@ -113,13 +113,13 @@ export const Hero: React.FC<HeroProps> = ({
             loop
             playsInline
             preload="auto"
-            poster="/test/assets/aistudio/hero_img/lsdt.jpg"
+            poster="/AnNhonTay/assets/aistudio/hero_img/lsdt.jpg"
           >
-            <source src="/test/assets/aistudio/hero-background-new.mov" />
-            <source src="/test/assets/aistudio/hero-background-new.mov" type="video/mp4" />
+            <source src="/AnNhonTay/assets/aistudio/hero-background-new.mov" />
+            <source src="/AnNhonTay/assets/aistudio/hero-background-new.mov" type="video/mp4" />
           </video>
           <img
-            src="/test/assets/aistudio/hero_img/lsdt.jpg"
+            src="/AnNhonTay/assets/aistudio/hero_img/lsdt.jpg"
             alt="An Nhơn Tây"
             className="hidden motion-reduce:block w-full h-full object-cover object-center opacity-80"
           />
@@ -256,7 +256,7 @@ export const Hero: React.FC<HeroProps> = ({
             <div
               ref={(el) => { if (el) cardsRef.current[0] = el; }}
               onClick={() => onHistory()}
-              className="absolute top-1/2 left-1/2 opacity-0 group cursor-pointer w-[280px] h-[340px] rounded-2xl overflow-hidden flex flex-col justify-between bg-[url('/test/assets/aistudio/hero_img/lsdt.jpg')] bg-cover bg-center transition-all duration-300 hover:scale-105 border border-white/30 shadow-2xl"
+              className="absolute top-1/2 left-1/2 opacity-0 group cursor-pointer w-[280px] h-[340px] rounded-2xl overflow-hidden flex flex-col justify-between bg-[url('/AnNhonTay/assets/aistudio/hero_img/lsdt.jpg')] bg-cover bg-center transition-all duration-300 hover:scale-105 border border-white/30 shadow-2xl"
             >
               <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent transition-colors duration-300 group-hover:from-[#243D2B]/90" />
               <div className="relative z-10 flex flex-col justify-end h-full p-6 text-white text-center">
@@ -269,7 +269,7 @@ export const Hero: React.FC<HeroProps> = ({
             <div
               ref={(el) => { if (el) cardsRef.current[1] = el; }}
               onClick={() => onCulture()}
-              className="absolute top-1/2 left-1/2 opacity-0 group cursor-pointer w-[280px] h-[340px] rounded-2xl overflow-hidden flex flex-col justify-between bg-[url('/test/assets/aistudio/hero_img/vhln.jpg')] bg-cover bg-center transition-all duration-300 hover:scale-105 border border-white/30 shadow-2xl"
+              className="absolute top-1/2 left-1/2 opacity-0 group cursor-pointer w-[280px] h-[340px] rounded-2xl overflow-hidden flex flex-col justify-between bg-[url('/AnNhonTay/assets/aistudio/hero_img/vhln.jpg')] bg-cover bg-center transition-all duration-300 hover:scale-105 border border-white/30 shadow-2xl"
             >
               <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent transition-colors duration-300 group-hover:from-[#243D2B]/90" />
               <div className="relative z-10 flex flex-col justify-end h-full p-6 text-white text-center">
@@ -282,7 +282,7 @@ export const Hero: React.FC<HeroProps> = ({
             <div
               ref={(el) => { if (el) cardsRef.current[2] = el; }}
               onClick={() => onCuisine()}
-              className="absolute top-1/2 left-1/2 opacity-0 group cursor-pointer w-[280px] h-[340px] rounded-2xl overflow-hidden flex flex-col justify-between bg-[url('/test/assets/aistudio/hero_img/atds.jpg')] bg-cover bg-center transition-all duration-300 hover:scale-105 border border-white/30 shadow-2xl"
+              className="absolute top-1/2 left-1/2 opacity-0 group cursor-pointer w-[280px] h-[340px] rounded-2xl overflow-hidden flex flex-col justify-between bg-[url('/AnNhonTay/assets/aistudio/hero_img/atds.jpg')] bg-cover bg-center transition-all duration-300 hover:scale-105 border border-white/30 shadow-2xl"
             >
               <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent transition-colors duration-300 group-hover:from-[#243D2B]/90" />
               <div className="relative z-10 flex flex-col justify-end h-full p-6 text-white text-center">

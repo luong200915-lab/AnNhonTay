@@ -203,7 +203,7 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
           </span>
 
           <img
-            src="/test/assets/aistudio/logo.png"
+            src="/AnNhonTay/assets/aistudio/logo.png"
             alt="Logo Lớp 12A5"
             className="h-7 w-auto object-contain group-hover:scale-105 transition-transform shrink-0"
           />
@@ -225,7 +225,7 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
       <div className="bg-[#243D2B] text-[#FAF6ED] p-3 px-4 flex items-center justify-between border-b border-[#243D2B] select-none shrink-0">
         <div className="flex items-center gap-2.5">
           <img
-            src="/test/assets/aistudio/logo.png"
+            src="/AnNhonTay/assets/aistudio/logo.png"
             alt="Logo Lớp 12A5"
             className="h-8 w-auto object-contain shrink-0"
           />
