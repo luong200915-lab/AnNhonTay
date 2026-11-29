@@ -60,10 +60,10 @@ Trả lời bằng tiếng Việt tự nhiên, thân thiện, dễ hiểu, có c
 
 // Danh sách model ưu tiên sử dụng (tự động chuyển sang model tiếp theo khi gặp lỗi/404/timeout)
 const MODEL_CANDIDATES = [
-  'gemini-3.5-flash',
-  'gemini-3.5-flash-lite',
-  'gemini-flash-latest',
-  'gemini-flash-lite-latest',
+  'gemini-2.0-flash',
+  'gemini-2.0-flash-lite',
+  'gemini-1.5-flash',
+  'gemini-1.5-flash-8b',
 ];
 
 async function callGeminiREST(
