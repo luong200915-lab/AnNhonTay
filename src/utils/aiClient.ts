@@ -58,9 +58,13 @@ Phân biệt rõ thông tin về huyện Củ Chi trong quá khứ với các đ
 PHONG CÁCH:
 Trả lời bằng tiếng Việt tự nhiên, thân thiện, dễ hiểu, có cấu trúc rõ ràng (dùng gạch đầu dòng, danh sách khi cần). Không kéo dài câu trả lời một cách không cần thiết.`;
 
-// Model ưu tiên sử dụng (theo thứ tự ưu tiên khi có lỗi)
-const PRIMARY_MODEL = 'gemini-3.5-flash';
-const FALLBACK_MODEL = 'gemini-2.5-flash';
+// Danh sách model ưu tiên sử dụng (tự động chuyển sang model tiếp theo khi gặp lỗi/404/timeout)
+const MODEL_CANDIDATES = [
+  'gemini-3.5-flash',
+  'gemini-3.5-flash-lite',
+  'gemini-flash-latest',
+  'gemini-flash-lite-latest',
+];
 
 async function callGeminiREST(
   model: string,
@@ -71,7 +75,7 @@ async function callGeminiREST(
   const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
 
   const controller = new AbortController();
-  const timeoutId = setTimeout(() => controller.abort(), 25000);
+  const timeoutId = setTimeout(() => controller.abort(), 45000);
 
   try {
     const response = await fetch(endpoint, {
@@ -83,7 +87,7 @@ async function callGeminiREST(
         contents,
         generationConfig: {
           temperature: 0.7,
-          maxOutputTokens: 1024,
+          maxOutputTokens: 2048,
         }
       })
     });
@@ -106,7 +110,7 @@ async function callGeminiREST(
   } catch (err: any) {
     clearTimeout(timeoutId);
     if (err.name === 'AbortError') {
-      throw new Error('TIMEOUT: Quá thời gian chờ phản hồi từ AI (25 giây). Vui lòng thử lại.');
+      throw new Error('TIMEOUT: Quá thời gian chờ phản hồi từ AI (45 giây). Vui lòng thử lại.');
     }
     throw err;
   }
@@ -153,16 +157,21 @@ export async function generateAnswer(
   ];
 
   let replyText = '';
-  try {
-    replyText = await callGeminiREST(PRIMARY_MODEL, fullSystemPrompt, contents, apiKey);
-  } catch (primaryErr: any) {
-    // Thử fallback model
-    console.warn(`${PRIMARY_MODEL} thất bại (${primaryErr?.message}), thử ${FALLBACK_MODEL}...`);
+  let lastError: any = null;
+  for (const model of MODEL_CANDIDATES) {
     try {
-      replyText = await callGeminiREST(FALLBACK_MODEL, fullSystemPrompt, contents, apiKey);
-    } catch (fallbackErr: any) {
-      throw fallbackErr;
+      replyText = await callGeminiREST(model, fullSystemPrompt, contents, apiKey);
+      if (replyText) break;
+    } catch (err: any) {
+      lastError = err;
+      if (err?.message?.includes('INVALID_API_KEY')) {
+        throw err;
+      }
+      console.warn(`${model} thất bại (${err?.message}), thử model tiếp theo...`);
     }
+  }
+  if (!replyText) {
+    throw lastError || new Error('Không thể kết nối đến mô hình AI. Vui lòng thử lại.');
   }
 
   const sources = contextDocs.map((d) => d.source);
