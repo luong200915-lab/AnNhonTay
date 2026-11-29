@@ -115,8 +115,7 @@ export const Hero: React.FC<HeroProps> = ({
             preload="auto"
             poster="/AnNhonTay/assets/aistudio/hero_img/lsdt.jpg"
           >
-            <source src="/AnNhonTay/assets/aistudio/hero-background-new.mov" />
-            <source src="/AnNhonTay/assets/aistudio/hero-background-new.mov" type="video/mp4" />
+            <source src="/AnNhonTay/assets/aistudio/hero-background.mp4" type="video/mp4" />
           </video>
           <img
             src="/AnNhonTay/assets/aistudio/hero_img/lsdt.jpg"
