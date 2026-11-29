@@ -4,7 +4,6 @@ import {
   Sparkles,
   MapPin,
   RefreshCw,
-  Minus,
   X,
   RotateCcw,
   Copy,
@@ -12,9 +11,9 @@ import {
   AlertCircle,
   Key,
   HelpCircle,
-  ExternalLink
 } from 'lucide-react';
 import { AIChatMessage, LocationPoint } from '../types';
+import { generateAnswer, isConfigured, getApiKey, setUserApiKey } from '../utils/aiClient';
 
 interface AIAssistantProps {
   locations: LocationPoint[];
@@ -26,17 +25,17 @@ interface AIAssistantProps {
 const INITIAL_GREETING: AIChatMessage = {
   id: 'welcome',
   sender: 'assistant',
-  text: 'Xin chào! Mình là trợ lý AI chuyên tìm hiểu về huyện Củ Chi trước đây. Bạn có thể hỏi mình về lịch sử, văn hóa, địa lý, địa đạo, các địa điểm tham quan, con người và nhiều chủ đề khác liên quan đến Củ Chi.',
+  text: 'Xin chào! Mình là trợ lý AI chuyên tìm hiểu về xã An Nhơn Tây và huyện Củ Chi trước đây. Bạn có thể hỏi mình về lịch sử, văn hóa, địa lý, địa đạo, các địa điểm tham quan, con người và nhiều chủ đề khác liên quan đến Củ Chi.',
   timestamp: 'Vừa xong',
   sources: ['Cổng thông tin UBND Huyện Củ Chi', 'Ban Quản lý Di tích Địa đạo Củ Chi']
 };
 
 const SUGGESTED_QUESTIONS = [
-  'Củ Chi có lịch sử hình thành như thế nào?',
+  'An Nhơn Tây được hình thành từ những đơn vị hành chính nào?',
   'Địa đạo Củ Chi có ý nghĩa gì trong kháng chiến?',
   'Những địa điểm lịch sử nổi bật ở Củ Chi là gì?',
   'Văn hóa và đời sống của người dân Củ Chi có gì đặc trưng?',
-  'Huyện Củ Chi trước đây đã thay đổi như thế nào về hành chính?',
+  'Những đặc sản nổi tiếng của vùng đất Củ Chi là gì?',
   'Hãy giúp tôi soạn bài thuyết trình về Củ Chi.'
 ];
 
@@ -53,6 +52,9 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
   const [copiedMessageId, setCopiedMessageId] = useState<string | null>(null);
   const [showConfigGuide, setShowConfigGuide] = useState(false);
+  const [userApiKey, setUserApiKeyState] = useState('');
+  const [apiKeyInput, setApiKeyInput] = useState('');
+  const [apiKeySaved, setApiKeySaved] = useState(false);
 
   const messagesEndRef = useRef<HTMLDivElement>(null);
   const textareaRef = useRef<HTMLTextAreaElement>(null);
@@ -62,12 +64,9 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
   };
 
   useEffect(() => {
-    if (isOpen) {
-      scrollToBottom();
-    }
+    if (isOpen) scrollToBottom();
   }, [messages, isLoading, isOpen]);
 
-  // Tự động căn chỉnh chiều cao ô nhập liệu
   useEffect(() => {
     if (textareaRef.current) {
       textareaRef.current.style.height = 'auto';
@@ -75,7 +74,13 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
     }
   }, [inputQuestion]);
 
-  // Sao chép nội dung câu trả lời
+  // Kiểm tra key đã có khi mở
+  useEffect(() => {
+    if (isOpen && !isConfigured()) {
+      setShowConfigGuide(true);
+    }
+  }, [isOpen]);
+
   const handleCopy = (id: string, text: string) => {
     navigator.clipboard.writeText(text).then(() => {
       setCopiedMessageId(id);
@@ -83,7 +88,6 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
     });
   };
 
-  // Làm mới cuộc trò chuyện
   const handleResetChat = () => {
     setMessages([INITIAL_GREETING]);
     setErrorMessage(null);
@@ -91,10 +95,25 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
     setInputQuestion('');
   };
 
-  // Gửi câu hỏi đến Trợ lý AI thực sự
+  const handleSaveApiKey = () => {
+    const k = apiKeyInput.trim();
+    if (!k || k.length < 10) return;
+    setUserApiKey(k);
+    setUserApiKeyState(k);
+    setApiKeySaved(true);
+    setShowConfigGuide(false);
+    setTimeout(() => setApiKeySaved(false), 3000);
+  };
+
   const handleSend = async (questionText?: string) => {
     const q = (questionText || inputQuestion).trim();
     if (!q || isLoading) return;
+
+    // Nếu chưa có key thì hiện panel nhập key
+    if (!isConfigured()) {
+      setShowConfigGuide(true);
+      return;
+    }
 
     setInputQuestion('');
     setErrorMessage(null);
@@ -112,29 +131,14 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
     setIsLoading(true);
 
     try {
-      // Gửi toàn bộ ngữ cảnh các lượt trước sang backend
-      const response = await fetch('/api/ai-chat', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          question: q,
-          history: messages.map((m) => ({ sender: m.sender, text: m.text }))
-        })
-      });
-
-      const data = await response.json();
-
-      if (!response.ok) {
-        if (data.error === 'CONFIG_REQUIRED') {
-          setShowConfigGuide(true);
-        }
-        throw new Error(data.message || `Lỗi máy chủ (${response.status})`);
-      }
+      const result = await generateAnswer(
+        q,
+        messages.map((m) => ({ sender: m.sender, text: m.text }))
+      );
 
       let relatedLoc: { name: string; id: string } | undefined;
-      const answerText = data.reply || '';
+      const answerText = result.reply || '';
 
-      // Tự động nhận diện địa điểm trong câu trả lời để hiển thị nút xem trên bản đồ
       if (locations && locations.length > 0) {
         const matchedLoc = locations.find((l) =>
           answerText.toLowerCase().includes(l.name.toLowerCase())
@@ -149,14 +153,19 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
         sender: 'assistant',
         text: answerText,
         timestamp: new Date().toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' }),
-        sources: Array.isArray(data.sources) && data.sources.length > 0 ? data.sources : ['Cơ sở dữ liệu Huyện Củ Chi'],
+        sources: Array.isArray(result.sources) && result.sources.length > 0
+          ? result.sources
+          : ['Cơ sở dữ liệu Huyện Củ Chi'],
         relatedLocation: relatedLoc
       };
 
       setMessages((prev) => [...prev, botMsg]);
     } catch (err: any) {
-      console.error('Lỗi khi gửi yêu cầu AI:', err);
-      const errText = err?.message || 'Không thể kết nối đến máy chủ AI. Vui lòng kiểm tra lại mạng hoặc khóa API.';
+      console.error('Lỗi khi gọi AI:', err);
+      const isConfigErr = err?.message?.includes('CONFIG_REQUIRED');
+      if (isConfigErr) setShowConfigGuide(true);
+
+      const errText = err?.message || 'Không thể kết nối đến AI. Vui lòng kiểm tra lại API Key hoặc kết nối mạng.';
       setErrorMessage(errText);
       setLastFailedQuestion(q);
 
@@ -173,7 +182,6 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
     }
   };
 
-  // Xử lý phím Enter và Shift+Enter
   const handleKeyDown = (e: React.KeyboardEvent<HTMLTextAreaElement>) => {
     if (e.key === 'Enter' && !e.shiftKey) {
       e.preventDefault();
@@ -189,14 +197,13 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
           className="group relative flex items-center gap-2.5 px-4 py-3 bg-[#243D2B] hover:bg-[#617A50] text-[#FAF6ED] rounded-full shadow-2xl border-2 border-[#FAF6ED]/30 hover:border-[#C76B45] transition-all duration-300 hover:scale-105 cursor-pointer"
           aria-label="Mở Trợ lý AI"
         >
-          {/* Pulsing online indicator */}
           <span className="absolute -top-1 -right-1 flex h-3.5 w-3.5">
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#C76B45] opacity-75"></span>
             <span className="relative inline-flex rounded-full h-3.5 w-3.5 bg-[#C76B45]"></span>
           </span>
 
           <img
-            src="/annhontay/assets/aistudio/logo.png"
+            src="/test/assets/aistudio/logo.png"
             alt="Logo Lớp 12A5"
             className="h-7 w-auto object-contain group-hover:scale-105 transition-transform shrink-0"
           />
@@ -218,7 +225,7 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
       <div className="bg-[#243D2B] text-[#FAF6ED] p-3 px-4 flex items-center justify-between border-b border-[#243D2B] select-none shrink-0">
         <div className="flex items-center gap-2.5">
           <img
-            src="/annhontay/assets/aistudio/logo.png"
+            src="/test/assets/aistudio/logo.png"
             alt="Logo Lớp 12A5"
             className="h-8 w-auto object-contain shrink-0"
           />
@@ -227,6 +234,12 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
               <h3 className="font-heading text-lg md:text-xl tracking-wider uppercase leading-none">
                 Trợ Lý AI
               </h3>
+              {isConfigured() && (
+                <span className="inline-flex items-center gap-1 text-[10px] font-mono bg-green-700/40 text-green-300 px-1.5 py-0.5 rounded-full">
+                  <span className="w-1.5 h-1.5 rounded-full bg-green-400 inline-block"></span>
+                  Online
+                </span>
+              )}
             </div>
             <span className="text-[10px] font-mono text-[#FAF6ED]/75">
               Mô hình trí tuệ nhân tạo • Lịch sử & Văn hóa
@@ -235,7 +248,6 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
         </div>
 
         <div className="flex items-center gap-1">
-          {/* Nút Cuộc trò chuyện mới */}
           <button
             onClick={handleResetChat}
             className="p-1.5 text-[#FAF6ED]/80 hover:text-[#FAF6ED] hover:bg-[#FAF6ED]/10 rounded transition-colors cursor-pointer"
@@ -245,17 +257,15 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
             <RotateCcw className="w-4 h-4" />
           </button>
 
-          {/* Nút Hướng dẫn cấu hình API */}
           <button
             onClick={() => setShowConfigGuide(!showConfigGuide)}
             className="p-1.5 text-[#FAF6ED]/80 hover:text-[#FAF6ED] hover:bg-[#FAF6ED]/10 rounded transition-colors cursor-pointer"
-            title="Thông tin cấu hình API"
-            aria-label="Thông tin cấu hình API"
+            title="Cấu hình API Key"
+            aria-label="Cấu hình API Key"
           >
             <Key className="w-4 h-4" />
           </button>
 
-          {/* Thu nhỏ / Đóng */}
           <button
             onClick={onToggleOpen}
             className="p-1.5 text-[#FAF6ED]/80 hover:text-[#FAF6ED] hover:bg-[#FAF6ED]/10 rounded transition-colors cursor-pointer"
@@ -267,40 +277,69 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
         </div>
       </div>
 
-      {/* Banner Hướng dẫn Cấu hình API nếu cần */}
+      {/* Panel nhập API Key */}
       {showConfigGuide && (
-        <div className="bg-[#243D2B]/95 text-[#FAF6ED] p-3 px-4 text-xs font-mono border-b border-[#FAF6ED]/20 space-y-2 animate-in fade-in duration-200">
+        <div className="bg-[#243D2B]/95 text-[#FAF6ED] p-4 text-xs font-mono border-b border-[#FAF6ED]/20 space-y-3 animate-in fade-in duration-200">
           <div className="flex items-center justify-between font-bold text-[#C76B45]">
             <span className="flex items-center gap-1.5">
               <Key className="w-3.5 h-3.5" />
-              CẤU HÌNH KHÓA GEMINI_API_KEY
+              CẤU HÌNH GEMINI API KEY
             </span>
-            <button onClick={() => setShowConfigGuide(false)} className="text-[#FAF6ED]/60 hover:text-[#FAF6ED]">
-              &times;
+            {isConfigured() && (
+              <button onClick={() => setShowConfigGuide(false)} className="text-[#FAF6ED]/60 hover:text-[#FAF6ED] text-base">
+                ×
+              </button>
+            )}
+          </div>
+
+          {isConfigured() ? (
+            <p className="text-green-400 font-body flex items-center gap-1.5">
+              ✅ API Key đã được cấu hình. Trợ lý AI sẵn sàng hoạt động.
+            </p>
+          ) : (
+            <p className="text-[#FAF6ED]/85 leading-relaxed font-body">
+              Trợ lý AI sử dụng Google Gemini. Vui lòng nhập API Key miễn phí từ{' '}
+              <a
+                href="https://aistudio.google.com/app/apikey"
+                target="_blank"
+                rel="noreferrer"
+                className="text-[#C76B45] underline font-bold"
+              >
+                Google AI Studio
+              </a>{' '}
+              để kích hoạt.
+            </p>
+          )}
+
+          <div className="flex gap-2">
+            <input
+              type="password"
+              value={apiKeyInput}
+              onChange={(e) => setApiKeyInput(e.target.value)}
+              onKeyDown={(e) => { if (e.key === 'Enter') handleSaveApiKey(); }}
+              placeholder="AIzaSy..."
+              className="flex-1 bg-black/40 border border-[#FAF6ED]/30 rounded px-2 py-1.5 text-[#FAF6ED] placeholder-[#FAF6ED]/40 focus:outline-none focus:border-[#C76B45] text-xs"
+            />
+            <button
+              onClick={handleSaveApiKey}
+              disabled={!apiKeyInput.trim() || apiKeyInput.trim().length < 10}
+              className="bg-[#C76B45] hover:bg-[#b05834] disabled:opacity-40 text-[#FAF6ED] px-3 py-1.5 rounded font-bold transition-colors text-xs"
+            >
+              {apiKeySaved ? '✓ Đã lưu' : 'Lưu'}
             </button>
           </div>
-          <p className="text-[#FAF6ED]/85 leading-relaxed font-body">
-            Trợ lý AI sử dụng mô hình ngôn ngữ lớn của Google Gemini. Để kích hoạt kết nối AI thực tế:
+          <p className="text-[#FAF6ED]/50 text-[10px] leading-relaxed">
+            Key được lưu trong trình duyệt (localStorage), không gửi về server nào khác ngoài Google AI.
           </p>
-          <ol className="list-decimal list-inside space-y-1 text-[#FAF6ED]/90">
-            <li>Nhận API Key miễn phí tại <a href="https://aistudio.google.com/app/apikey" target="_blank" rel="noreferrer" className="text-[#C76B45] underline font-bold">Google AI Studio</a>.</li>
-            <li>Tạo file <code className="bg-black/30 px-1 rounded text-[#FAF6ED]">.env</code> tại thư mục dự án và thêm dòng:</li>
-            <div className="bg-black/40 p-1.5 rounded select-all text-[#C76B45]">
-              GEMINI_API_KEY=AIzaSy...
-            </div>
-            <li>Khởi động lại máy chủ (<code className="bg-black/30 px-1 rounded text-[#FAF6ED]">npm run dev</code>).</li>
-          </ol>
         </div>
       )}
 
-      {/* Messages Scroll Area */}
+      {/* Messages */}
       <div className="flex-1 overflow-y-auto p-4 space-y-4 bg-[#FAF6ED]">
         {messages.map((msg) => (
           <div
             key={msg.id}
-            className={`flex flex-col ${
-              msg.sender === 'user' ? 'items-end' : 'items-start'
-            }`}
+            className={`flex flex-col ${msg.sender === 'user' ? 'items-end' : 'items-start'}`}
           >
             <div
               className={`group relative max-w-[90%] sm:max-w-[85%] rounded-2xl p-3.5 text-sm leading-relaxed ${
@@ -311,7 +350,6 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
                   : 'bg-[#F2E8D5] border border-[#352C24]/15 text-[#352C24] rounded-tl-none shadow-sm'
               }`}
             >
-              {/* Message text with clear typography */}
               <div className="whitespace-pre-wrap font-body">
                 {msg.text.split('\n').map((line, idx) => {
                   if (line.startsWith('### ')) {
@@ -321,11 +359,25 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
                       </h4>
                     );
                   }
-                  if (line.startsWith('• ') || line.startsWith('- ')) {
+                  if (line.startsWith('## ')) {
+                    return (
+                      <h3 key={idx} className="font-bold text-lg text-[#243D2B] mt-2 mb-1">
+                        {line.replace('## ', '')}
+                      </h3>
+                    );
+                  }
+                  if (line.startsWith('**') && line.endsWith('**')) {
+                    return (
+                      <p key={idx} className="font-bold mt-1.5">
+                        {line.replace(/\*\*/g, '')}
+                      </p>
+                    );
+                  }
+                  if (line.startsWith('• ') || line.startsWith('- ') || line.startsWith('* ')) {
                     return (
                       <div key={idx} className="my-1 pl-2 font-medium flex items-start gap-1.5">
-                        <span className="text-[#C76B45] font-bold">•</span>
-                        <span>{line.replace(/^[•-]\s*/, '')}</span>
+                        <span className="text-[#C76B45] font-bold shrink-0">•</span>
+                        <span>{line.replace(/^[•\-\*]\s*/, '')}</span>
                       </div>
                     );
                   }
@@ -344,7 +396,6 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
                 })}
               </div>
 
-              {/* Related location on map action */}
               {msg.relatedLocation && onOpenLocationOnMap && (
                 <div className="mt-3 pt-2 border-t border-[#352C24]/15 flex items-center justify-between">
                   <span className="text-xs text-[#243D2B] font-semibold flex items-center gap-1 truncate">
@@ -360,7 +411,6 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
                 </div>
               )}
 
-              {/* Source citations */}
               {msg.sources && msg.sources.length > 0 && (
                 <div className="mt-3 pt-2 border-t border-[#352C24]/10 text-[11px] text-[#352C24]/75 font-mono">
                   <div className="font-bold text-[#617A50] mb-0.5 flex items-center gap-1">
@@ -369,15 +419,12 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
                   </div>
                   <ul className="list-disc list-inside space-y-0.5">
                     {msg.sources.map((s, idx) => (
-                      <li key={idx} className="truncate">
-                        {s}
-                      </li>
+                      <li key={idx} className="truncate">{s}</li>
                     ))}
                   </ul>
                 </div>
               )}
 
-              {/* Nút Sao chép câu trả lời */}
               {msg.sender === 'assistant' && (
                 <div className="mt-2 pt-1 flex justify-end">
                   <button
@@ -407,7 +454,6 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
           </div>
         ))}
 
-        {/* Loading Indicator */}
         {isLoading && (
           <div className="flex items-center gap-2.5 text-xs text-[#243D2B] font-mono bg-[#F2E8D5] p-3.5 rounded-2xl max-w-xs border border-[#243D2B]/10 shadow-sm animate-pulse">
             <RefreshCw className="w-4 h-4 animate-spin text-[#C76B45]" />
@@ -418,7 +464,6 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
           </div>
         )}
 
-        {/* Nút thử lại nếu câu trước bị lỗi */}
         {errorMessage && lastFailedQuestion && !isLoading && (
           <div className="flex justify-center">
             <button
@@ -434,7 +479,7 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
         <div ref={messagesEndRef} />
       </div>
 
-      {/* Suggested Questions Pills */}
+      {/* Suggested Questions */}
       <div className="bg-[#F2E8D5] px-3 py-2 border-t border-[#352C24]/10 overflow-x-auto flex gap-2 shrink-0 no-scrollbar">
         <span className="text-xs font-mono font-bold text-[#352C24] self-center shrink-0 flex items-center gap-1">
           <HelpCircle className="w-3 h-3 text-[#C76B45]" />
@@ -452,7 +497,7 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
         ))}
       </div>
 
-      {/* Input Form with Shift+Enter Multiline Support */}
+      {/* Input */}
       <form
         onSubmit={(e) => {
           e.preventDefault();
@@ -466,7 +511,11 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
           value={inputQuestion}
           onChange={(e) => setInputQuestion(e.target.value)}
           onKeyDown={handleKeyDown}
-          placeholder="Hỏi về lịch sử, địa đạo, địa lý, ẩm thực Huyện Củ Chi... (Enter để gửi, Shift+Enter xuống dòng)"
+          placeholder={
+            isConfigured()
+              ? 'Hỏi về lịch sử, địa đạo, địa lý, ẩm thực Huyện Củ Chi... (Enter để gửi)'
+              : 'Nhập API Key (nhấn 🔑) rồi đặt câu hỏi...'
+          }
           disabled={isLoading}
           className="flex-1 bg-[#F2E8D5] border border-[#352C24]/20 rounded-xl px-3 py-2 text-sm text-[#352C24] focus:outline-none focus:border-[#243D2B] resize-none max-h-28 font-body disabled:opacity-60"
         />

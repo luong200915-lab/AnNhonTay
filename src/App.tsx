@@ -41,6 +41,7 @@ import { MetricSection } from "./components/MetricsTimeline";
 import { HoChiMinhSpaceSection } from "./components/HoChiMinhSpaceSection";
 import { Footer } from "./components/Footer";
 import { ScrollReveal } from "./components/ScrollReveal"; // Import chuẩn
+import { VideoSection } from "./components/VideoSection";
 
 import {
   Compass,
@@ -195,6 +196,9 @@ export default function App() {
         />
       </div>
 
+
+      {/* Video tu li?u d?c bi?t */}
+      <VideoSection />
       <main className="flex-1 max-w-7xl mx-auto px-4 py-12 md:py-16 space-y-20 w-full">
         
         {/* 1. Khái quát */}
@@ -380,7 +384,18 @@ export default function App() {
       )}
 
       <Footer
-        onNavigate={scrollToSection}
+        onNavigate={(sectionId) => {
+          if (
+            sectionId === "history" ||
+            sectionId === "culture" ||
+            sectionId === "cuisine"
+          ) {
+            setExploreCategory(sectionId as ContentCategory);
+            scrollToSection("explore");
+          } else {
+            scrollToSection(sectionId);
+          }
+        }}
         onOpenAdmin={() => setAdminOpen(true)}
       />
     </div>

@@ -10,3 +10,9 @@ saved_drafts.json
 patches/
 temp-repo-*/
 *.bat
+
+# Large video files (too large to commit to GitHub - host on CDN for production)
+public/assets/aistudio/clipannhontay.mov
+public/assets/aistudio/hero-background-new.mov
+public/assets/aistudio/hero-background.mp4
+# clipannhontay-web.mp4 (88MB compressed) is intentionally committed for GitHub Pages

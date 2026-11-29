@@ -1,9 +1,24 @@
 @import "tailwindcss";
 
+/* Emphatic Việt hóa — đặt tệp font vào public/assets/fonts/ để kích hoạt */
+@font-face {
+  font-family: "Emphatic";
+  src: url("/annhontay/assets/fonts/Emphatic-VietHoa.woff2") format("woff2"),
+       url("/annhontay/assets/fonts/Emphatic-VietHoa.ttf") format("truetype"),
+       url("/annhontay/assets/fonts/Emphatic-VietHoa.otf") format("opentype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 @theme {
-  --font-mono: "Be Vietnam Pro", "DM Sans", monospace;
-  --font-sans: "DM Sans", "Be Vietnam Pro", sans-serif;
-  --font-serif: "Bodoni Moda", "Playfair Display", serif;
+  --font-heading: "Emphatic", serif;
+  --font-subheading: "Lobster", "Bodoni Moda", serif;
+  --font-body: "DM Sans", sans-serif;
+  --font-button: "Montserrat", sans-serif;
+  --font-mono: "DM Sans", monospace;
+  --font-sans: "DM Sans", sans-serif;
+  --font-serif: "Bodoni Moda", serif;
 }
 
 @layer base {
@@ -14,16 +29,14 @@
     --cuchi-lightbeige: #faf6ed;
     --cuchi-terracotta: #c76b45;
     --cuchi-darkbrown: #352c24;
+    --font-heading: "Emphatic", serif;
+    --font-subheading: "Lobster", "Bodoni Moda", serif;
+    --font-body: "DM Sans", sans-serif;
+    --font-button: "Montserrat", sans-serif;
   }
 
   body {
-    font-family:
-      "DM Sans",
-      "Be Vietnam Pro",
-      "DejaVu Sans",
-      -apple-system,
-      BlinkMacSystemFont,
-      sans-serif;
+    font-family: var(--font-body);
     background-color: var(--cuchi-beige);
     color: var(--cuchi-darkbrown);
     margin: 0;
@@ -32,34 +45,36 @@
 
   h1,
   h2,
-  h3,
   .font-heading {
-    font-family: "Grand Hotel", "Be Vietnam Pro", sans-serif;
+    font-family: var(--font-heading);
     letter-spacing: 0.04em;
   }
 
-  .font-editorial {
-    font-family: "Lobster", "Playfair Display", "Be Vietnam Pro", serif;
+  h3,
+  h4,
+  .font-subheading {
+    font-family: "Bodoni Moda", serif;
   }
 
-  .font-body {
-    font-family: "DM Sans", "Be Vietnam Pro", "DejaVu Sans", sans-serif;
+  .font-editorial {
+    font-family: "Lobster", "Bodoni Moda", serif;
+  }
+
+  .font-body,
+  p {
+    font-family: var(--font-body);
   }
 
   .font-mono,
   pre,
   code {
-    font-family: "DM Sans", "Be Vietnam Pro", monospace !important;
+    font-family: var(--font-body) !important;
   }
 
-  p {
-    font-family:  "Be Vietnam Pro";
-  }
-
-  /* Áp dụng font riêng cho tất cả các nút bấm (bao gồm cả thẻ button và các thành phần có class tương tự) */
+  /* Áp dụng font Montserrat Việt hóa cho tất cả các nút bấm */
   button,
   .btn {
-    font-family: 'Montserrat', 'Be Vietnam Pro', sans-serif;
+    font-family: var(--font-button);
   }
 }
 
@@ -78,6 +93,30 @@
 
 .paper-shadow-lg {
   box-shadow: 4px 6px 0px rgba(36, 61, 43, 0.2);
+}
+
+/* Subtle Retro Vintage scrollbar for Media Gallery */
+.gallery-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(97, 122, 80, 0.65) #f2e8d5;
+}
+
+.gallery-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.gallery-scrollbar::-webkit-scrollbar-track {
+  background: #f2e8d5;
+  border-radius: 9999px;
+}
+
+.gallery-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(97, 122, 80, 0.6);
+  border-radius: 9999px;
+}
+
+.gallery-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #243d2b;
 }
 
 /* Custom Leaflet styling */

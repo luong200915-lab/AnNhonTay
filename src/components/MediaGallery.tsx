@@ -3,7 +3,6 @@ import { MediaItem } from "../types";
 import {
   Image as ImageIcon,
   X,
-  ShieldCheck,
   Eye,
   ChevronLeft,
   ChevronRight,
@@ -36,56 +35,53 @@ export const MediaGallery: React.FC<MediaGalleryProps> = ({ media }) => {
   return (
     <div className="w-full">
       {/* Unified Gallery Header Bar */}
-      <div className="flex flex-wrap items-center justify-between gap-3 mb-6 bg-[#FAF6ED] p-3 rounded border border-[#243D2B]/20">
+      <div className="flex flex-wrap items-center justify-between gap-2 mb-3 bg-[#FAF6ED] px-3 py-2 rounded border border-[#243D2B]/20">
         <div className="flex items-center gap-2">
-          <ImageIcon className="w-4 h-4 text-[#C76B45]" />
+          <ImageIcon className="w-3.5 h-3.5 text-[#C76B45]" />
           <span className="text-xs font-mono uppercase tracking-widest text-[#243D2B] font-bold">
             Thư viện tư liệu ({media.length} hình ảnh)
           </span>
         </div>
         <span className="text-[11px] font-mono text-[#617A50]">
-          Nhấn vào ảnh để phóng to và xem thông tin chi tiết
+          Nhấn vào ảnh để phóng to
         </span>
       </div>
 
-      {/* Unified Seamless Gallery Grid */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-        {media.map((item, idx) => (
-          <div
-            key={item.id}
-            onClick={() => setLightboxIndex(idx)}
-            className="group cursor-pointer relative bg-[#FAF6ED] border-2 border-[#243D2B] rounded-lg overflow-hidden paper-shadow hover:paper-shadow-lg transition-all duration-300 hover:-translate-y-1 flex flex-col w-full"
-          >
-            <div className="relative h-48 overflow-hidden bg-[#F2E8D5]">
-              <img
-                src={item.url}
-                alt={item.title}
-                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                loading="lazy"
-              />
-              <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                <span className="text-xs bg-[#FAF6ED] text-[#243D2B] font-mono px-3 py-1 rounded flex items-center gap-1 font-semibold">
-                  <Eye className="w-3.5 h-3.5 text-[#C76B45]" /> Xem ảnh lớn
-                </span>
+      {/* Compact Scrollable Gallery Grid — 2 rows visible, scroll for more */}
+      <div
+        tabIndex={0}
+        aria-label="Danh sách hình ảnh thư viện tư liệu"
+        className="max-h-[260px] sm:max-h-[300px] overflow-y-auto pr-1.5 p-2 bg-[#FAF6ED]/50 border border-[#243D2B]/15 rounded-lg gallery-scrollbar focus:outline-none focus:ring-2 focus:ring-[#617A50]/40"
+      >
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-3">
+          {media.map((item, idx) => (
+            <div
+              key={item.id}
+              onClick={() => setLightboxIndex(idx)}
+              className="group cursor-pointer relative bg-[#FAF6ED] border border-[#243D2B]/60 rounded overflow-hidden paper-shadow hover:paper-shadow-lg transition-all duration-300 hover:-translate-y-0.5 flex flex-col w-full"
+            >
+              <div className="relative h-28 sm:h-32 overflow-hidden bg-[#F2E8D5]">
+                <img
+                  src={item.url}
+                  alt={item.title}
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  loading="lazy"
+                />
+                <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                  <span className="text-[10px] bg-[#FAF6ED] text-[#243D2B] font-mono px-2 py-0.5 rounded flex items-center gap-1 font-semibold">
+                    <Eye className="w-3 h-3 text-[#C76B45]" /> Phóng to
+                  </span>
+                </div>
               </div>
-            </div>
 
-            <div className="p-3 flex-1 flex flex-col justify-between">
-              <div>
-                <h4 className="font-heading text-lg text-[#243D2B] truncate group-hover:text-[#C76B45] transition-colors">
+              <div className="px-2 py-1.5">
+                <h4 className="font-heading text-sm text-[#243D2B] truncate group-hover:text-[#C76B45] transition-colors leading-tight">
                   {item.title}
                 </h4>
-                <p className="text-xs text-[#352C24]/80 line-clamp-2 mt-1 leading-snug">
-                  {item.caption}
-                </p>
-              </div>
-              <div className="mt-2 pt-2 border-t border-[#352C24]/10 text-[10px] text-[#617A50] font-mono flex items-center justify-between">
-                <span className="truncate pr-2">Nguồn: {item.credit}</span>
-                <ShieldCheck className="w-3 h-3 text-[#617A50] shrink-0" />
               </div>
             </div>
-          </div>
-        ))}
+          ))}
+        </div>
       </div>
 
       {/* Lightbox Modal */}

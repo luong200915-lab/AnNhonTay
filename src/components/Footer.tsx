@@ -77,18 +77,26 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenAdmin }) => {
               </li>
               <li>
                 <button
-                  onClick={() => onNavigate('culture')}
-                  className="hover:text-[#C76B45] transition-colors"
+                  onClick={() => onNavigate('history')}
+                  className="hover:text-[#C76B45] transition-colors text-left"
                 >
-                  › Làng nghề bánh tráng Phú Hòa Đông
+                  › Đền Bến Dược — 44.752 Anh hùng Liệt sĩ
+                </button>
+              </li>
+              <li>
+                <button
+                  onClick={() => onNavigate('culture')}
+                  className="hover:text-[#C76B45] transition-colors text-left"
+                >
+                  › Làng nghề Đan đát Ấp Gót Chàng
                 </button>
               </li>
               <li>
                 <button
                   onClick={() => onNavigate('cuisine')}
-                  className="hover:text-[#C76B45] transition-colors"
+                  className="hover:text-[#C76B45] transition-colors text-left"
                 >
-                  › Ẩm thực Bò tơ & Củ mì
+                  › Bánh xèo Bếp Trấu đặc sản
                 </button>
               </li>
               <li>

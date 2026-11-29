@@ -106,9 +106,23 @@ export const Hero: React.FC<HeroProps> = ({
       <section className={`relative w-full text-[#FAF6ED] overflow-hidden ${isMounted ? 'is-mounted' : ''}`}>
         
         <div className="absolute inset-0 w-full h-full">
-          <video className="w-full h-full object-cover opacity-80" autoPlay muted loop playsInline>
-            <source src="/annhontay/assets/aistudio/hero-background.mp4" type="video/mp4" />
+          <video
+            className="w-full h-full object-cover object-center opacity-80 motion-reduce:hidden"
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="auto"
+            poster="/annhontay/assets/aistudio/hero_img/lsdt.jpg"
+          >
+            <source src="/annhontay/assets/aistudio/hero-background-new.mov" />
+            <source src="/annhontay/assets/aistudio/hero-background-new.mov" type="video/mp4" />
           </video>
+          <img
+            src="/annhontay/assets/aistudio/hero_img/lsdt.jpg"
+            alt="An Nhơn Tây"
+            className="hidden motion-reduce:block w-full h-full object-cover object-center opacity-80"
+          />
           <div className="absolute inset-0 bg-gradient-to-b from-[#243D2B]/90 via-[#243D2B]/30 to-[#F2E8D5]"></div>
         </div>
 
