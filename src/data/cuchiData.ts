@@ -1,4 +1,4 @@
-﻿import {
+import {
   Article,
   LocationPoint,
   MediaItem,
@@ -10,63 +10,63 @@
 export const OFFICIAL_SOURCES: VerificationSource[] = [
   {
     id: "src-1",
-    name: "Cổng thông tin điện tử UBND Huyện An Nhơn Tây",
-    organization: "Ủy ban Nhân dân Huyện An Nhơn Tây, TP. Hồ Chí Minh",
+    name: "C?ng th�ng tin di?n t? UBND Huy?n An Nhon T�y",
+    organization: "?y ban Nh�n d�n Huy?n An Nhon T�y, TP. H? Ch� Minh",
     url: "https://cuchi.hochiminhcity.gov.vn",
     publishDate: "2026-01-15",
     verifiedDate: "2026-10-18",
     supportedFacts: [
-      "Thông tin đơn vị hành chính, địa giới, dân số và cơ cấu kinh tế địa phương",
-      "Định hướng phát triển du lịch sinh thái nông nghiệp và làng nghề truyền thống",
+      "Th�ng tin don v? h�nh ch�nh, d?a gi?i, d�n s? v� co c?u kinh t? d?a phuong",
+      "�?nh hu?ng ph�t tri?n du l?ch sinh th�i n�ng nghi?p v� l�ng ngh? truy?n th?ng",
     ],
   },
   {
     id: "src-2",
-    name: "Khu Di tích Lịch sử Địa đạo An Nhơn Tây",
-    organization: "Ban Quản lý Di tích Lịch sử Địa đạo An Nhơn Tây",
+    name: "Khu Di t�ch L?ch s? �?a d?o An Nhon T�y",
+    organization: "Ban Qu?n l� Di t�ch L?ch s? �?a d?o An Nhon T�y",
     url: "http://diadaocuchi.com.vn",
     publishDate: "2023-12-10",
     verifiedDate: "2026-10-19",
     supportedFacts: [
-      "Tổng chiều dài hệ thống địa đạo hơn 250km được đào trong kháng chiến chống Mỹ và chống Pháp",
-      "Cấu trúc 3 tầng địa đạo chịu được bom pháo và hệ thống bếp Hoàng Cầm không khói",
-      "Khu Đền Tưởng niệm Liệt sĩ Bến Dược khắc tên 44.752 liệt sĩ hy sinh vì Tổ quốc",
+      "T?ng chi?u d�i h? th?ng d?a d?o hon 250km du?c d�o trong kh�ng chi?n ch?ng M? v� ch?ng Ph�p",
+      "C?u tr�c 3 t?ng d?a d?o ch?u du?c bom ph�o v� h? th?ng b?p Ho�ng C?m kh�ng kh�i",
+      "Khu �?n Tu?ng ni?m Li?t si B?n Du?c kh?c t�n 44.752 li?t si hy sinh v� T? qu?c",
     ],
   },
   {
     id: "src-3",
-    name: "Sở Du lịch Thành phố Hồ Chí Minh",
-    organization: "Trung tâm Xúc tiến Du lịch TP.HCM (Visit HCMC)",
+    name: "S? Du l?ch Th�nh ph? H? Ch� Minh",
+    organization: "Trung t�m X�c ti?n Du l?ch TP.HCM (Visit HCMC)",
     url: "https://visithcmc.vn",
     publishDate: "2026-03-20",
     verifiedDate: "2026-10-19",
     supportedFacts: [
-      "Hành trình du lịch đường sông Sài Gòn đi An Nhơn Tây",
-      "Làng nghề Bánh tráng Phú Hòa Đông và đan lát mây tre Thái Mỹ",
-      "Đặc sản ẩm thực Bò tơ An Nhơn Tây và củ mì luộc chấm muối mè",
+      "H�nh tr�nh du l?ch du?ng s�ng S�i G�n di An Nhon T�y",
+      "L�ng ngh? B�nh tr�ng Ph� H�a ��ng v� dan l�t m�y tre Th�i M?",
+      "�?c s?n ?m th?c B� to An Nhon T�y v� c? m� lu?c ch?m mu?i m�",
     ],
   },
   {
     id: "src-4",
-    name: "Cục Di sản Văn hóa Việt Nam",
-    organization: "Bộ Văn hóa, Thể thao và Du lịch",
+    name: "C?c Di s?n Van h�a Vi?t Nam",
+    organization: "B? Van h�a, Th? thao v� Du l?ch",
     url: "http://dsvh.gov.vn",
     publishDate: "2015-12-23",
     verifiedDate: "2026-10-15",
     supportedFacts: [
-      "Địa đạo An Nhơn Tây được xếp hạng Di tích Quốc gia Đặc biệt theo Quyết định số 2367/QĐ-TTg ngày 23/12/2015",
+      "�?a d?o An Nhon T�y du?c x?p h?ng Di t�ch Qu?c gia �?c bi?t theo Quy?t d?nh s? 2367/Q�-TTg ng�y 23/12/2015",
     ],
   },
   {
     id: "src-5",
-    name: "Cổng thông tin tra cứu bản đồ đơn vị hành chính sau sáp nhập 2025",
-    organization: "Nhà xuất bản Tài nguyên - Môi trường và Bản đồ Việt Nam (NARENCA) & Quốc hội",
+    name: "C?ng th�ng tin tra c?u b?n d? don v? h�nh ch�nh sau s�p nh?p 2025",
+    organization: "Nh� xu?t b?n T�i nguy�n - M�i tru?ng v� B?n d? Vi?t Nam (NARENCA) & Qu?c h?i",
     url: "https://sapnhap.bando.com.vn",
     publishDate: "2025-07-01",
     verifiedDate: "2026-11-04",
     supportedFacts: [
-      "Bản đồ hành chính Việt Nam theo Nghị quyết số 202/2025/QH15 với 34 đơn vị hành chính cấp tỉnh (28 tỉnh, 6 thành phố trực thuộc Trung ương)",
-      "Thành phố Hồ Chí Minh hình thành sau sắp xếp mở rộng từ TP.HCM, Bình Dương và Bà Rịa - Vũng Tàu, trong đó xã An Nhơn Tây bảo tồn nguyên vẹn các di tích lịch sử",
+      "B?n d? h�nh ch�nh Vi?t Nam theo Ngh? quy?t s? 202/2025/QH15 v?i 34 don v? h�nh ch�nh c?p t?nh (28 t?nh, 6 th�nh ph? tr?c thu?c Trung uong)",
+      "Th�nh ph? H? Ch� Minh h�nh th�nh sau s?p x?p m? r?ng t? TP.HCM, B�nh Duong v� B� R?a - Vung T�u, trong d� x� An Nhon T�y b?o t?n nguy�n v?n c�c di t�ch l?ch s?",
     ],
   },
 ];
@@ -76,465 +76,465 @@ export const INITIAL_ARTICLES: Article[] = [
   {
     "id": "art-1",
     "slug": "dia-dao-cu-chi-huyen-thoai-dat-thep",
-    "title": "ĐỊA ĐẠO CỦ CHI — HUYỀN THOẠI TRONG LÒNG ĐẤT THÉP",
-    "subtitle": "Kỳ quan quân sự dài hơn 250km biểu tượng cho ý chí kiên cường của quân dân An Nhơn Tây",
+    "title": "�?A �?O C? CHI � HUY?N THO?I TRONG L�NG �?T TH�P",
+    "subtitle": "K? quan qu�n s? d�i hon 250km bi?u tu?ng cho � ch� ki�n cu?ng c?a qu�n d�n An Nhon T�y",
     "category": "history",
-    "categoryName": "Lịch sử & Truyền thống",
-    "summary": "Hệ thống địa đạo An Nhơn Tây là một công trình quân sự kỳ vĩ độc nhất vô nhị, dài hơn 250km xuyên lòng đất với 3 tầng ngầm liên hoàn, phòng họp, bệnh xá và bếp Hoàng Cầm.",
+    "categoryName": "L?ch s? & Truy?n th?ng",
+    "summary": "H? th?ng d?a d?o An Nhon T�y l� m?t c�ng tr�nh qu�n s? k? vi d?c nh?t v� nh?, d�i hon 250km xuy�n l�ng d?t v?i 3 t?ng ng?m li�n ho�n, ph�ng h?p, b?nh x� v� b?p Ho�ng C?m.",
     "content": [
-      "Địa đạo An Nhơn Tây được hình thành trong thời kỳ kháng chiến chống thực dân Pháp, khoảng năm 1948, ban đầu tại hai xã Tân Phú Trung và Phước Vĩnh An. Lúc đầu, địa đạo chỉ gồm những đoạn hầm ngắn, phục vụ việc trú ẩn và hoạt động của lực lượng cách mạng trong vùng địch kiểm soát.",
-      "Bước sang thời kỳ kháng chiến chống Mỹ, từ năm 1961, hệ thống địa đạo được mở rộng và phát triển mạnh mẽ. Đến khoảng năm 1963–1966, nhiều đoạn hầm đã được nối liền thành mạng lưới liên hoàn, đặc biệt tại các xã phía Bắc An Nhơn Tây. Hệ thống này trở thành căn cứ chiến đấu, trú ẩn và bảo vệ lực lượng cách mạng, thể hiện sự sáng tạo, mưu trí của quân và dân địa phương.",
-      "Địa đạo có những đoạn được xây dựng ở nhiều độ sâu khác nhau, với hệ thống đường hầm, phòng trú ẩn, nơi hội họp, khu vực sinh hoạt và các lỗ thông hơi được ngụy trang khéo léo. Những công trình này giúp quân dân An Nhơn Tây duy trì hoạt động trong điều kiện chiến tranh ác liệt.",
-      "Bên cạnh đó, bếp Hoàng Cầm là một sáng kiến quan trọng trong sinh hoạt thời chiến. Nhờ hệ thống dẫn khói qua các đường rãnh, khói được phân tán và giảm khả năng bị đối phương phát hiện, góp phần bảo đảm an toàn cho lực lượng hoạt động trong địa đạo.",
-      "Với tinh thần chiến đấu kiên cường, mưu trí và sáng tạo, ngày 17/9/1967, tại Đại hội Anh hùng, Chiến sĩ thi đua và Dũng sĩ các lực lượng vũ trang nhân dân giải phóng toàn miền Nam lần thứ II, quân và dân An Nhơn Tây vinh dự được Ủy ban Trung ương Mặt trận Dân tộc Giải phóng miền Nam Việt Nam tuyên dương danh hiệu “Đất thép thành đồng” và tặng thưởng Huân chương Thành đồng hạng Ba."
+      "�?a d?o An Nhon T�y du?c h�nh th�nh trong th?i k? kh�ng chi?n ch?ng th?c d�n Ph�p, kho?ng nam 1948, ban d?u t?i hai x� T�n Ph� Trung v� Phu?c Vinh An. L�c d?u, d?a d?o ch? g?m nh?ng do?n h?m ng?n, ph?c v? vi?c tr� ?n v� ho?t d?ng c?a l?c lu?ng c�ch m?ng trong v�ng d?ch ki?m so�t.",
+      "Bu?c sang th?i k? kh�ng chi?n ch?ng M?, t? nam 1961, h? th?ng d?a d?o du?c m? r?ng v� ph�t tri?n m?nh m?. �?n kho?ng nam 1963�1966, nhi?u do?n h?m d� du?c n?i li?n th�nh m?ng lu?i li�n ho�n, d?c bi?t t?i c�c x� ph�a B?c An Nhon T�y. H? th?ng n�y tr? th�nh can c? chi?n d?u, tr� ?n v� b?o v? l?c lu?ng c�ch m?ng, th? hi?n s? s�ng t?o, muu tr� c?a qu�n v� d�n d?a phuong.",
+      "�?a d?o c� nh?ng do?n du?c x�y d?ng ? nhi?u d? s�u kh�c nhau, v?i h? th?ng du?ng h?m, ph�ng tr� ?n, noi h?i h?p, khu v?c sinh ho?t v� c�c l? th�ng hoi du?c ng?y trang kh�o l�o. Nh?ng c�ng tr�nh n�y gi�p qu�n d�n An Nhon T�y duy tr� ho?t d?ng trong di?u ki?n chi?n tranh �c li?t.",
+      "B�n c?nh d�, b?p Ho�ng C?m l� m?t s�ng ki?n quan tr?ng trong sinh ho?t th?i chi?n. Nh? h? th?ng d?n kh�i qua c�c du?ng r�nh, kh�i du?c ph�n t�n v� gi?m kh? nang b? d?i phuong ph�t hi?n, g�p ph?n b?o d?m an to�n cho l?c lu?ng ho?t d?ng trong d?a d?o.",
+      "V?i tinh th?n chi?n d?u ki�n cu?ng, muu tr� v� s�ng t?o, ng�y 17/9/1967, t?i �?i h?i Anh h�ng, Chi?n si thi dua v� Dung si c�c l?c lu?ng vu trang nh�n d�n gi?i ph�ng to�n mi?n Nam l?n th? II, qu�n v� d�n An Nhon T�y vinh d? du?c ?y ban Trung uong M?t tr?n D�n t?c Gi?i ph�ng mi?n Nam Vi?t Nam tuy�n duong danh hi?u ��?t th�p th�nh d?ng� v� t?ng thu?ng Hu�n chuong Th�nh d?ng h?ng Ba."
     ],
-    "coverImage": "/annhontay/assets/aistudio/media_articles/media1.jpg",
-    "imageCaption": "Cửa ngầm địa đạo được ngụy trang bằng nắp gỗ phủ lá khô giữa rừng chồi An Nhơn Tây",
-    "imageCredit": "Tư liệu Khu Di tích Lịch sử Địa đạo An Nhơn Tây",
-    "author": "Trần Đức Lương (Lớp 12A5)",
+    "coverImage": "/test/assets/aistudio/media_articles/media1.jpg",
+    "imageCaption": "C?a ng?m d?a d?o du?c ng?y trang b?ng n?p g? ph? l� kh� gi?a r?ng ch?i An Nhon T�y",
+    "imageCredit": "Tu li?u Khu Di t�ch L?ch s? �?a d?o An Nhon T�y",
+    "author": "Tr?n �?c Luong (L?p 12A5)",
     "sources": [
       {
         "id": "src-2",
-        "name": "Khu Di tích Lịch sử Địa đạo An Nhơn Tây",
-        "organization": "Ban Quản lý Di tích Lịch sử Địa đạo An Nhơn Tây",
+        "name": "Khu Di t�ch L?ch s? �?a d?o An Nhon T�y",
+        "organization": "Ban Qu?n l� Di t�ch L?ch s? �?a d?o An Nhon T�y",
         "url": "http://diadaocuchi.com.vn",
         "publishDate": "2023-12-10",
         "verifiedDate": "2026-10-19",
         "supportedFacts": [
-          "Tổng chiều dài hệ thống địa đạo hơn 250km được đào trong kháng chiến chống Mỹ và chống Pháp",
-          "Cấu trúc 3 tầng địa đạo chịu được bom pháo và hệ thống bếp Hoàng Cầm không khói",
-          "Khu Đền Tưởng niệm Liệt sĩ Bến Dược khắc tên 44.752 liệt sĩ hy sinh vì Tổ quốc"
+          "T?ng chi?u d�i h? th?ng d?a d?o hon 250km du?c d�o trong kh�ng chi?n ch?ng M? v� ch?ng Ph�p",
+          "C?u tr�c 3 t?ng d?a d?o ch?u du?c bom ph�o v� h? th?ng b?p Ho�ng C?m kh�ng kh�i",
+          "Khu �?n Tu?ng ni?m Li?t si B?n Du?c kh?c t�n 44.752 li?t si hy sinh v� T? qu?c"
         ]
       },
       {
         "id": "src-4",
-        "name": "Cục Di sản Văn hóa Việt Nam",
-        "organization": "Bộ Văn hóa, Thể thao và Du lịch",
+        "name": "C?c Di s?n Van h�a Vi?t Nam",
+        "organization": "B? Van h�a, Th? thao v� Du l?ch",
         "url": "http://dsvh.gov.vn",
         "publishDate": "2015-12-23",
         "verifiedDate": "2026-10-15",
         "supportedFacts": [
-          "Địa đạo An Nhơn Tây được xếp hạng Di tích Quốc gia Đặc biệt theo Quyết định số 2367/QĐ-TTg ngày 23/12/2015"
+          "�?a d?o An Nhon T�y du?c x?p h?ng Di t�ch Qu?c gia �?c bi?t theo Quy?t d?nh s? 2367/Q�-TTg ng�y 23/12/2015"
         ]
       }
     ],
     "tags": [
-      "Địa đạo",
-      "Đất thép thành đồng",
-      "Bến Dược",
-      "Bến Đình",
-      "Di tích Quốc gia đặc biệt"
+      "�?a d?o",
+      "�?t th�p th�nh d?ng",
+      "B?n Du?c",
+      "B?n ��nh",
+      "Di t�ch Qu?c gia d?c bi?t"
     ],
     "status": "verified",
     "updatedAt": "2026-11-17",
     "highlights": [
-      "Khởi nguồn từ kháng chiến chống Pháp: Hình thành khoảng năm 1948 tại Tân Phú Trung và Phước Vĩnh An, sau đó mở rộng mạnh mẽ từ năm 1961 thành mạng lưới liên hoàn tại các xã phía Bắc Củ Chi (1963–1966).",
-      "Kiến trúc ngầm đa tầng: Gồm nhiều độ sâu với hệ thống đường hầm, phòng họp, phòng trú ẩn, khu sinh hoạt và các lỗ thông hơi ngụy trang kín đáo.",
-      "Sáng kiến bếp Hoàng Cầm: Hệ thống rãnh dẫn khói giúp phân tán khói bếp dưới lòng đất, giữ bí mật và đảm bảo an toàn sinh hoạt trong thời chiến.",
-      "Danh hiệu Đất Thép Thành Đồng: Ngày 17/9/1967, quân và dân Củ Chi được tuyên dương danh hiệu cao quý này cùng Huân chương Thành đồng hạng Ba; di tích được xếp hạng Di tích Quốc gia Đặc biệt (2015)."
+      "Kh?i ngu?n t? kh�ng chi?n ch?ng Ph�p: H�nh th�nh kho?ng nam 1948 t?i T�n Ph� Trung v� Phu?c Vinh An, sau d� m? r?ng m?nh m? t? nam 1961 th�nh m?ng lu?i li�n ho�n t?i c�c x� ph�a B?c C? Chi (1963�1966).",
+      "Ki?n tr�c ng?m da t?ng: G?m nhi?u d? s�u v?i h? th?ng du?ng h?m, ph�ng h?p, ph�ng tr� ?n, khu sinh ho?t v� c�c l? th�ng hoi ng?y trang k�n d�o.",
+      "S�ng ki?n b?p Ho�ng C?m: H? th?ng r�nh d?n kh�i gi�p ph�n t�n kh�i b?p du?i l�ng d?t, gi? b� m?t v� d?m b?o an to�n sinh ho?t trong th?i chi?n.",
+      "Danh hi?u �?t Th�p Th�nh �?ng: Ng�y 17/9/1967, qu�n v� d�n C? Chi du?c tuy�n duong danh hi?u cao qu� n�y c�ng Hu�n chuong Th�nh d?ng h?ng Ba; di t�ch du?c x?p h?ng Di t�ch Qu?c gia �?c bi?t (2015)."
     ]
   },
   {
     "id": "art-2",
     "slug": "den-tuong-niem-liet-si-ben-duoc",
-    "title": "ĐỀN BẾN DƯỢC — KHẮC GHI 44.752 ANH HÙNG LIỆT SĨ",
-    "subtitle": "Nơi hội tụ linh khí thiêng liêng bên dòng sông Sài Gòn lịch sử",
+    "title": "�?N B?N DU?C � KH?C GHI 44.752 ANH H�NG LI?T SI",
+    "subtitle": "Noi h?i t? linh kh� thi�ng li�ng b�n d�ng s�ng S�i G�n l?ch s?",
     "category": "history",
-    "categoryName": "Lịch sử & Truyền thống",
-    "summary": "Đền Tưởng niệm Liệt sĩ Bến Dược là công trình văn hóa - tâm linh quy mô lớn tọa lạc bên bờ sông Sài Gòn, nơi khắc tên 44.752 người con ưu tú đã ngã xuống trên chiến trường Sài Gòn - Chợ Lớn - Gia Định.",
+    "categoryName": "L?ch s? & Truy?n th?ng",
+    "summary": "�?n Tu?ng ni?m Li?t si B?n Du?c l� c�ng tr�nh van h�a - t�m linh quy m� l?n t?a l?c b�n b? s�ng S�i G�n, noi kh?c t�n 44.752 ngu?i con uu t� d� ng� xu?ng tr�n chi?n tru?ng S�i G�n - Ch? L?n - Gia �?nh.",
     "content": [
-      "Đền Tưởng niệm Liệt sĩ Bến Dược là công trình văn hóa, lịch sử có ý nghĩa đặc biệt, nằm tại vùng đất An Nhơn Tây anh hùng, gắn liền với truyền thống đấu tranh kiên cường của quân và dân Sài Gòn – Gia Định trong hai cuộc kháng chiến chống thực dân Pháp và đế quốc Mỹ.",
-      "Mang đậm nét kiến trúc truyền thống Việt Nam, đền là nơi tưởng niệm Chủ tịch Hồ Chí Minh, các Mẹ Việt Nam anh hùng, các anh hùng liệt sĩ và đồng bào, chiến sĩ đã hy sinh vì độc lập, tự do của Tổ quốc. Trong không gian trang nghiêm của đền, những tên tuổi được khắc ghi trên bia đá là minh chứng cho sự hy sinh cao cả của các thế hệ đi trước.",
-      "Theo thông tin của Ủy ban Mặt trận Tổ quốc Việt Nam TP.HCM năm 2024, Đền Bến Dược ghi danh 44.520 liệt sĩ, trong đó có 9.322 liệt sĩ quê ở 40 tỉnh, thành khác đã chiến đấu và hy sinh trên vùng đất Sài Gòn – Gia Định.",
-      "Ngày nay, Đền Bến Dược không chỉ là nơi để các thế hệ tưởng nhớ và tri ân những người đã ngã xuống vì Tổ quốc, mà còn là địa chỉ đỏ có giá trị giáo dục sâu sắc, góp phần bồi đắp lòng yêu nước, niềm tự hào dân tộc và ý thức trách nhiệm của thế hệ trẻ đối với sự nghiệp xây dựng, bảo vệ đất nước."
+      "�?n Tu?ng ni?m Li?t si B?n Du?c l� c�ng tr�nh van h�a, l?ch s? c� � nghia d?c bi?t, n?m t?i v�ng d?t An Nhon T�y anh h�ng, g?n li?n v?i truy?n th?ng d?u tranh ki�n cu?ng c?a qu�n v� d�n S�i G�n � Gia �?nh trong hai cu?c kh�ng chi?n ch?ng th?c d�n Ph�p v� d? qu?c M?.",
+      "Mang d?m n�t ki?n tr�c truy?n th?ng Vi?t Nam, d?n l� noi tu?ng ni?m Ch? t?ch H? Ch� Minh, c�c M? Vi?t Nam anh h�ng, c�c anh h�ng li?t si v� d?ng b�o, chi?n si d� hy sinh v� d?c l?p, t? do c?a T? qu?c. Trong kh�ng gian trang nghi�m c?a d?n, nh?ng t�n tu?i du?c kh?c ghi tr�n bia d� l� minh ch?ng cho s? hy sinh cao c? c?a c�c th? h? di tru?c.",
+      "Theo th�ng tin c?a ?y ban M?t tr?n T? qu?c Vi?t Nam TP.HCM nam 2024, �?n B?n Du?c ghi danh 44.520 li?t si, trong d� c� 9.322 li?t si qu� ? 40 t?nh, th�nh kh�c d� chi?n d?u v� hy sinh tr�n v�ng d?t S�i G�n � Gia �?nh.",
+      "Ng�y nay, �?n B?n Du?c kh�ng ch? l� noi d? c�c th? h? tu?ng nh? v� tri �n nh?ng ngu?i d� ng� xu?ng v� T? qu?c, m� c�n l� d?a ch? d? c� gi� tr? gi�o d?c s�u s?c, g�p ph?n b?i d?p l�ng y�u nu?c, ni?m t? h�o d�n t?c v� � th?c tr�ch nhi?m c?a th? h? tr? d?i v?i s? nghi?p x�y d?ng, b?o v? d?t nu?c."
     ],
-    "coverImage": "/annhontay/assets/aistudio/media_articles/media2.jpg",
-    "imageCaption": "Khuôn viên thanh tịnh và cổng tam quan Đền Tưởng niệm Liệt sĩ Bến Dược",
-    "imageCredit": "Ban Quản lý Di tích Địa đạo An Nhơn Tây",
-    "author": "Trần Đức Lương & Phan Khánh Linh (Lớp 12A5)",
+    "coverImage": "/test/assets/aistudio/media_articles/media2.jpg",
+    "imageCaption": "Khu�n vi�n thanh t?nh v� c?ng tam quan �?n Tu?ng ni?m Li?t si B?n Du?c",
+    "imageCredit": "Ban Qu?n l� Di t�ch �?a d?o An Nhon T�y",
+    "author": "Tr?n �?c Luong & Phan Kh�nh Linh (L?p 12A5)",
     "locationId": "loc-2",
     "sources": [
       {
         "id": "src-2",
-        "name": "Khu Di tích Lịch sử Địa đạo An Nhơn Tây",
-        "organization": "Ban Quản lý Di tích Lịch sử Địa đạo An Nhơn Tây",
+        "name": "Khu Di t�ch L?ch s? �?a d?o An Nhon T�y",
+        "organization": "Ban Qu?n l� Di t�ch L?ch s? �?a d?o An Nhon T�y",
         "url": "http://diadaocuchi.com.vn",
         "publishDate": "2023-12-10",
         "verifiedDate": "2026-10-19",
         "supportedFacts": [
-          "Tổng chiều dài hệ thống địa đạo hơn 250km được đào trong kháng chiến chống Mỹ và chống Pháp",
-          "Cấu trúc 3 tầng địa đạo chịu được bom pháo và hệ thống bếp Hoàng Cầm không khói",
-          "Khu Đền Tưởng niệm Liệt sĩ Bến Dược khắc tên 44.752 liệt sĩ hy sinh vì Tổ quốc"
+          "T?ng chi?u d�i h? th?ng d?a d?o hon 250km du?c d�o trong kh�ng chi?n ch?ng M? v� ch?ng Ph�p",
+          "C?u tr�c 3 t?ng d?a d?o ch?u du?c bom ph�o v� h? th?ng b?p Ho�ng C?m kh�ng kh�i",
+          "Khu �?n Tu?ng ni?m Li?t si B?n Du?c kh?c t�n 44.752 li?t si hy sinh v� T? qu?c"
         ]
       }
     ],
     "tags": [
-      "Đền Bến Dược",
-      "Tri ân liệt sĩ",
-      "Giáo sư Trần Văn Giàu",
-      "Sông Sài Gòn"
+      "�?n B?n Du?c",
+      "Tri �n li?t si",
+      "Gi�o su Tr?n Van Gi�u",
+      "S�ng S�i G�n"
     ],
     "status": "verified",
     "updatedAt": "2026-10-18",
     "featured": true,
     "highlights": [
-      "Công trình tưởng niệm quy mô tại Bến Dược: Tọa lạc tại xã An Nhơn Tây bên bờ sông Sài Gòn, mang kiến trúc truyền thống Việt Nam để tưởng niệm Chủ tịch Hồ Chí Minh, các Mẹ Việt Nam anh hùng và liệt sĩ.",
-      "Ghi danh 44.520 liệt sĩ: Theo số liệu Ủy ban MTTQ Việt Nam TP.HCM (2024), đền khắc tên 44.520 liệt sĩ đã hy sinh trên chiến trường Sài Gòn – Chợ Lớn – Gia Định, trong đó có 9.322 liệt sĩ quê ở 40 tỉnh, thành.",
-      "Địa chỉ đỏ giáo dục truyền thống: Không gian văn bia trang nghiêm giúp thế hệ trẻ và học sinh tìm hiểu lịch sử đấu tranh, bồi đắp lòng tri ân và trách nhiệm với quê hương."
+      "C�ng tr�nh tu?ng ni?m quy m� t?i B?n Du?c: T?a l?c t?i x� An Nhon T�y b�n b? s�ng S�i G�n, mang ki?n tr�c truy?n th?ng Vi?t Nam d? tu?ng ni?m Ch? t?ch H? Ch� Minh, c�c M? Vi?t Nam anh h�ng v� li?t si.",
+      "Ghi danh 44.520 li?t si: Theo s? li?u ?y ban MTTQ Vi?t Nam TP.HCM (2024), d?n kh?c t�n 44.520 li?t si d� hy sinh tr�n chi?n tru?ng S�i G�n � Ch? L?n � Gia �?nh, trong d� c� 9.322 li?t si qu� ? 40 t?nh, th�nh.",
+      "�?a ch? d? gi�o d?c truy?n th?ng: Kh�ng gian van bia trang nghi�m gi�p th? h? tr? v� h?c sinh t�m hi?u l?ch s? d?u tranh, b?i d?p l�ng tri �n v� tr�ch nhi?m v?i qu� huong."
     ]
   },
   {
     "id": "art-5",
     "slug": "cu-mi-hap-nuoc-cot-dua-mon-an-khang-chien",
-    "title": "CỦ MÌ NƯỚC CỐT DỪA — TỪ MÓN ĂN KHÁNG CHIẾN ĐẾN ĐẶC SẢN NỨC TIẾNG",
-    "subtitle": "Món ăn thắm đượm tình đồng chí dưới hầm sâu nay là kỷ niệm ngọt ngào khó quên của du khách",
+    "title": "C? M� NU?C C?T D?A � T? M�N AN KH�NG CHI?N �?N �?C S?N N?C TI?NG",
+    "subtitle": "M�n an th?m du?m t�nh d?ng ch� du?i h?m s�u nay l� k? ni?m ng?t ng�o kh� qu�n c?a du kh�ch",
     "category": "cuisine",
-    "categoryName": "Ẩm thực & Đặc sản",
-    "summary": "Trong những năm tháng gian khổ chống giặc, củ khoai mì là lương thực chính nuôi sống chiến sĩ. Ngày nay, củ mì hấp nước cốt dừa chấm muối mè là món quà không thể thiếu của An Nhơn Tây.",
+    "categoryName": "?m th?c & �?c s?n",
+    "summary": "Trong nh?ng nam th�ng gian kh? ch?ng gi?c, c? khoai m� l� luong th?c ch�nh nu�i s?ng chi?n si. Ng�y nay, c? m� h?p nu?c c?t d?a ch?m mu?i m� l� m�n qu� kh�ng th? thi?u c?a An Nhon T�y.",
     "content": [
-      "Trong những năm tháng kháng chiến gian khổ, khi nguồn lương thực khan hiếm, khoai mì (củ mì) trở thành nguồn thực phẩm quan trọng, góp phần nuôi sống quân và dân An Nhơn Tây. Loại củ dân dã này gắn liền với ký ức về những bữa ăn đạm bạc nhưng đong đầy tinh thần vượt khó của người dân vùng đất thép.",
-      "Từ nguyên liệu quen thuộc ấy, người dân đã chế biến thành nhiều món ăn giản dị như khoai mì luộc chấm muối mè, khoai mì hấp lá dứa hay khoai mì hấp nước cốt dừa. Mỗi cách chế biến đều làm nổi bật vị bùi, thơm và độ dẻo đặc trưng của củ mì.",
-      "Ngày nay, khi tham quan địa đạo Bến Dược hay Bến Đình, du khách có thể thưởng thức món khoai mì luộc nóng hổi, gợi nhớ những bữa ăn thời kháng chiến. Bên cạnh đó, khoai mì hấp nước cốt dừa cũng là một cách thưởng thức hấp dẫn, kết hợp vị bùi của khoai mì với vị béo thơm của dừa; món ăn có thể dùng kèm muối mè để tăng thêm hương vị.",
-      "Sự hòa quyện giữa vị bùi dẻo của khoai mì, vị béo của nước cốt dừa và chút mặn thơm của muối mè tạo nên nét hấp dẫn mộc mạc của món ăn đồng quê Nam Bộ.",
-      "Không cầu kỳ về nguyên liệu hay cách chế biến, củ mì An Nhơn Tây ngày nay không chỉ là món ăn dân dã mà còn gợi nhắc một thời gian khó, thể hiện sức sống bền bỉ và tinh thần vượt lên gian khổ của quân dân vùng đất thép."
+      "Trong nh?ng nam th�ng kh�ng chi?n gian kh?, khi ngu?n luong th?c khan hi?m, khoai m� (c? m�) tr? th�nh ngu?n th?c ph?m quan tr?ng, g�p ph?n nu�i s?ng qu�n v� d�n An Nhon T�y. Lo?i c? d�n d� n�y g?n li?n v?i k� ?c v? nh?ng b?a an d?m b?c nhung dong d?y tinh th?n vu?t kh� c?a ngu?i d�n v�ng d?t th�p.",
+      "T? nguy�n li?u quen thu?c ?y, ngu?i d�n d� ch? bi?n th�nh nhi?u m�n an gi?n d? nhu khoai m� lu?c ch?m mu?i m�, khoai m� h?p l� d?a hay khoai m� h?p nu?c c?t d?a. M?i c�ch ch? bi?n d?u l�m n?i b?t v? b�i, thom v� d? d?o d?c trung c?a c? m�.",
+      "Ng�y nay, khi tham quan d?a d?o B?n Du?c hay B?n ��nh, du kh�ch c� th? thu?ng th?c m�n khoai m� lu?c n�ng h?i, g?i nh? nh?ng b?a an th?i kh�ng chi?n. B�n c?nh d�, khoai m� h?p nu?c c?t d?a cung l� m?t c�ch thu?ng th?c h?p d?n, k?t h?p v? b�i c?a khoai m� v?i v? b�o thom c?a d?a; m�n an c� th? d�ng k�m mu?i m� d? tang th�m huong v?.",
+      "S? h�a quy?n gi?a v? b�i d?o c?a khoai m�, v? b�o c?a nu?c c?t d?a v� ch�t m?n thom c?a mu?i m� t?o n�n n�t h?p d?n m?c m?c c?a m�n an d?ng qu� Nam B?.",
+      "Kh�ng c?u k? v? nguy�n li?u hay c�ch ch? bi?n, c? m� An Nhon T�y ng�y nay kh�ng ch? l� m�n an d�n d� m� c�n g?i nh?c m?t th?i gian kh�, th? hi?n s?c s?ng b?n b? v� tinh th?n vu?t l�n gian kh? c?a qu�n d�n v�ng d?t th�p."
     ],
-    "coverImage": "/annhontay/assets/aistudio/media_articles/media5.png",
-    "imageCaption": "Củ mì dẻo bùi hấp nóng hổi chấm muối mè vừng thơm nức mũi",
-    "imageCredit": "Khu Di tích Địa đạo An Nhơn Tây",
-    "author": "Nguyễn Thị Quỳnh Như (Lớp 12A5)",
+    "coverImage": "/test/assets/aistudio/media_articles/media5.png",
+    "imageCaption": "C? m� d?o b�i h?p n�ng h?i ch?m mu?i m� v?ng thom n?c mui",
+    "imageCredit": "Khu Di t�ch �?a d?o An Nhon T�y",
+    "author": "Nguy?n Th? Qu?nh Nhu (L?p 12A5)",
     "sources": [
       {
         "id": "src-5",
-        "name": "Cổng thông tin tra cứu bản đồ đơn vị hành chính sau sáp nhập 2025",
-        "organization": "Nhà xuất bản Tài nguyên - Môi trường và Bản đồ Việt Nam (NARENCA) & Quốc hội",
+        "name": "C?ng th�ng tin tra c?u b?n d? don v? h�nh ch�nh sau s�p nh?p 2025",
+        "organization": "Nh� xu?t b?n T�i nguy�n - M�i tru?ng v� B?n d? Vi?t Nam (NARENCA) & Qu?c h?i",
         "url": "https://sapnhap.bando.com.vn",
         "publishDate": "2025-07-01",
         "verifiedDate": "2026-11-04",
         "supportedFacts": [
-          "Bản đồ hành chính Việt Nam theo Nghị quyết số 202/2025/QH15 với 34 đơn vị hành chính cấp tỉnh (28 tỉnh, 6 thành phố trực thuộc Trung ương)",
-          "Thành phố Hồ Chí Minh hình thành sau sắp xếp mở rộng từ TP.HCM, Bình Dương và Bà Rịa - Vũng Tàu, trong đó xã An Nhơn Tây bảo tồn nguyên vẹn các di tích lịch sử"
+          "B?n d? h�nh ch�nh Vi?t Nam theo Ngh? quy?t s? 202/2025/QH15 v?i 34 don v? h�nh ch�nh c?p t?nh (28 t?nh, 6 th�nh ph? tr?c thu?c Trung uong)",
+          "Th�nh ph? H? Ch� Minh h�nh th�nh sau s?p x?p m? r?ng t? TP.HCM, B�nh Duong v� B� R?a - Vung T�u, trong d� x� An Nhon T�y b?o t?n nguy�n v?n c�c di t�ch l?ch s?"
         ]
       }
     ],
     "tags": [
-      "Khoai mì",
-      "Ẩm thực kháng chiến",
-      "Muối mè",
-      "Nước cốt dừa"
+      "Khoai m�",
+      "?m th?c kh�ng chi?n",
+      "Mu?i m�",
+      "Nu?c c?t d?a"
     ],
     "status": "verified",
     "updatedAt": "2026-10-16",
     "featured": false,
     "highlights": [
-      "Ký ức lương thực thời kháng chiến: Khoai mì (củ mì) từng là nguồn lương thực thiết yếu nuôi sống quân và dân An Nhơn Tây trong những năm tháng chiến tranh gian khổ.",
-      "Nguyên liệu dân dã, chế biến mộc mạc: Củ mì được luộc hoặc hấp cùng lá dứa, nước cốt dừa tươi để làm nổi bật độ dẻo và vị bùi tự nhiên.",
-      "Cách thưởng thức đặc trưng vùng Đất Thép: Dùng nóng cùng muối mè (vừng rang vàng) tạo sự cân bằng giữa vị bùi của khoai mì, vị béo của nước cốt dừa và vị mặn thơm của mè.",
-      "Món ăn gắn với hành trình về nguồn: Hiện diện phổ biến tại khu vực Địa đạo Bến Dược và Bến Đình như một nét ký ức ẩm thực mộc mạc của người dân địa phương."
+      "K� ?c luong th?c th?i kh�ng chi?n: Khoai m� (c? m�) t?ng l� ngu?n luong th?c thi?t y?u nu�i s?ng qu�n v� d�n An Nhon T�y trong nh?ng nam th�ng chi?n tranh gian kh?.",
+      "Nguy�n li?u d�n d�, ch? bi?n m?c m?c: C? m� du?c lu?c ho?c h?p c�ng l� d?a, nu?c c?t d?a tuoi d? l�m n?i b?t d? d?o v� v? b�i t? nhi�n.",
+      "C�ch thu?ng th?c d?c trung v�ng �?t Th�p: D�ng n�ng c�ng mu?i m� (v?ng rang v�ng) t?o s? c�n b?ng gi?a v? b�i c?a khoai m�, v? b�o c?a nu?c c?t d?a v� v? m?n thom c?a m�.",
+      "M�n an g?n v?i h�nh tr�nh v? ngu?n: Hi?n di?n ph? bi?n t?i khu v?c �?a d?o B?n Du?c v� B?n ��nh nhu m?t n�t k� ?c ?m th?c m?c m?c c?a ngu?i d�n d?a phuong."
     ]
   },
   {
     "id": "art-7",
     "slug": "vuon-trai-cay-trung-an-ven-song-sai-gon",
-    "title": "Nông Trang Xanh (Green Noen)",
-    "subtitle": "Thưởng ngoạn miệt vườn ven sông với chôm chôm, măng cụt và sầu riêng sum suê trái ngọt",
+    "title": "N�ng Trang Xanh (Green Noen)",
+    "subtitle": "Thu?ng ngo?n mi?t vu?n ven s�ng v?i ch�m ch�m, mang c?t v� s?u ri�ng sum su� tr�i ng?t",
     "category": "nature",
-    "categoryName": "Thiên nhiên & Cảnh quan",
-    "summary": "Là một khu du lịch sinh thái kết hợp mô hình sản xuất nông nghiệp sạch tại xã An Nhơn Tây, TP.HCM. Ra đời từ năm 2010 với quy mô rộng lớn, nơi đây được xây dựng theo ý tưởng trang trại của Nhật Bản và Hàn Quốc để du khách trải nghiệm cuộc sống làm nông dân.",
+    "categoryName": "Thi�n nhi�n & C?nh quan",
+    "summary": "L� m?t khu du l?ch sinh th�i k?t h?p m� h�nh s?n xu?t n�ng nghi?p s?ch t?i x� An Nhon T�y, TP.HCM. Ra d?i t? nam 2010 v?i quy m� r?ng l?n, noi d�y du?c x�y d?ng theo � tu?ng trang tr?i c?a Nh?t B?n v� H�n Qu?c d? du kh�ch tr?i nghi?m cu?c s?ng l�m n�ng d�n.",
     "content": [
-      "Các trải nghiệm nổi bật:",
-      "Trồng và thu hoạch nấm sạch: Nông trại sở hữu hệ thống nhà trồng nấm quy mô lớn với các loại như nấm linh chi, nấm bào ngư và nấm mèo. Du khách được hướng dẫn cách chăm sóc và tự tay hái nấm tươi tại vườn.",
-      "Chăm sóc vật nuôi & vắt sữa bò: Khu chăn nuôi có bò sữa, dê, cừu và ngựa. Bạn có thể cho cừu ăn, trải nghiệm vắt sữa bò trực tiếp và thưởng thức sữa tươi ngay tại chỗ.",
-      "Trò chơi dân gian & dã ngoại: Du khách có thể thuê đồ bà ba để chụp ảnh, tham gia tát mương bắt cá, cưỡi ngựa hoặc đi xe điện, xe trâu dạo quanh khuôn viên nhiều cây xanh.",
-      "Tham quan vườn lan & rau sạch: Khuôn viên có khu vực trồng hoa phong lan Mokara, vườn hoa theo mùa và nhà màng trồng dưa lưới, rau củ quả sạch.\n"
+      "C�c tr?i nghi?m n?i b?t:",
+      "Tr?ng v� thu ho?ch n?m s?ch: N�ng tr?i s? h?u h? th?ng nh� tr?ng n?m quy m� l?n v?i c�c lo?i nhu n?m linh chi, n?m b�o ngu v� n?m m�o. Du kh�ch du?c hu?ng d?n c�ch cham s�c v� t? tay h�i n?m tuoi t?i vu?n.",
+      "Cham s�c v?t nu�i & v?t s?a b�: Khu chan nu�i c� b� s?a, d�, c?u v� ng?a. B?n c� th? cho c?u an, tr?i nghi?m v?t s?a b� tr?c ti?p v� thu?ng th?c s?a tuoi ngay t?i ch?.",
+      "Tr� choi d�n gian & d� ngo?i: Du kh�ch c� th? thu� d? b� ba d? ch?p ?nh, tham gia t�t muong b?t c�, cu?i ng?a ho?c di xe di?n, xe tr�u d?o quanh khu�n vi�n nhi?u c�y xanh.",
+      "Tham quan vu?n lan & rau s?ch: Khu�n vi�n c� khu v?c tr?ng hoa phong lan Mokara, vu?n hoa theo m�a v� nh� m�ng tr?ng dua lu?i, rau c? qu? s?ch.\n"
     ],
     "coverImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReSED6BHTzdBZ19yjg49wJZYcpOfKJjwvPgCISsj_xbg&s=10",
-    "imageCaption": "Chùm chôm chôm chín mọng ngọt lịm trong vườn sinh thái Trung An An Nhơn Tây",
-    "imageCredit": "Hội Nông dân Xã Trung An, An Nhơn Tây",
-    "author": "Phan Khánh Linh (Lớp 12A5)",
+    "imageCaption": "Ch�m ch�m ch�m ch�n m?ng ng?t l?m trong vu?n sinh th�i Trung An An Nhon T�y",
+    "imageCredit": "H?i N�ng d�n X� Trung An, An Nhon T�y",
+    "author": "Phan Kh�nh Linh (L?p 12A5)",
     "sources": [
       {
         "id": "src-1",
-        "name": "Cổng thông tin điện tử UBND Huyện An Nhơn Tây",
-        "organization": "Ủy ban Nhân dân Huyện An Nhơn Tây, TP. Hồ Chí Minh",
+        "name": "C?ng th�ng tin di?n t? UBND Huy?n An Nhon T�y",
+        "organization": "?y ban Nh�n d�n Huy?n An Nhon T�y, TP. H? Ch� Minh",
         "url": "https://cuchi.hochiminhcity.gov.vn",
         "publishDate": "2026-01-15",
         "verifiedDate": "2026-10-18",
         "supportedFacts": [
-          "Thông tin đơn vị hành chính, địa giới, dân số và cơ cấu kinh tế địa phương",
-          "Định hướng phát triển du lịch sinh thái nông nghiệp và làng nghề truyền thống"
+          "Th�ng tin don v? h�nh ch�nh, d?a gi?i, d�n s? v� co c?u kinh t? d?a phuong",
+          "�?nh hu?ng ph�t tri?n du l?ch sinh th�i n�ng nghi?p v� l�ng ngh? truy?n th?ng"
         ]
       },
       {
         "id": "src-3",
-        "name": "Sở Du lịch Thành phố Hồ Chí Minh",
-        "organization": "Trung tâm Xúc tiến Du lịch TP.HCM (Visit HCMC)",
+        "name": "S? Du l?ch Th�nh ph? H? Ch� Minh",
+        "organization": "Trung t�m X�c ti?n Du l?ch TP.HCM (Visit HCMC)",
         "url": "https://visithcmc.vn",
         "publishDate": "2026-03-20",
         "verifiedDate": "2026-10-19",
         "supportedFacts": [
-          "Hành trình du lịch đường sông Sài Gòn đi An Nhơn Tây",
-          "Làng nghề Bánh tráng Phú Hòa Đông và đan lát mây tre Thái Mỹ",
-          "Đặc sản ẩm thực Bò tơ An Nhơn Tây và củ mì luộc chấm muối mè"
+          "H�nh tr�nh du l?ch du?ng s�ng S�i G�n di An Nhon T�y",
+          "L�ng ngh? B�nh tr�ng Ph� H�a ��ng v� dan l�t m�y tre Th�i M?",
+          "�?c s?n ?m th?c B� to An Nhon T�y v� c? m� lu?c ch?m mu?i m�"
         ]
       }
     ],
     "tags": [
-      "Vườn trái cây",
+      "Vu?n tr�i c�y",
       "Trung An",
-      "Sông Sài Gòn",
-      "Miệt vườn Nam Bộ"
+      "S�ng S�i G�n",
+      "Mi?t vu?n Nam B?"
     ],
     "status": "verified",
     "updatedAt": "2026-11-20",
     "highlights": [
-      "Mô hình nông nghiệp sạch từ năm 2010: Tọa lạc tại xã An Nhơn Tây với khuôn viên nhiều cây xanh, kết hợp sản xuất nông nghiệp công nghệ cao và trải nghiệm nông thôn.",
-      "Trồng và thu hoạch nấm sạch: Sở hữu hệ thống nhà trồng nấm quy mô lớn với nấm linh chi, nấm bào ngư, nấm mèo cho phép khách tham quan trực tiếp tìm hiểu và hái nấm.",
-      "Khu chăn nuôi & nhà màng nông sản: Có bò sữa, dê, cừu, ngựa (trải nghiệm vắt sữa bò, cho vật nuôi ăn), cùng khu trồng hoa phong lan Mokara, dưa lưới và rau sạch.",
-      "Hoạt động dã ngoại dân gian: Tổ chức tát mương bắt cá, cưỡi ngựa, đi xe trâu hoặc xe điện tham quan không gian sinh thái."
+      "M� h�nh n�ng nghi?p s?ch t? nam 2010: T?a l?c t?i x� An Nhon T�y v?i khu�n vi�n nhi?u c�y xanh, k?t h?p s?n xu?t n�ng nghi?p c�ng ngh? cao v� tr?i nghi?m n�ng th�n.",
+      "Tr?ng v� thu ho?ch n?m s?ch: S? h?u h? th?ng nh� tr?ng n?m quy m� l?n v?i n?m linh chi, n?m b�o ngu, n?m m�o cho ph�p kh�ch tham quan tr?c ti?p t�m hi?u v� h�i n?m.",
+      "Khu chan nu�i & nh� m�ng n�ng s?n: C� b� s?a, d�, c?u, ng?a (tr?i nghi?m v?t s?a b�, cho v?t nu�i an), c�ng khu tr?ng hoa phong lan Mokara, dua lu?i v� rau s?ch.",
+      "Ho?t d?ng d� ngo?i d�n gian: T? ch?c t�t muong b?t c�, cu?i ng?a, di xe tr�u ho?c xe di?n tham quan kh�ng gian sinh th�i."
     ]
   },
   {
     "id": "art-8",
     "slug": "lang-nghe-dan-dat-ap-got-chang",
-    "title": "LÀNG NGHỀ ĐAN ĐÁT TRUYỀN THỐNG (ẤP GÓT CHÀNG)",
-    "subtitle": "Làng nghề thủ công bản địa lâu đời gắn liền với đời sống nông nghiệp mộc mạc xã An Nhơn Tây",
+    "title": "L�NG NGH? �AN ��T TRUY?N TH?NG (?P G�T CH�NG)",
+    "subtitle": "L�ng ngh? th? c�ng b?n d?a l�u d?i g?n li?n v?i d?i s?ng n�ng nghi?p m?c m?c x� An Nhon T�y",
     "category": "culture",
-    "categoryName": "Văn hóa & Đời sống",
-    "summary": "Nghề đan đát truyền thống tại ấp Gót Chàng, xã An Nhơn Tây là di sản thủ công bản địa lâu đời, nơi những đôi bàn tay khéo léo của các nghệ nhân biến tre, trúc, nứa thành những vật dụng gia đình mộc mạc, đậm hồn quê Đất Thép.",
+    "categoryName": "Van h�a & �?i s?ng",
+    "summary": "Ngh? dan d�t truy?n th?ng t?i ?p G�t Ch�ng, x� An Nhon T�y l� di s?n th? c�ng b?n d?a l�u d?i, noi nh?ng d�i b�n tay kh�o l�o c?a c�c ngh? nh�n bi?n tre, tr�c, n?a th�nh nh?ng v?t d?ng gia d�nh m?c m?c, d?m h?n qu� �?t Th�p.",
     "content": [
-      "Làng nghề đan đát truyền thống ấp Gót Chàng là làng nghề thủ công bản địa lâu đời gắn liền với đời sống nông nghiệp của người dân xã An Nhơn Tây, TP.HCM.",
-      "Nghề được truyền qua nhiều thế hệ trong các hộ gia đình. Để bảo tồn và vực dậy nghề trước sự cạnh tranh của các sản phẩm công nghiệp, địa phương đã thành lập Tổ hợp tác đan đát ấp Gót Chàng và ứng dụng chuyển đổi số nhằm quảng bá sản phẩm rộng rãi hơn.",
-      "Người thợ sử dụng các loại cây tự nhiên sẵn có tại địa phương như tre già vừa độ, trúc, nứa. Quá trình thực hiện hoàn toàn thủ công qua nhiều công đoạn tỉ mỉ: từ chọn tre, chẻ nan, chuốt nan cho nhẵn mịn, đều tăm tắp, rồi mới tiến hành đan hoa văn và cạp vành kiên cố.",
-      "Sản phẩm đặc trưng chủ yếu là các vật dụng phục vụ sinh hoạt gia đình và sản xuất nông nghiệp truyền thống như rổ, rá, rế, nia, sàng, thúng và giỏ đựng đồ.",
-      "Hiện nay, nghề đan đát tại ấp Gót Chàng chủ yếu do các nghệ nhân và người lớn tuổi bám trụ giữ nghề, kết hợp cùng các hoạt động du lịch trải nghiệm cộng đồng 'Sắc màu làng quê' để đón tiếp du khách và học sinh đến tham quan, học tập."
+      "L�ng ngh? dan d�t truy?n th?ng ?p G�t Ch�ng l� l�ng ngh? th? c�ng b?n d?a l�u d?i g?n li?n v?i d?i s?ng n�ng nghi?p c?a ngu?i d�n x� An Nhon T�y, TP.HCM.",
+      "Ngh? du?c truy?n qua nhi?u th? h? trong c�c h? gia d�nh. �? b?o t?n v� v?c d?y ngh? tru?c s? c?nh tranh c?a c�c s?n ph?m c�ng nghi?p, d?a phuong d� th�nh l?p T? h?p t�c dan d�t ?p G�t Ch�ng v� ?ng d?ng chuy?n d?i s? nh?m qu?ng b� s?n ph?m r?ng r�i hon.",
+      "Ngu?i th? s? d?ng c�c lo?i c�y t? nhi�n s?n c� t?i d?a phuong nhu tre gi� v?a d?, tr�c, n?a. Qu� tr�nh th?c hi?n ho�n to�n th? c�ng qua nhi?u c�ng do?n t? m?: t? ch?n tre, ch? nan, chu?t nan cho nh?n m?n, d?u tam t?p, r?i m?i ti?n h�nh dan hoa van v� c?p v�nh ki�n c?.",
+      "S?n ph?m d?c trung ch? y?u l� c�c v?t d?ng ph?c v? sinh ho?t gia d�nh v� s?n xu?t n�ng nghi?p truy?n th?ng nhu r?, r�, r?, nia, s�ng, th�ng v� gi? d?ng d?.",
+      "Hi?n nay, ngh? dan d�t t?i ?p G�t Ch�ng ch? y?u do c�c ngh? nh�n v� ngu?i l?n tu?i b�m tr? gi? ngh?, k?t h?p c�ng c�c ho?t d?ng du l?ch tr?i nghi?m c?ng d?ng 'S?c m�u l�ng qu�' d? d�n ti?p du kh�ch v� h?c sinh d?n tham quan, h?c t?p."
     ],
     "coverImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD6OBcmWrVXjvJ6cytyfrvFFFkCE_qdyD3239uKNUing&s=10",
-    "imageCaption": "Nghệ nhân cao niên tỉ mỉ chuốt nan và đan lát sản phẩm thủ công tại Ấp Gót Chàng, xã An Nhơn Tây",
-    "imageCredit": "Báo Dân Việt & Tổ hợp tác đan đát Ấp Gót Chàng",
-    "author": "Nguyễn Tường Lam (Lớp 12A5)",
+    "imageCaption": "Ngh? nh�n cao ni�n t? m? chu?t nan v� dan l�t s?n ph?m th? c�ng t?i ?p G�t Ch�ng, x� An Nhon T�y",
+    "imageCredit": "B�o D�n Vi?t & T? h?p t�c dan d�t ?p G�t Ch�ng",
+    "author": "Nguy?n Tu?ng Lam (L?p 12A5)",
     "sources": [
       {
         "id": "src-1",
-        "name": "Cổng thông tin điện tử UBND Huyện An Nhơn Tây",
-        "organization": "Ủy ban Nhân dân Huyện An Nhơn Tây, TP. Hồ Chí Minh",
+        "name": "C?ng th�ng tin di?n t? UBND Huy?n An Nhon T�y",
+        "organization": "?y ban Nh�n d�n Huy?n An Nhon T�y, TP. H? Ch� Minh",
         "url": "https://cuchi.hochiminhcity.gov.vn",
         "publishDate": "2026-01-15",
         "verifiedDate": "2026-10-18",
         "supportedFacts": [
-          "Thông tin đơn vị hành chính, địa giới, dân số và cơ cấu kinh tế địa phương",
-          "Định hướng phát triển du lịch sinh thái nông nghiệp và làng nghề truyền thống"
+          "Th�ng tin don v? h�nh ch�nh, d?a gi?i, d�n s? v� co c?u kinh t? d?a phuong",
+          "�?nh hu?ng ph�t tri?n du l?ch sinh th�i n�ng nghi?p v� l�ng ngh? truy?n th?ng"
         ]
       }
     ],
     "tags": [
-      "Đan đát",
-      "Ấp Gót Chàng",
-      "An Nhơn Tây",
-      "Làng nghề truyền thống",
-      "Thủ công mỹ nghệ"
+      "�an d�t",
+      "?p G�t Ch�ng",
+      "An Nhon T�y",
+      "L�ng ngh? truy?n th?ng",
+      "Th? c�ng m? ngh?"
     ],
     "status": "verified",
     "updatedAt": "2026-11-20",
     "highlights": [
-      "Nghề thủ công truyền thống nhiều thế hệ: Được các hộ gia đình tại ấp Gót Chàng, xã An Nhơn Tây gìn giữ gắn liền với đời sống sinh hoạt và sản xuất nông nghiệp địa phương.",
-      "Quy trình chế tác hoàn toàn thủ công: Sử dụng tre già vừa độ, trúc, nứa bản địa qua các công đoạn tỉ mỉ từ chọn tre, chẻ nan, chuốt nan nhẵn mịn đến đan hoa văn và cạp vành chắc chắn.",
-      "Sản phẩm gắn với đời sống nông thôn: Chuyên sản xuất các vật dụng bền chắc như rổ, rá, rế, nia, sàng, thúng và giỏ đựng đồ.",
-      "Bảo tồn gắn với Tổ hợp tác & du lịch cộng đồng: Thành lập Tổ hợp tác đan đát ấp Gót Chàng, ứng dụng chuyển đổi số quảng bá sản phẩm và kết hợp mô hình “Sắc màu làng quê” cho học sinh, du khách trải nghiệm."
+      "Ngh? th? c�ng truy?n th?ng nhi?u th? h?: �u?c c�c h? gia d�nh t?i ?p G�t Ch�ng, x� An Nhon T�y g�n gi? g?n li?n v?i d?i s?ng sinh ho?t v� s?n xu?t n�ng nghi?p d?a phuong.",
+      "Quy tr�nh ch? t�c ho�n to�n th? c�ng: S? d?ng tre gi� v?a d?, tr�c, n?a b?n d?a qua c�c c�ng do?n t? m? t? ch?n tre, ch? nan, chu?t nan nh?n m?n d?n dan hoa van v� c?p v�nh ch?c ch?n.",
+      "S?n ph?m g?n v?i d?i s?ng n�ng th�n: Chuy�n s?n xu?t c�c v?t d?ng b?n ch?c nhu r?, r�, r?, nia, s�ng, th�ng v� gi? d?ng d?.",
+      "B?o t?n g?n v?i T? h?p t�c & du l?ch c?ng d?ng: Th�nh l?p T? h?p t�c dan d�t ?p G�t Ch�ng, ?ng d?ng chuy?n d?i s? qu?ng b� s?n ph?m v� k?t h?p m� h�nh �S?c m�u l�ng qu� cho h?c sinh, du kh�ch tr?i nghi?m."
     ]
   },
   {
     "id": "art-9",
     "slug": "banh-xeo-bep-trau-an-nhon-tay",
-    "title": "BÁNH XÈO BẾP TRẤU ",
-    "subtitle": "Món ngon truyền thống đậm đà phong vị đồng quê thuộc mô hình du lịch Sắc màu làng quê",
+    "title": "B�NH X�O B?P TR?U ",
+    "subtitle": "M�n ngon truy?n th?ng d?m d� phong v? d?ng qu� thu?c m� h�nh du l?ch S?c m�u l�ng qu�",
     "category": "cuisine",
-    "categoryName": "Ẩm thực & Đặc sản",
-    "summary": "Bánh xèo bếp trấu tại xã An Nhơn Tây là điểm nhấn ẩm thực đặc sắc thuộc mô hình du lịch cộng đồng 'Sắc màu làng quê', nơi du khách vừa thưởng thức bánh xèo giòn rụm vừa trực tiếp trải nghiệm đời sống nông thôn Nam Bộ.",
+    "categoryName": "?m th?c & �?c s?n",
+    "summary": "B�nh x�o b?p tr?u t?i x� An Nhon T�y l� di?m nh?n ?m th?c d?c s?c thu?c m� h�nh du l?ch c?ng d?ng 'S?c m�u l�ng qu�', noi du kh�ch v?a thu?ng th?c b�nh x�o gi�n r?m v?a tr?c ti?p tr?i nghi?m d?i s?ng n�ng th�n Nam B?.",
     "content": [
-      "Bánh xèo bếp trấu tại xã An Nhơn Tây là một điểm nhấn ẩm thực truyền thống thuộc mô hình du lịch cộng đồng An Nhơn Tây - Sắc màu làng quê (TP.HCM). Món ăn này tái hiện không gian bếp núc miệt vườn Nam Bộ xưa, nơi du khách vừa được thưởng thức đặc sản dân dã vừa trực tiếp trải nghiệm đời sống nông thôn vùng đất thép.",
-      "Cách chế biến thủ công truyền thống: Người dân địa phương sử dụng lò đất đun bằng vỏ trấu và củi khô thay cho bếp hiện đại. Nhiệt lượng từ tro trấu âm ỉ, giữ chảo gang nóng đều, giúp vỏ bánh chín vàng ươm, giòn rụm tự nhiên và thoang thoảng mùi khói bếp đặc trưng.",
-      "Nguyên liệu đậm chất vườn nhà: Bột bánh làm từ gạo xay pha nước cốt dừa béo ngậy kết hợp cùng bột nghệ vàng óng. Phần nhân tận dụng nguồn sản vật sẵn có tại địa phương như tép đồng, thịt ba rọi, đậu xanh, giá đỗ hoặc măng tươi Củ Chi, ăn kèm rổ rau rừng và rau vườn tươi non hái tại chỗ.",
-      "Trải nghiệm 'tự tay đổ bánh': Thay vì chỉ ngồi chờ phục vụ, du khách đến đây có thể trực tiếp ngồi bên bếp lửa hồng, tự tay tráng bột, lắng nghe tiếng bánh nổ 'xèo xèo' vui tai và thưởng thức thành quả nóng hổi ngay khi vừa ra lò."
+      "B�nh x�o b?p tr?u t?i x� An Nhon T�y l� m?t di?m nh?n ?m th?c truy?n th?ng thu?c m� h�nh du l?ch c?ng d?ng An Nhon T�y - S?c m�u l�ng qu� (TP.HCM). M�n an n�y t�i hi?n kh�ng gian b?p n�c mi?t vu?n Nam B? xua, noi du kh�ch v?a du?c thu?ng th?c d?c s?n d�n d� v?a tr?c ti?p tr?i nghi?m d?i s?ng n�ng th�n v�ng d?t th�p.",
+      "C�ch ch? bi?n th? c�ng truy?n th?ng: Ngu?i d�n d?a phuong s? d?ng l� d?t dun b?ng v? tr?u v� c?i kh� thay cho b?p hi?n d?i. Nhi?t lu?ng t? tro tr?u �m ?, gi? ch?o gang n�ng d?u, gi�p v? b�nh ch�n v�ng uom, gi�n r?m t? nhi�n v� thoang tho?ng m�i kh�i b?p d?c trung.",
+      "Nguy�n li?u d?m ch?t vu?n nh�: B?t b�nh l�m t? g?o xay pha nu?c c?t d?a b�o ng?y k?t h?p c�ng b?t ngh? v�ng �ng. Ph?n nh�n t?n d?ng ngu?n s?n v?t s?n c� t?i d?a phuong nhu t�p d?ng, th?t ba r?i, d?u xanh, gi� d? ho?c mang tuoi C? Chi, an k�m r? rau r?ng v� rau vu?n tuoi non h�i t?i ch?.",
+      "Tr?i nghi?m 't? tay d? b�nh': Thay v� ch? ng?i ch? ph?c v?, du kh�ch d?n d�y c� th? tr?c ti?p ng?i b�n b?p l?a h?ng, t? tay tr�ng b?t, l?ng nghe ti?ng b�nh n? 'x�o x�o' vui tai v� thu?ng th?c th�nh qu? n�ng h?i ngay khi v?a ra l�."
     ],
     "coverImage": "https://cdn2.tuoitre.vn/tcdulichtphcm/media/upload/1-2024/images/2024-01-02/b--nh-x--o-qu---nh---1-1704185989-848-width660height440.jpg",
-    "imageCaption": "Chảo bánh xèo vàng ươm giòn rụm trên bếp lò trấu truyền thống tại xã An Nhơn Tây",
-    "imageCredit": "Tạp chí Du lịch TP.HCM & Du lịch cộng đồng Sắc màu làng quê",
-    "author": "Trần Hà Phụng Nhi (Lớp 12A5)",
+    "imageCaption": "Ch?o b�nh x�o v�ng uom gi�n r?m tr�n b?p l� tr?u truy?n th?ng t?i x� An Nhon T�y",
+    "imageCredit": "T?p ch� Du l?ch TP.HCM & Du l?ch c?ng d?ng S?c m�u l�ng qu�",
+    "author": "Tr?n H� Ph?ng Nhi (L?p 12A5)",
     "sources": [
       {
         "id": "src-3",
-        "name": "Sở Du lịch Thành phố Hồ Chí Minh",
-        "organization": "Trung tâm Xúc tiến Du lịch TP.HCM (Visit HCMC)",
+        "name": "S? Du l?ch Th�nh ph? H? Ch� Minh",
+        "organization": "Trung t�m X�c ti?n Du l?ch TP.HCM (Visit HCMC)",
         "url": "https://visithcmc.vn",
         "publishDate": "2026-03-20",
         "verifiedDate": "2026-10-19",
         "supportedFacts": [
-          "Hành trình du lịch đường sông Sài Gòn đi An Nhơn Tây",
-          "Làng nghề Bánh tráng Phú Hòa Đông và đan lát mây tre Thái Mỹ",
-          "Đặc sản ẩm thực Bò tơ An Nhơn Tây và củ mì luộc chấm muối mè"
+          "H�nh tr�nh du l?ch du?ng s�ng S�i G�n di An Nhon T�y",
+          "L�ng ngh? B�nh tr�ng Ph� H�a ��ng v� dan l�t m�y tre Th�i M?",
+          "�?c s?n ?m th?c B� to An Nhon T�y v� c? m� lu?c ch?m mu?i m�"
         ]
       }
     ],
     "tags": [
-      "Bánh xèo bếp trấu",
-      "An Nhơn Tây",
-      "Ẩm thực Nam Bộ",
-      "Sắc màu làng quê",
-      "Rau rừng"
+      "B�nh x�o b?p tr?u",
+      "An Nhon T�y",
+      "?m th?c Nam B?",
+      "S?c m�u l�ng qu�",
+      "Rau r?ng"
     ],
     "status": "verified",
     "updatedAt": "2026-11-20",
     "highlights": [
-      "Điểm nhấn mô hình “Sắc màu làng quê”: Bánh xèo bếp trấu tái hiện không gian bếp núc miệt vườn Nam Bộ xưa trong hoạt động du lịch cộng đồng tại xã An Nhơn Tây.",
-      "Kỹ thuật đun bằng lò đất và vỏ trấu: Nhiệt lượng từ tro trấu cháy âm ỉ giữ chảo gang nóng đều, giúp vỏ bánh chín vàng, giòn tự nhiên và mang hương khói bếp đặc trưng.",
-      "Nguyên liệu bản địa phong phú: Bột gạo xay pha nước cốt dừa và bột nghệ; nhân bánh dùng tép đồng, thịt ba rọi, đậu xanh, giá đỗ hoặc măng tươi Củ Chi, ăn kèm rau rừng và rau vườn.",
-      "Trải nghiệm tự tay đổ bánh tại bếp: Người tham gia được ngồi bên bếp trấu tự tráng bột trên chảo gang và thưởng thức bánh nóng ngay khi vừa chín."
+      "�i?m nh?n m� h�nh �S?c m�u l�ng qu�: B�nh x�o b?p tr?u t�i hi?n kh�ng gian b?p n�c mi?t vu?n Nam B? xua trong ho?t d?ng du l?ch c?ng d?ng t?i x� An Nhon T�y.",
+      "K? thu?t dun b?ng l� d?t v� v? tr?u: Nhi?t lu?ng t? tro tr?u ch�y �m ? gi? ch?o gang n�ng d?u, gi�p v? b�nh ch�n v�ng, gi�n t? nhi�n v� mang huong kh�i b?p d?c trung.",
+      "Nguy�n li?u b?n d?a phong ph�: B?t g?o xay pha nu?c c?t d?a v� b?t ngh?; nh�n b�nh d�ng t�p d?ng, th?t ba r?i, d?u xanh, gi� d? ho?c mang tuoi C? Chi, an k�m rau r?ng v� rau vu?n.",
+      "Tr?i nghi?m t? tay d? b�nh t?i b?p: Ngu?i tham gia du?c ng?i b�n b?p tr?u t? tr�ng b?t tr�n ch?o gang v� thu?ng th?c b�nh n�ng ngay khi v?a ch�n."
     ]
   },
   {
     "id": "art-10",
     "slug": "rach-bu-cap-net-duyen-song-nuoc-an-nhon-tay",
-    "title": "RẠCH BÙ CẠP — NÉT DUYÊN SÔNG NƯỚC MỘC MẠC GIỮA LÒNG AN NHƠN TÂY",
-    "subtitle": "Nhịp chèo khua nhẹ dưới tán dừa nước xanh rì, mở ra không gian miệt vườn bình yên ven sông Sài Gòn",
+    "title": "R?CH B� C?P � N�T DUY�N S�NG NU?C M?C M?C GI?A L�NG AN NHON T�Y",
+    "subtitle": "Nh?p ch�o khua nh? du?i t�n d?a nu?c xanh r�, m? ra kh�ng gian mi?t vu?n b�nh y�n ven s�ng S�i G�n",
     "category": "nature",
-    "categoryName": "Thiên nhiên & Sinh thái",
-    "summary": "Rạch Bù Cạp mang vẻ đẹp sông nước nguyên sơ, yên bình với hệ sinh thái thực vật phong phú và những rặng dừa nước xanh mát, là điểm đến du lịch sinh thái cộng đồng tiêu biểu của xã An Nhơn Tây.",
+    "categoryName": "Thi�n nhi�n & Sinh th�i",
+    "summary": "R?ch B� C?p mang v? d?p s�ng nu?c nguy�n so, y�n b�nh v?i h? sinh th�i th?c v?t phong ph� v� nh?ng r?ng d?a nu?c xanh m�t, l� di?m d?n du l?ch sinh th�i c?ng d?ng ti�u bi?u c?a x� An Nhon T�y.",
     "content": [
-      "Rạch Bù Cạp là nhánh rạch tự nhiên thông ra sông Sài Gòn, nằm trên địa bàn xã An Nhơn Tây, mang vẻ đẹp sông nước nguyên sơ, êm ả và thanh bình quanh năm.",
-      "Cảnh quan đặc trưng nơi đây là những rặng dừa nước bản địa xanh mướt trải dài hai bên bờ, thảm thực vật phù sa trù phú và không gian thiên nhiên trong lành, mộc mạc.",
-      "Du khách đến Rạch Bù Cạp có thể trải nghiệm các hoạt động dân dã thú vị như chèo xuồng ba lá lướt nhẹ dưới tán dừa nước, câu cá thư giãn, khám phá hệ sinh thái miệt vườn Nam Bộ và hòa mình vào nhịp sống bình dị của người dân quê.",
-      "Ẩm thực miệt vườn tại đây vô cùng phong phú với các món ăn đồng quê như cá nướng trui, gỏi ngó sen tôm thịt, khoai mì hấp nước cốt dừa và các loại trái cây hái tại vườn.",
-      "Rạch Bù Cạp đang trở thành điểm đến sinh thái cộng đồng hấp dẫn, góp phần giới thiệu vẻ đẹp thiên nhiên và văn hóa sông nước của vùng đất An Nhơn Tây đến bạn bè gần xa."
+      "R?ch B� C?p l� nh�nh r?ch t? nhi�n th�ng ra s�ng S�i G�n, n?m tr�n d?a b�n x� An Nhon T�y, mang v? d?p s�ng nu?c nguy�n so, �m ? v� thanh b�nh quanh nam.",
+      "C?nh quan d?c trung noi d�y l� nh?ng r?ng d?a nu?c b?n d?a xanh mu?t tr?i d�i hai b�n b?, th?m th?c v?t ph� sa tr� ph� v� kh�ng gian thi�n nhi�n trong l�nh, m?c m?c.",
+      "Du kh�ch d?n R?ch B� C?p c� th? tr?i nghi?m c�c ho?t d?ng d�n d� th� v? nhu ch�o xu?ng ba l� lu?t nh? du?i t�n d?a nu?c, c�u c� thu gi�n, kh�m ph� h? sinh th�i mi?t vu?n Nam B? v� h�a m�nh v�o nh?p s?ng b�nh d? c?a ngu?i d�n qu�.",
+      "?m th?c mi?t vu?n t?i d�y v� c�ng phong ph� v?i c�c m�n an d?ng qu� nhu c� nu?ng trui, g?i ng� sen t�m th?t, khoai m� h?p nu?c c?t d?a v� c�c lo?i tr�i c�y h�i t?i vu?n.",
+      "R?ch B� C?p dang tr? th�nh di?m d?n sinh th�i c?ng d?ng h?p d?n, g�p ph?n gi?i thi?u v? d?p thi�n nhi�n v� van h�a s�ng nu?c c?a v�ng d?t An Nhon T�y d?n b?n b� g?n xa."
     ],
     "coverImage": "https://images2.thanhnien.vn/528068263637045248/2026/2/8/82-du-lic-4-17705407568831689997757.jpg",
-    "imageCaption": "Khung cảnh sông nước thanh bình rợp bóng dừa nước tại Rạch Bù Cạp, xã An Nhơn Tây",
-    "imageCredit": "Báo Thanh Niên & Du lịch cộng đồng An Nhơn Tây",
-    "author": "Phan Khánh Linh (Lớp 12A5)",
+    "imageCaption": "Khung c?nh s�ng nu?c thanh b�nh r?p b�ng d?a nu?c t?i R?ch B� C?p, x� An Nhon T�y",
+    "imageCredit": "B�o Thanh Ni�n & Du l?ch c?ng d?ng An Nhon T�y",
+    "author": "Phan Kh�nh Linh (L?p 12A5)",
     "sources": [
       {
         "id": "src-1",
-        "name": "Cổng thông tin điện tử UBND Huyện An Nhơn Tây",
-        "organization": "Ủy ban Nhân dân Huyện An Nhơn Tây, TP. Hồ Chí Minh",
+        "name": "C?ng th�ng tin di?n t? UBND Huy?n An Nhon T�y",
+        "organization": "?y ban Nh�n d�n Huy?n An Nhon T�y, TP. H? Ch� Minh",
         "url": "https://cuchi.hochiminhcity.gov.vn",
         "publishDate": "2026-01-15",
         "verifiedDate": "2026-10-18",
         "supportedFacts": [
-          "Thông tin đơn vị hành chính, địa giới, dân số và cơ cấu kinh tế địa phương",
-          "Định hướng phát triển du lịch sinh thái nông nghiệp và làng nghề truyền thống"
+          "Th�ng tin don v? h�nh ch�nh, d?a gi?i, d�n s? v� co c?u kinh t? d?a phuong",
+          "�?nh hu?ng ph�t tri?n du l?ch sinh th�i n�ng nghi?p v� l�ng ngh? truy?n th?ng"
         ]
       },
       {
         "id": "src-3",
-        "name": "Sở Du lịch Thành phố Hồ Chí Minh",
-        "organization": "Trung tâm Xúc tiến Du lịch TP.HCM (Visit HCMC)",
+        "name": "S? Du l?ch Th�nh ph? H? Ch� Minh",
+        "organization": "Trung t�m X�c ti?n Du l?ch TP.HCM (Visit HCMC)",
         "url": "https://visithcmc.vn",
         "publishDate": "2026-03-20",
         "verifiedDate": "2026-10-19",
         "supportedFacts": [
-          "Hành trình du lịch đường sông Sài Gòn đi An Nhơn Tây",
-          "Làng nghề Bánh tráng Phú Hòa Đông và đan lát mây tre Thái Mỹ",
-          "Đặc sản ẩm thực Bò tơ An Nhơn Tây và củ mì luộc chấm muối mè"
+          "H�nh tr�nh du l?ch du?ng s�ng S�i G�n di An Nhon T�y",
+          "L�ng ngh? B�nh tr�ng Ph� H�a ��ng v� dan l�t m�y tre Th�i M?",
+          "�?c s?n ?m th?c B� to An Nhon T�y v� c? m� lu?c ch?m mu?i m�"
         ]
       }
     ],
     "tags": [
-      "Rạch Bù Cạp",
-      "An Nhơn Tây",
-      "Dừa nước",
-      "Du lịch sinh thái",
-      "Sông Sài Gòn"
+      "R?ch B� C?p",
+      "An Nhon T�y",
+      "D?a nu?c",
+      "Du l?ch sinh th�i",
+      "S�ng S�i G�n"
     ],
     "status": "verified",
     "updatedAt": "2026-11-19",
     "featured": true,
     "highlights": [
-      "Nhánh rạch tự nhiên thông ra sông Sài Gòn: Nằm trên địa bàn xã An Nhơn Tây, giữ được nét sông nước nguyên sơ, êm ả với thảm thực vật phù sa ven bờ.",
-      "Cảnh quan rặng dừa nước đặc trưng: Hai bên bờ rạch phủ xanh bởi những rặng dừa nước bản địa, tạo không gian miệt vườn yên bình và trong lành.",
-      "Trải nghiệm sinh thái cộng đồng: Du khách có thể chèo xuồng ba lá dưới tán dừa nước, câu cá thư giãn và thưởng thức ẩm thực đồng quê như cá nướng trui, gỏi ngó sen tôm thịt, khoai mì hấp."
+      "Nh�nh r?ch t? nhi�n th�ng ra s�ng S�i G�n: N?m tr�n d?a b�n x� An Nhon T�y, gi? du?c n�t s�ng nu?c nguy�n so, �m ? v?i th?m th?c v?t ph� sa ven b?.",
+      "C?nh quan r?ng d?a nu?c d?c trung: Hai b�n b? r?ch ph? xanh b?i nh?ng r?ng d?a nu?c b?n d?a, t?o kh�ng gian mi?t vu?n y�n b�nh v� trong l�nh.",
+      "Tr?i nghi?m sinh th�i c?ng d?ng: Du kh�ch c� th? ch�o xu?ng ba l� du?i t�n d?a nu?c, c�u c� thu gi�n v� thu?ng th?c ?m th?c d?ng qu� nhu c� nu?ng trui, g?i ng� sen t�m th?t, khoai m� h?p."
     ]
   },
   {
     "id": "art-1795156177354",
     "slug": "-a-o-c-chi-b-n-nh",
-    "title": "ĐỊA ĐẠO CỦ CHI BẾN ĐÌNH",
+    "title": "�?A �?O C? CHI B?N ��NH",
     "subtitle": "",
     "category": "history",
-    "categoryName": "Lịch sử & Truyền thống",
-    "summary": " Địa đạo Bến Đình là một phần của hệ thống địa đạo Củ Chi nổi tiếng, nằm cách trung tâm thành phố Hồ Chí Minh khoảng 50km về phía Tây Bắc. Đây là một trong những địa đạo lớn nhất và phức tạp nhất trong cuộc chiến tranh Việt Nam với diện tích 17ha, do quân và dân Củ Chi đào xây dựng và phát triển từ thời kháng chiến chống Pháp cho đến chiến tranh Việt Nam.Với hệ thống hầm rộng gần 250km, bao gồm nhiều tầng và ngách khác nhau.",
+    "categoryName": "L?ch s? & Truy?n th?ng",
+    "summary": " �?a d?o B?n ��nh l� m?t ph?n c?a h? th?ng d?a d?o C? Chi n?i ti?ng, n?m c�ch trung t�m th�nh ph? H? Ch� Minh kho?ng 50km v? ph�a T�y B?c. ��y l� m?t trong nh?ng d?a d?o l?n nh?t v� ph?c t?p nh?t trong cu?c chi?n tranh Vi?t Nam v?i di?n t�ch 17ha, do qu�n v� d�n C? Chi d�o x�y d?ng v� ph�t tri?n t? th?i kh�ng chi?n ch?ng Ph�p cho d?n chi?n tranh Vi?t Nam.V?i h? th?ng h?m r?ng g?n 250km, bao g?m nhi?u t?ng v� ng�ch kh�c nhau.",
     "content": [
-      "Địa đạo Bến Đình là một phần quan trọng của hệ thống địa đạo Củ Chi, được hình thành và phát triển trong thời kỳ kháng chiến chống thực dân Pháp từ năm 1946 đến 1948. Ban đầu, hệ thống này chỉ là những đường hầm đơn giản, nhưng sau đó đã được mở rộng và phức tạp hơn trong thời kỳ chiến tranh chống Mỹ, phục vụ cho các hoạt động quân sự và sinh hoạt của quân và dân ta.",
-      " Địa đạo Bến Đình không chỉ là một hệ thống hầm trú an toàn mà còn là nơi sinh hoạt, học tập và thậm chí là bệnh viện dã chiến. Đường hầm còn có khả năng chống chịu đạn pháo và xe tăng nhờ cấu trúc 2-3 tầng. Ngoài ra, các lối ra vào bí mật và các cửa thông hơi cũng được ngụy trang kỹ lưỡng. Đặc biệt, các đoạn địa đạo chính có thể mở rộng ra sông Sài Gòn, giúp người dân có thể thoát hiểm sang vùng căn cứ Bến Cát trong tình huống nguy cấp.",
-      " Di tích địa đạo Bến Đình không chỉ là chứng nhân cho những chiến công vang dội trong dịp Tết Mậu Thân năm 1968 và chiến thắng mùa xuân năm 1975, mà còn là một kiệt tác kiến trúc có giá trị lịch sử đặc biệt. Được UNESCO vinh danh là Di sản thế giới, di tích này không chỉ giáo dục thế hệ trẻ về tinh thần quật cường của dân tộc mà còn là điểm sáng trong bản đồ di sản văn hóa toàn cầu.\n"
+      "�?a d?o B?n ��nh l� m?t ph?n quan tr?ng c?a h? th?ng d?a d?o C? Chi, du?c h�nh th�nh v� ph�t tri?n trong th?i k? kh�ng chi?n ch?ng th?c d�n Ph�p t? nam 1946 d?n 1948. Ban d?u, h? th?ng n�y ch? l� nh?ng du?ng h?m don gi?n, nhung sau d� d� du?c m? r?ng v� ph?c t?p hon trong th?i k? chi?n tranh ch?ng M?, ph?c v? cho c�c ho?t d?ng qu�n s? v� sinh ho?t c?a qu�n v� d�n ta.",
+      " �?a d?o B?n ��nh kh�ng ch? l� m?t h? th?ng h?m tr� an to�n m� c�n l� noi sinh ho?t, h?c t?p v� th?m ch� l� b?nh vi?n d� chi?n. �u?ng h?m c�n c� kh? nang ch?ng ch?u d?n ph�o v� xe tang nh? c?u tr�c 2-3 t?ng. Ngo�i ra, c�c l?i ra v�o b� m?t v� c�c c?a th�ng hoi cung du?c ng?y trang k? lu?ng. �?c bi?t, c�c do?n d?a d?o ch�nh c� th? m? r?ng ra s�ng S�i G�n, gi�p ngu?i d�n c� th? tho�t hi?m sang v�ng can c? B?n C�t trong t�nh hu?ng nguy c?p.",
+      " Di t�ch d?a d?o B?n ��nh kh�ng ch? l� ch?ng nh�n cho nh?ng chi?n c�ng vang d?i trong d?p T?t M?u Th�n nam 1968 v� chi?n th?ng m�a xu�n nam 1975, m� c�n l� m?t ki?t t�c ki?n tr�c c� gi� tr? l?ch s? d?c bi?t. �u?c UNESCO vinh danh l� Di s?n th? gi?i, di t�ch n�y kh�ng ch? gi�o d?c th? h? tr? v? tinh th?n qu?t cu?ng c?a d�n t?c m� c�n l� di?m s�ng trong b?n d? di s?n van h�a to�n c?u.\n"
     ],
     "coverImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX6Jgz7Gl5I33mhk5Kxvvv02hNV9fgN_9PXm7Jn9LPWA&s=10",
-    "imageCaption": "ĐỊA ĐẠO CỦ CHI BẾN ĐÌNH",
-    "imageCredit": "Tư liệu Lớp 12A5",
-    "author": "Ban Biên tập Lớp 12A5",
+    "imageCaption": "�?A �?O C? CHI B?N ��NH",
+    "imageCredit": "Tu li?u L?p 12A5",
+    "author": "Ban Bi�n t?p L?p 12A5",
     "sources": [
       {
         "id": "src-1795156177354",
-        "name": "Cổng thông tin UBND Huyện An Nhơn Tây",
-        "organization": "UBND Huyện An Nhơn Tây",
+        "name": "C?ng th�ng tin UBND Huy?n An Nhon T�y",
+        "organization": "UBND Huy?n An Nhon T�y",
         "url": "https://cuchi.hochiminhcity.gov.vn",
         "verifiedDate": "2026-11-20",
         "supportedFacts": [
-          "Dữ liệu đã qua kiểm chứng"
+          "D? li?u d� qua ki?m ch?ng"
         ]
       }
     ],
     "tags": [
-      "An Nhơn Tây"
+      "An Nhon T�y"
     ],
     "status": "verified",
     "updatedAt": "2026-11-20",
     "highlights": [
-      "Căn cứ Huyện ủy Củ Chi: Hình thành từ giai đoạn 1946–1948 và mở rộng trong kháng chiến chống Mỹ, giữ vai trò đầu não chỉ huy và trú ẩn của lực lượng cách mạng tại địa phương.",
-      "Cấu trúc 2–3 tầng chịu đạn pháo: Đường hầm kết hợp khu sinh hoạt, học tập, bệnh viện dã chiến cùng hệ thống cửa thông hơi và lối thoát hiểm bí mật.",
-      "Kết nối chiến lược ra sông Sài Gòn: Các đoạn địa đạo chính có hướng mở ra sông Sài Gòn, tạo tuyến cơ động sang vùng căn cứ Bến Cát trong tình huống khẩn cấp.",
-      "Dấu ấn lịch sử Tết Mậu Thân 1968 – 1975: Là chứng nhân quan trọng của quần thể Di tích Quốc gia Đặc biệt Địa đạo Củ Chi, phục vụ công tác giáo dục truyền thống."
+      "Can c? Huy?n ?y C? Chi: H�nh th�nh t? giai do?n 1946�1948 v� m? r?ng trong kh�ng chi?n ch?ng M?, gi? vai tr� d?u n�o ch? huy v� tr� ?n c?a l?c lu?ng c�ch m?ng t?i d?a phuong.",
+      "C?u tr�c 2�3 t?ng ch?u d?n ph�o: �u?ng h?m k?t h?p khu sinh ho?t, h?c t?p, b?nh vi?n d� chi?n c�ng h? th?ng c?a th�ng hoi v� l?i tho�t hi?m b� m?t.",
+      "K?t n?i chi?n lu?c ra s�ng S�i G�n: C�c do?n d?a d?o ch�nh c� hu?ng m? ra s�ng S�i G�n, t?o tuy?n co d?ng sang v�ng can c? B?n C�t trong t�nh hu?ng kh?n c?p.",
+      "D?u ?n l?ch s? T?t M?u Th�n 1968 � 1975: L� ch?ng nh�n quan tr?ng c?a qu?n th? Di t�ch Qu?c gia �?c bi?t �?a d?o C? Chi, ph?c v? c�ng t�c gi�o d?c truy?n th?ng."
     ]
   },
   {
     "id": "art-1794922324395",
     "slug": "ngh-a-trang-li-t-s-huy-n-c-chi-gi-c-ng-ng-n-thu-gi-a-l-ng-t-th-p-",
-    "title": "NGHĨA TRANG LIỆT SĨ HUYỆN CỦ CHI — GIẤC NGỦ NGÀN THU GIỮA LÒNG \"ĐẤT THÉP\"",
+    "title": "NGHIA TRANG LI?T SI HUY?N C? CHI � GI?C NG? NG�N THU GI?A L�NG \"�?T TH�P\"",
     "subtitle": "",
     "category": "history",
-    "categoryName": "Lịch sử & Truyền thống",
-    "summary": "Nghĩa trang Liệt sĩ huyện Củ Chi là nơi an nghỉ trang nghiêm của hàng ngàn anh hùng liệt sĩ đã hy sinh vì độc lập dân tộc trên vùng đất anh hùng. Công trình tọa lạc tại xã An Nhơn Tây, huyện Củ Chi, TP. Hồ Chí Minh.",
+    "categoryName": "L?ch s? & Truy?n th?ng",
+    "summary": "Nghia trang Li?t si huy?n C? Chi l� noi an ngh? trang nghi�m c?a h�ng ng�n anh h�ng li?t si d� hy sinh v� d?c l?p d�n t?c tr�n v�ng d?t anh h�ng. C�ng tr�nh t?a l?c t?i x� An Nhon T�y, huy?n C? Chi, TP. H? Ch� Minh.",
     "content": [
-      "Tọa lạc: Mặt tiền Tỉnh lộ 15, xã An Nhơn Tây, huyện Củ Chi, TP. Hồ Chí Minh",
-      "Tổng diện tích: 9,4 hecta (được trùng tu, mở rộng khang trang giai đoạn 2011 – 2012)",
-      "Quy mô an nghỉ: Gần 8.000 phần mộ liệt sĩ (bao gồm gần 5.000 mộ có danh tính và hơn 3.000 mộ chưa xác định thông tin)\nNằm lặng lẽ bên tuyến đường Tỉnh lộ 15 lịch sử thuộc xã An Nhơn Tây, Nghĩa trang Liệt sĩ huyện Củ Chi là mái nhà chung thiêng liêng của hàng vạn chiến sĩ, đồng bào đã ngã xuống vì sự nghiệp giải phóng dân tộc. Giữa vùng đất Củ Chi từng hứng chịu mưa bom bão đạn, không gian nơi đây như một khoảng lặng bình yên, ôm ấp giấc ngủ ngàn thu của những người con trung hiếu.",
-      "Khác với các công trình đền đài tưởng niệm thuần túy, điểm nhấn xúc động nhất tại nghĩa trang chính là những dãy mộ phần thẳng tắp trải dài trên khuôn viên rộng hơn 9 hecta, hướng về Đài tưởng niệm Tổ quốc ghi công uy nghiêm. Bên cạnh những bia mộ khắc rõ họ tên, quê quán từ khắp mọi miền Tổ quốc, khu vực nhà thờ và bia ghi danh các liệt sĩ chưa xác định được thông tin luôn nghi ngút khói hương, gợi nhắc về những hy sinh thầm lặng mà vĩ đại.",
-      "Trải qua đợt nâng cấp, tôn tạo toàn diện vào những năm 2011 – 2012, cảnh quan nghĩa trang ngày càng xanh mát và trang trọng, trở thành điểm tựa tâm linh ấm áp cho thân nhân các gia đình chính sách mỗi dịp tìm về thăm viếng.",
-      "Vượt lên ý nghĩa của một nơi an táng, Nghĩa trang Liệt sĩ huyện Củ Chi hôm nay là một \"bài học lịch sử không lời\" sống động. Từng nén nhang được thắp lên nơi đây không chỉ là lời tri ân sâu sắc gửi đến thế hệ cha anh, mà còn nhắc nhở thế hệ trẻ về giá trị của hòa bình và trách nhiệm gìn giữ từng tấc đất quê hương.  \n"
+      "T?a l?c: M?t ti?n T?nh l? 15, x� An Nhon T�y, huy?n C? Chi, TP. H? Ch� Minh",
+      "T?ng di?n t�ch: 9,4 hecta (du?c tr�ng tu, m? r?ng khang trang giai do?n 2011 � 2012)",
+      "Quy m� an ngh?: G?n 8.000 ph?n m? li?t si (bao g?m g?n 5.000 m? c� danh t�nh v� hon 3.000 m? chua x�c d?nh th�ng tin)\nN?m l?ng l? b�n tuy?n du?ng T?nh l? 15 l?ch s? thu?c x� An Nhon T�y, Nghia trang Li?t si huy?n C? Chi l� m�i nh� chung thi�ng li�ng c?a h�ng v?n chi?n si, d?ng b�o d� ng� xu?ng v� s? nghi?p gi?i ph�ng d�n t?c. Gi?a v�ng d?t C? Chi t?ng h?ng ch?u mua bom b�o d?n, kh�ng gian noi d�y nhu m?t kho?ng l?ng b�nh y�n, �m ?p gi?c ng? ng�n thu c?a nh?ng ngu?i con trung hi?u.",
+      "Kh�c v?i c�c c�ng tr�nh d?n d�i tu?ng ni?m thu?n t�y, di?m nh?n x�c d?ng nh?t t?i nghia trang ch�nh l� nh?ng d�y m? ph?n th?ng t?p tr?i d�i tr�n khu�n vi�n r?ng hon 9 hecta, hu?ng v? ��i tu?ng ni?m T? qu?c ghi c�ng uy nghi�m. B�n c?nh nh?ng bia m? kh?c r� h? t�n, qu� qu�n t? kh?p m?i mi?n T? qu?c, khu v?c nh� th? v� bia ghi danh c�c li?t si chua x�c d?nh du?c th�ng tin lu�n nghi ng�t kh�i huong, g?i nh?c v? nh?ng hy sinh th?m l?ng m� vi d?i.",
+      "Tr?i qua d?t n�ng c?p, t�n t?o to�n di?n v�o nh?ng nam 2011 � 2012, c?nh quan nghia trang ng�y c�ng xanh m�t v� trang tr?ng, tr? th�nh di?m t?a t�m linh ?m �p cho th�n nh�n c�c gia d�nh ch�nh s�ch m?i d?p t�m v? tham vi?ng.",
+      "Vu?t l�n � nghia c?a m?t noi an t�ng, Nghia trang Li?t si huy?n C? Chi h�m nay l� m?t \"b�i h?c l?ch s? kh�ng l?i\" s?ng d?ng. T?ng n�n nhang du?c th?p l�n noi d�y kh�ng ch? l� l?i tri �n s�u s?c g?i d?n th? h? cha anh, m� c�n nh?c nh? th? h? tr? v? gi� tr? c?a h�a b�nh v� tr�ch nhi?m g�n gi? t?ng t?c d?t qu� huong.  \n"
     ],
     "coverImage": "https://salagardenhcm.com/wp-content/uploads/2024/10/nghia-trang-cu-chi-1.jpg",
-    "imageCaption": "NGHĨA TRANG LIỆT SĨ HUYỆN CỦ CHI — GIẤC NGỦ NGÀN THU GIỮA LÒNG \"ĐẤT THÉP\"",
-    "imageCredit": "Tư liệu Lớp 12A5",
-    "author": "Ban Biên tập Lớp 12A5",
+    "imageCaption": "NGHIA TRANG LI?T SI HUY?N C? CHI � GI?C NG? NG�N THU GI?A L�NG \"�?T TH�P\"",
+    "imageCredit": "Tu li?u L?p 12A5",
+    "author": "Ban Bi�n t?p L?p 12A5",
     "sources": [
       {
         "id": "src-1794922324395",
-        "name": "Cổng thông tin UBND Huyện An Nhơn Tây",
-        "organization": "UBND Huyện An Nhơn Tây",
+        "name": "C?ng th�ng tin UBND Huy?n An Nhon T�y",
+        "organization": "UBND Huy?n An Nhon T�y",
         "url": "https://cuchi.hochiminhcity.gov.vn",
         "verifiedDate": "2026-11-17",
         "supportedFacts": [
-          "Dữ liệu đã qua kiểm chứng"
+          "D? li?u d� qua ki?m ch?ng"
         ]
       }
     ],
     "tags": [
-      "An Nhơn Tây"
+      "An Nhon T�y"
     ],
     "status": "verified",
     "updatedAt": "2026-11-17",
     "highlights": [
-      "Không gian an nghỉ quy mô 9,4 ha: Tọa lạc mặt tiền Tỉnh lộ 15 (xã An Nhơn Tây), được trùng tu, mở rộng khang trang trong giai đoạn 2011–2012.",
-      "Gần 8.000 phần mộ liệt sĩ: Quy tụ gần 5.000 phần mộ có danh tính từ nhiều miền Tổ quốc và hơn 3.000 phần mộ chưa xác định thông tin hướng về Đài tưởng niệm Tổ quốc ghi công.",
-      "Khu nhà thờ & bia ghi danh trang nghiêm: Là điểm tựa tâm linh để thân nhân gia đình chính sách thăm viếng và là không gian giáo dục truyền thống “uống nước nhớ nguồn” cho thế hệ trẻ."
+      "Kh�ng gian an ngh? quy m� 9,4 ha: T?a l?c m?t ti?n T?nh l? 15 (x� An Nhon T�y), du?c tr�ng tu, m? r?ng khang trang trong giai do?n 2011�2012.",
+      "G?n 8.000 ph?n m? li?t si: Quy t? g?n 5.000 ph?n m? c� danh t�nh t? nhi?u mi?n T? qu?c v� hon 3.000 ph?n m? chua x�c d?nh th�ng tin hu?ng v? ��i tu?ng ni?m T? qu?c ghi c�ng.",
+      "Khu nh� th? & bia ghi danh trang nghi�m: L� di?m t?a t�m linh d? th�n nh�n gia d�nh ch�nh s�ch tham vi?ng v� l� kh�ng gian gi�o d?c truy?n th?ng �u?ng nu?c nh? ngu?n� cho th? h? tr?."
     ]
   }
 
@@ -544,28 +544,28 @@ export const INITIAL_LOCATIONS: LocationPoint[] = [
 
   {
     "id": "loc-1",
-    "name": "Đền Bến Dược",
+    "name": "�?n B?n Du?c",
     "category": "history",
-    "categoryName": "Di tích",
-    "shortDescription": "Công trình tưởng niệm các anh hùng, liệt sĩ đã hy sinh vì sự nghiệp giải phóng dân tộc trên vùng đất Củ Chi – Sài Gòn – Chợ Lớn – Gia Định.",
-    "fullDescription": "Đền Bến Dược tọa lạc tại ấp Phú Hiệp, xã An Nhơn Tây (thuộc khuôn viên Khu Di tích Lịch sử Địa đạo Củ Chi). Công trình gồm cổng tam quan, nhà văn bia khắc bài văn bia của cố Giáo sư Trần Văn Giàu và tháp 9 tầng cao 39m. Bên trong đền chính khắc ghi tên tuổi 44.752 anh hùng, liệt sĩ đã ngã xuống qua hai cuộc kháng chiến.",
+    "categoryName": "Di t�ch",
+    "shortDescription": "C�ng tr�nh tu?ng ni?m c�c anh h�ng, li?t si d� hy sinh v� s? nghi?p gi?i ph�ng d�n t?c tr�n v�ng d?t C? Chi � S�i G�n � Ch? L?n � Gia �?nh.",
+    "fullDescription": "�?n B?n Du?c t?a l?c t?i ?p Ph� Hi?p, x� An Nhon T�y (thu?c khu�n vi�n Khu Di t�ch L?ch s? �?a d?o C? Chi). C�ng tr�nh g?m c?ng tam quan, nh� van bia kh?c b�i van bia c?a c? Gi�o su Tr?n Van Gi�u v� th�p 9 t?ng cao 39m. B�n trong d?n ch�nh kh?c ghi t�n tu?i 44.752 anh h�ng, li?t si d� ng� xu?ng qua hai cu?c kh�ng chi?n.",
     "lat": 11.1461,
     "lng": 106.4597,
-    "address": "Ấp Phú Hiệp, xã An Nhơn Tây, TP. Hồ Chí Minh",
+    "address": "?p Ph� Hi?p, x� An Nhon T�y, TP. H? Ch� Minh",
     "coverImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRX-6rZBuYe9bChuJZg4uNzxNwjbsy3TELrZ5cY6VL7PA&s=10",
-    "openingHours": "07:00 – 17:00 hằng ngày",
-    "ticketPrice": "Miễn phí vào viếng đền",
+    "openingHours": "07:00 � 17:00 h?ng ng�y",
+    "ticketPrice": "Mi?n ph� v�o vi?ng d?n",
     "sources": [
       {
         "id": "src-2",
-        "name": "Khu Di tích Lịch sử Địa đạo Củ Chi",
-        "organization": "Ban Quản lý Khu Di tích Lịch sử Địa đạo Củ Chi",
+        "name": "Khu Di t�ch L?ch s? �?a d?o C? Chi",
+        "organization": "Ban Qu?n l� Khu Di t�ch L?ch s? �?a d?o C? Chi",
         "url": "http://diadaocuchi.com.vn",
         "publishDate": "2023-12-10",
         "verifiedDate": "2026-11-28",
         "supportedFacts": [
-          "Tọa lạc tại ấp Phú Hiệp, xã An Nhơn Tây, TP. Hồ Chí Minh",
-          "Đền Tưởng niệm Liệt sĩ Bến Dược ghi danh 44.752 liệt sĩ hy sinh vì Tổ quốc"
+          "T?a l?c t?i ?p Ph� Hi?p, x� An Nhon T�y, TP. H? Ch� Minh",
+          "�?n Tu?ng ni?m Li?t si B?n Du?c ghi danh 44.752 li?t si hy sinh v� T? qu?c"
         ]
       }
     ],
@@ -574,28 +574,28 @@ export const INITIAL_LOCATIONS: LocationPoint[] = [
   },
   {
     "id": "loc-2",
-    "name": "Địa đạo Bến Đình",
+    "name": "�?a d?o B?n ��nh",
     "category": "history",
-    "categoryName": "Di tích",
-    "shortDescription": "Căn cứ Huyện ủy Củ Chi trong thời kỳ kháng chiến, thuộc quần thể Di tích Quốc gia Đặc biệt Địa đạo Củ Chi.",
-    "fullDescription": "Địa đạo Bến Đình nằm tại ấp Bến Đình, xã Nhuận Đức, TP. Hồ Chí Minh (nằm dọc tuyến Tỉnh lộ 15 bên sông Sài Gòn, thuộc huyện Củ Chi cũ, tiếp giáp lân cận xã An Nhơn Tây). Đây từng là căn cứ lãnh đạo của Huyện ủy Củ Chi với hệ thống đường hầm 3 tầng, bếp Hoàng Cầm và các công sự chiến đấu kiên cố.",
+    "categoryName": "Di t�ch",
+    "shortDescription": "Can c? Huy?n ?y C? Chi trong th?i k? kh�ng chi?n, thu?c qu?n th? Di t�ch Qu?c gia �?c bi?t �?a d?o C? Chi.",
+    "fullDescription": "�?a d?o B?n ��nh n?m t?i ?p B?n ��nh, x� Nhu?n �?c, TP. H? Ch� Minh (n?m d?c tuy?n T?nh l? 15 b�n s�ng S�i G�n, thu?c huy?n C? Chi cu, ti?p gi�p l�n c?n x� An Nhon T�y). ��y t?ng l� can c? l�nh d?o c?a Huy?n ?y C? Chi v?i h? th?ng du?ng h?m 3 t?ng, b?p Ho�ng C?m v� c�c c�ng s? chi?n d?u ki�n c?.",
     "lat": 11.0502,
     "lng": 106.51,
-    "address": "Ấp Bến Đình, xã Nhuận Đức, TP. Hồ Chí Minh (ngoài ranh giới xã An Nhơn Tây)",
+    "address": "?p B?n ��nh, x� Nhu?n �?c, TP. H? Ch� Minh (ngo�i ranh gi?i x� An Nhon T�y)",
     "coverImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE4G1Tc0Rtc-FVtNwDVCcKQivayBc1Tn1eOoJaMxqwOQ&s=10",
-    "openingHours": "07:00 – 17:00 hằng ngày",
-    "ticketPrice": "35.000 VNĐ (Khách Việt Nam) / 125.000 VNĐ (Khách quốc tế)",
+    "openingHours": "07:00 � 17:00 h?ng ng�y",
+    "ticketPrice": "35.000 VN� (Kh�ch Vi?t Nam) / 125.000 VN� (Kh�ch qu?c t?)",
     "sources": [
       {
         "id": "src-2",
-        "name": "Khu Di tích Lịch sử Địa đạo Củ Chi",
-        "organization": "Ban Quản lý Khu Di tích Lịch sử Địa đạo Củ Chi",
+        "name": "Khu Di t�ch L?ch s? �?a d?o C? Chi",
+        "organization": "Ban Qu?n l� Khu Di t�ch L?ch s? �?a d?o C? Chi",
         "url": "http://diadaocuchi.com.vn",
         "publishDate": "2023-12-10",
         "verifiedDate": "2026-11-28",
         "supportedFacts": [
-          "Tọa lạc tại ấp Bến Đình, xã Nhuận Đức, huyện Củ Chi cũ, dọc Tỉnh lộ 15",
-          "Thuộc quần thể Di tích Quốc gia Đặc biệt Địa đạo Củ Chi"
+          "T?a l?c t?i ?p B?n ��nh, x� Nhu?n �?c, huy?n C? Chi cu, d?c T?nh l? 15",
+          "Thu?c qu?n th? Di t�ch Qu?c gia �?c bi?t �?a d?o C? Chi"
         ]
       }
     ],
@@ -604,28 +604,28 @@ export const INITIAL_LOCATIONS: LocationPoint[] = [
   },
   {
     "id": "loc-3",
-    "name": "Nghĩa trang Liệt sĩ huyện Củ Chi",
+    "name": "Nghia trang Li?t si huy?n C? Chi",
     "category": "history",
-    "categoryName": "Di tích",
-    "shortDescription": "Nơi an nghỉ và tưởng niệm hàng nghìn anh hùng, liệt sĩ đã hy sinh qua các cuộc kháng chiến tại vùng Đất Thép Củ Chi.",
-    "fullDescription": "Nghĩa trang Liệt sĩ huyện Củ Chi tọa lạc ven tuyến đường Tỉnh lộ 15 thuộc địa bàn xã An Nhơn Tây, TP. Hồ Chí Minh. Đây là nơi quy tụ, an nghỉ của hàng nghìn liệt sĩ đã chiến đấu và hy sinh trên chiến trường Củ Chi, mang giá trị sâu sắc về truyền thống uống nước nhớ nguồn của nhân dân địa phương.",
+    "categoryName": "Di t�ch",
+    "shortDescription": "Noi an ngh? v� tu?ng ni?m h�ng ngh�n anh h�ng, li?t si d� hy sinh qua c�c cu?c kh�ng chi?n t?i v�ng �?t Th�p C? Chi.",
+    "fullDescription": "Nghia trang Li?t si huy?n C? Chi t?a l?c ven tuy?n du?ng T?nh l? 15 thu?c d?a b�n x� An Nhon T�y, TP. H? Ch� Minh. ��y l� noi quy t?, an ngh? c?a h�ng ngh�n li?t si d� chi?n d?u v� hy sinh tr�n chi?n tru?ng C? Chi, mang gi� tr? s�u s?c v? truy?n th?ng u?ng nu?c nh? ngu?n c?a nh�n d�n d?a phuong.",
     "lat": 11.097,
     "lng": 106.51,
-    "address": "Đường Tỉnh lộ 15, xã An Nhơn Tây, TP. Hồ Chí Minh",
+    "address": "�u?ng T?nh l? 15, x� An Nhon T�y, TP. H? Ch� Minh",
     "coverImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoGBhLtQlXflYVFSNIzQu9h9dazUNBGaZKF409pBUpmQ&s=10",
-    "openingHours": "07:00 – 17:00 hằng ngày",
-    "ticketPrice": "Miễn phí",
+    "openingHours": "07:00 � 17:00 h?ng ng�y",
+    "ticketPrice": "Mi?n ph�",
     "sources": [
       {
         "id": "src-1",
-        "name": "Cổng thông tin điện tử & Ban Quản lý Nghĩa trang",
-        "organization": "Xã An Nhơn Tây, TP. Hồ Chí Minh",
+        "name": "C?ng th�ng tin di?n t? & Ban Qu?n l� Nghia trang",
+        "organization": "X� An Nhon T�y, TP. H? Ch� Minh",
         "url": "https://hochiminhcity.gov.vn",
         "publishDate": "2024-07-27",
         "verifiedDate": "2026-11-28",
         "supportedFacts": [
-          "Nằm trên tuyến đường Tỉnh lộ 15, xã An Nhơn Tây, TP. Hồ Chí Minh",
-          "Nơi yên nghỉ của hàng nghìn anh hùng, liệt sĩ vùng Đất Thép"
+          "N?m tr�n tuy?n du?ng T?nh l? 15, x� An Nhon T�y, TP. H? Ch� Minh",
+          "Noi y�n ngh? c?a h�ng ngh�n anh h�ng, li?t si v�ng �?t Th�p"
         ]
       }
     ],
@@ -634,26 +634,26 @@ export const INITIAL_LOCATIONS: LocationPoint[] = [
   },
   {
     "id": "loc-4",
-    "name": "Làng nghề đan đát truyền thống Ấp Gót Chàng",
+    "name": "L�ng ngh? dan d�t truy?n th?ng ?p G�t Ch�ng",
     "category": "culture",
-    "categoryName": "Văn hóa",
-    "shortDescription": "Nghề thủ công đan lát tre, trúc, mây truyền thống lâu đời được các hộ gia đình tại ấp Gót Chàng, xã An Nhơn Tây gìn giữ.",
-    "fullDescription": "Làng nghề đan đát truyền thống tại ấp Gót Chàng, xã An Nhơn Tây gắn liền với đời sống nông thôn vùng Củ Chi qua nhiều thế hệ. Từ nguyên liệu tre, trúc, mây tự nhiên, người thợ tạo nên các sản phẩm thủ công phục vụ sinh hoạt và sản xuất nông nghiệp như rổ, rá, thúng, nia, giỏ tráp. Địa phương đã thành lập Tổ hợp tác đan đát ấp Gót Chàng nhằm liên kết các hộ làm nghề, bảo tồn nét văn hóa truyền thống và ổn định sinh kế cho người dân.",
+    "categoryName": "Van h�a",
+    "shortDescription": "Ngh? th? c�ng dan l�t tre, tr�c, m�y truy?n th?ng l�u d?i du?c c�c h? gia d�nh t?i ?p G�t Ch�ng, x� An Nhon T�y g�n gi?.",
+    "fullDescription": "L�ng ngh? dan d�t truy?n th?ng t?i ?p G�t Ch�ng, x� An Nhon T�y g?n li?n v?i d?i s?ng n�ng th�n v�ng C? Chi qua nhi?u th? h?. T? nguy�n li?u tre, tr�c, m�y t? nhi�n, ngu?i th? t?o n�n c�c s?n ph?m th? c�ng ph?c v? sinh ho?t v� s?n xu?t n�ng nghi?p nhu r?, r�, th�ng, nia, gi? tr�p. �?a phuong d� th�nh l?p T? h?p t�c dan d�t ?p G�t Ch�ng nh?m li�n k?t c�c h? l�m ngh?, b?o t?n n�t van h�a truy?n th?ng v� ?n d?nh sinh k? cho ngu?i d�n.",
     "lat": 11.0825,
     "lng": 106.485,
-    "address": "Ấp Gót Chàng, xã An Nhơn Tây, TP. Hồ Chí Minh",
+    "address": "?p G�t Ch�ng, x� An Nhon T�y, TP. H? Ch� Minh",
     "coverImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTg6xcwJiMUdgcjrEcVz7a1H7CJycTnDfmW9z_XdVskTg&s=10",
     "sources": [
       {
         "id": "src-3",
-        "name": "Báo Dân Việt — Bảo tồn nghề đan đát ấp Gót Chàng",
-        "organization": "Hội Nông dân Việt Nam",
+        "name": "B�o D�n Vi?t � B?o t?n ngh? dan d�t ?p G�t Ch�ng",
+        "organization": "H?i N�ng d�n Vi?t Nam",
         "url": "https://danviet.vn",
         "publishDate": "2024-05-15",
         "verifiedDate": "2026-11-28",
         "supportedFacts": [
-          "Tổ hợp tác đan đát tại ấp Gót Chàng, xã An Nhơn Tây tập hợp các hộ gia đình giữ nghề thủ công truyền thống",
-          "Sản phẩm thủ công từ tre, trúc, mây như rổ, rá, thúng, nia phục vụ đời sống và nông nghiệp"
+          "T? h?p t�c dan d�t t?i ?p G�t Ch�ng, x� An Nhon T�y t?p h?p c�c h? gia d�nh gi? ngh? th? c�ng truy?n th?ng",
+          "S?n ph?m th? c�ng t? tre, tr�c, m�y nhu r?, r�, th�ng, nia ph?c v? d?i s?ng v� n�ng nghi?p"
         ]
       }
     ],
@@ -666,101 +666,101 @@ export const INITIAL_LOCATIONS: LocationPoint[] = [
 export const INITIAL_MEDIA_GALLERY: MediaItem[] = [
   {
     "id": "med-1795156570318",
-    "title": "NGHĨA TRANG LIỆT SĨ HUYỆN CỦ CHI",
+    "title": "NGHIA TRANG LI?T SI HUY?N C? CHI",
     "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXXNMRjg2rvoeAFn3LaLKIeEjtwO7BP1l6r2yvn8ltyQ&s=10",
     "type": "image",
-    "category": "Lịch sử",
-    "caption": "NGHĨA TRANG LIỆT SĨ HUYỆN CỦ CHI",
-    "source": "Lớp 12A5",
-    "credit": "Học sinh 12A5 chụp thực tế",
+    "category": "L?ch s?",
+    "caption": "NGHIA TRANG LI?T SI HUY?N C? CHI",
+    "source": "L?p 12A5",
+    "credit": "H?c sinh 12A5 ch?p th?c t?",
     "verifiedDate": "2026-11-20"
   },
   {
     "id": "med-1795156539250",
-    "title": "RẠCH BÙ CẠP",
+    "title": "R?CH B� C?P",
     "url": "https://images2.thanhnien.vn/528068263637045248/2026/2/8/82-du-lich-8-17705413421011294751792.jpg",
     "type": "image",
-    "category": "Lịch sử",
-    "caption": "RẠCH BÙ CẠP",
-    "source": "Lớp 12A5",
-    "credit": "Học sinh 12A5 chụp thực tế",
+    "category": "L?ch s?",
+    "caption": "R?CH B� C?P",
+    "source": "L?p 12A5",
+    "credit": "H?c sinh 12A5 ch?p th?c t?",
     "verifiedDate": "2026-11-20"
   },
   {
     "id": "med-1795156493956",
-    "title": "BÁNH XÈO BẾP TRẤU",
+    "title": "B�NH X�O B?P TR?U",
     "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuAsVW8tEsAJIX-H8UX_U5ChBwvPTVNQweGx7ox4qVug&s=10",
     "type": "image",
-    "category": "Lịch sử",
-    "caption": "BÁNH XÈO BẾP TRẤU",
-    "source": "Lớp 12A5",
-    "credit": "Học sinh 12A5 chụp thực tế",
+    "category": "L?ch s?",
+    "caption": "B�NH X�O B?P TR?U",
+    "source": "L?p 12A5",
+    "credit": "H?c sinh 12A5 ch?p th?c t?",
     "verifiedDate": "2026-11-20"
   },
   {
     "id": "med-1795156436200",
-    "title": "LÀNG NGHỀ ĐAN ĐÁT TRUYỀN THỐNG ẤP GÓT CHÀNG",
+    "title": "L�NG NGH? �AN ��T TRUY?N TH?NG ?P G�T CH�NG",
     "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjvbqrXop4KrNb1YfYCLD7USP6mtM2t8d7TjrINIy47g&s=10",
     "type": "image",
-    "category": "Lịch sử",
-    "caption": "LÀNG NGHỀ ĐAN ĐÁT TRUYỀN THỐNG ẤP GÓT CHÀNG",
-    "source": "Lớp 12A5",
-    "credit": "Học sinh 12A5 chụp thực tế",
+    "category": "L?ch s?",
+    "caption": "L�NG NGH? �AN ��T TRUY?N TH?NG ?P G�T CH�NG",
+    "source": "L?p 12A5",
+    "credit": "H?c sinh 12A5 ch?p th?c t?",
     "verifiedDate": "2026-11-20"
   },
   {
     "id": "med-1795156379368",
-    "title": "Nông Trang Xanh (Green Noen)",
+    "title": "N�ng Trang Xanh (Green Noen)",
     "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCUpLeDghf5S2ntehHmHwCccPA-m8laBTguNZwiHNK3Q&s=10",
     "type": "image",
-    "category": "Lịch sử",
-    "caption": "Nông Trang Xanh (Green Noen)",
-    "source": "Lớp 12A5",
-    "credit": "Học sinh 12A5 chụp thực tế",
+    "category": "L?ch s?",
+    "caption": "N�ng Trang Xanh (Green Noen)",
+    "source": "L?p 12A5",
+    "credit": "H?c sinh 12A5 ch?p th?c t?",
     "verifiedDate": "2026-11-20"
   },
   {
     "id": "med-1795156355679",
-    "title": "CỦ MÌ NƯỚC CỐT DỪA",
+    "title": "C? M� NU?C C?T D?A",
     "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOw9edTJ_e3MMSYOudD45gOSya55gEpF0QGHWjnIg7mg&s=10",
     "type": "image",
-    "category": "Lịch sử",
-    "caption": "CỦ MÌ NƯỚC CỐT DỪA",
-    "source": "Lớp 12A5",
-    "credit": "Học sinh 12A5 chụp thực tế",
+    "category": "L?ch s?",
+    "caption": "C? M� NU?C C?T D?A",
+    "source": "L?p 12A5",
+    "credit": "H?c sinh 12A5 ch?p th?c t?",
     "verifiedDate": "2026-11-20"
   },
   {
     "id": "med-1795156338021",
-    "title": "ĐỀN BẾN DƯỢC",
+    "title": "�?N B?N DU?C",
     "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2Wy_xWQsq7LvvR8gip4UaUNxMfIbaYJwVw2-0uyG4cQ&s=10",
     "type": "image",
-    "category": "Lịch sử",
-    "caption": "ĐỀN BẾN DƯỢC",
-    "source": "Lớp 12A5",
-    "credit": "Học sinh 12A5 chụp thực tế",
+    "category": "L?ch s?",
+    "caption": "�?N B?N DU?C",
+    "source": "L?p 12A5",
+    "credit": "H?c sinh 12A5 ch?p th?c t?",
     "verifiedDate": "2026-11-20"
   },
   {
     "id": "med-1795156274802",
-    "title": "ĐỊA ĐẠO CỦ CHI ",
+    "title": "�?A �?O C? CHI ",
     "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXUBrc_p47M-h8qx0RFFjKmqKKzQ3ZkyzomTYYmQuUXg&s=10",
     "type": "image",
-    "category": "Lịch sử",
-    "caption": "ĐỊA ĐẠO CỦ CHI ",
-    "source": "Lớp 12A5",
-    "credit": "Học sinh 12A5 chụp thực tế",
+    "category": "L?ch s?",
+    "caption": "�?A �?O C? CHI ",
+    "source": "L?p 12A5",
+    "credit": "H?c sinh 12A5 ch?p th?c t?",
     "verifiedDate": "2026-11-20"
   },
   {
     "id": "med-1795156238867",
-    "title": "ĐỊA ĐẠO CỦ CHI BẾN ĐÌNH",
+    "title": "�?A �?O C? CHI B?N ��NH",
     "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgrYsQ63a9-Q9olXmQynmIRMrv0sQWUUicl9mSmZ0G7g&s=10",
     "type": "image",
-    "category": "Lịch sử",
-    "caption": "ĐỊA ĐẠO CỦ CHI BẾN ĐÌNH",
-    "source": "Lớp 12A5",
-    "credit": "Học sinh 12A5 chụp thực tế",
+    "category": "L?ch s?",
+    "caption": "�?A �?O C? CHI B?N ��NH",
+    "source": "L?p 12A5",
+    "credit": "H?c sinh 12A5 ch?p th?c t?",
     "verifiedDate": "2026-11-20"
   }
 ];
@@ -768,147 +768,147 @@ export const INITIAL_MEDIA_GALLERY: MediaItem[] = [
 export const CLASS_12A5_MEMBERS: TeamMember[] = [
   {
     id: 1,
-    name: "Trần Đức Lương",
-    role: "Trưởng nhóm & Nghiên cứu Lịch sử - Di tích",
+    name: "Tr?n �?c Luong",
+    role: "Tru?ng nh�m & Nghi�n c?u L?ch s? - Di t�ch",
     bio: "",
     tasks: [
       "",
       "",
       "",
     ],
-    img: "/annhontay/assets/aistudio/luong_63bc9be9.JPG",
+    img: "/test/assets/aistudio/luong_63bc9be9.JPG",
   },
   {
     id: 2,
-    name: "Trần Hà Phụng Nhi",
-    role: "Biên tập viên Văn hóa & Ẩm thực truyền thống",
+    name: "Tr?n H� Ph?ng Nhi",
+    role: "Bi�n t?p vi�n Van h�a & ?m th?c truy?n th?ng",
     bio: "",
     tasks: [
       "",
       "",
       "",
     ],
-    img: "/annhontay/assets/aistudio/nhi.jpg",
+    img: "/test/assets/aistudio/nhi.jpg",
   },
   {
     id: 3,
-    name: "Phan Khánh Linh",
-    role: "Chuyên viên Bản đồ số & Tọa độ địa lý",
+    name: "Phan Kh�nh Linh",
+    role: "Chuy�n vi�n B?n d? s? & T?a d? d?a l�",
     bio: "",
     tasks: [
       "",
       "",
       "",
     ],
-    img: "/annhontay/assets/aistudio/khanh_linh.jpg",
+    img: "/test/assets/aistudio/khanh_linh.jpg",
   },
   {
     id: 4,
-    name: "Nguyễn Tường Lam",
-    role: "Thiết kế Giao diện Retro Editorial & Thư viện Media",
+    name: "Nguy?n Tu?ng Lam",
+    role: "Thi?t k? Giao di?n Retro Editorial & Thu vi?n Media",
     bio: "",
     tasks: [
       "",
       "",
       "",
     ],
-    img: "/annhontay/assets/aistudio/tuong_lam.jpg",
+    img: "/test/assets/aistudio/tuong_lam.jpg",
   },
   {
     id: 5,
-    name: "Nguyễn Thị Quỳnh Như",
-    role: "Kiểm định Tư liệu & Tích hợp Trợ lý AI",
+    name: "Nguy?n Th? Qu?nh Nhu",
+    role: "Ki?m d?nh Tu li?u & T�ch h?p Tr? l� AI",
     bio: "",
     tasks: [
       "",
       "",
       "",
     ],
-    img: "/annhontay/assets/aistudio/quynh_nhu.jpg",
+    img: "/test/assets/aistudio/quynh_nhu.jpg",
   },
   {
     id: 6,
-    name: "Trần Anh",
-    role: "Lập trình",
+    name: "Tr?n Anh",
+    role: "L?p tr�nh",
     bio: "",
     tasks: [
       "",
       "",
       "",
     ],
-    img: "/annhontay/assets/aistudio/tran_anh.jpg",
+    img: "/test/assets/aistudio/tran_anh.jpg",
   },
 ];
 
 export const TIMELINE_DATA: HistoricalEvent[] = [
   {
     year: '1880 - 1944',
-    title: 'Thời kỳ thuộc địa & Khơi nguồn ngọn lửa cách mạng',
-    description: 'Thôn An Nhơn Tây lần lượt thuộc hạt Sài Gòn rồi quận Hóc Môn (tỉnh Gia Định). Người dân vùng đất thuần nông kiên cường, giàu lòng yêu nước, sớm tiếp thu ánh sáng cách mạng và che chở cho các cơ sở cách mạng tiền khởi nghĩa.',
-    source: 'Địa chí Văn hóa Lịch sử Sài Gòn - Gia Định'
+    title: 'Th?i k? thu?c d?a & Khoi ngu?n ng?n l?a c�ch m?ng',
+    description: 'Th�n An Nhon T�y l?n lu?t thu?c h?t S�i G�n r?i qu?n H�c M�n (t?nh Gia �?nh). Ngu?i d�n v�ng d?t thu?n n�ng ki�n cu?ng, gi�u l�ng y�u nu?c, s?m ti?p thu �nh s�ng c�ch m?ng v� che ch? cho c�c co s? c�ch m?ng ti?n kh?i nghia.',
+    source: '�?a ch� Van h�a L?ch s? S�i G�n - Gia �?nh'
   },
   {
     year: '1948',
-    title: 'Khởi nguồn xây dựng hệ thống địa đạo kháng chiến chống Pháp',
-    description: 'Phong trào đào hầm bí mật nhen nhóm và phát triển mạnh mẽ tại vùng đất Củ Chi - An Nhơn Tây. Các đoạn công sự, hầm ngầm phân tán từng bước được nối liền liên hoàn, trở thành căn cứ vững chắc bảo vệ an toàn cho cán bộ, chiến sĩ.',
-    source: 'Lịch sử Di tích Lịch sử Địa đạo Củ Chi - Ban Quản lý Di tích'
+    title: 'Kh?i ngu?n x�y d?ng h? th?ng d?a d?o kh�ng chi?n ch?ng Ph�p',
+    description: 'Phong tr�o d�o h?m b� m?t nhen nh�m v� ph�t tri?n m?nh m? t?i v�ng d?t C? Chi - An Nhon T�y. C�c do?n c�ng s?, h?m ng?m ph�n t�n t?ng bu?c du?c n?i li?n li�n ho�n, tr? th�nh can c? v?ng ch?c b?o v? an to�n cho c�n b?, chi?n si.',
+    source: 'L?ch s? Di t�ch L?ch s? �?a d?o C? Chi - Ban Qu?n l� Di t�ch'
   },
   {
     year: '1961 - 1965',
-    title: 'Phát triển Căn cứ đầu não Địa đạo Bến Dược kháng chiến chống Mỹ',
-    description: 'Sau phong trào Đồng Khởi năm 1960, vùng giải phóng Bắc Củ Chi được mở rộng liên hoàn. Địa đạo Bến Dược (An Nhơn Tây) được xây dựng kiên cố 3 tầng ngầm, trở thành căn cứ đầu não của Khu ủy và Bộ Tư lệnh Quân khu Sài Gòn - Chợ Lớn - Gia Định.',
-    source: 'Hồ sơ Di tích Lịch sử Căn cứ Khu ủy Sài Gòn - Gia Định'
+    title: 'Ph�t tri?n Can c? d?u n�o �?a d?o B?n Du?c kh�ng chi?n ch?ng M?',
+    description: 'Sau phong tr�o �?ng Kh?i nam 1960, v�ng gi?i ph�ng B?c C? Chi du?c m? r?ng li�n ho�n. �?a d?o B?n Du?c (An Nhon T�y) du?c x�y d?ng ki�n c? 3 t?ng ng?m, tr? th�nh can c? d?u n�o c?a Khu ?y v� B? Tu l?nh Qu�n khu S�i G�n - Ch? L?n - Gia �?nh.',
+    source: 'H? so Di t�ch L?ch s? Can c? Khu ?y S�i G�n - Gia �?nh'
   },
   {
     year: '17/9/1967',
-    title: 'Tuyên dương danh hiệu vẻ vang "Đất Thép Thành Đồng"',
-    description: 'Tại Đại hội Anh hùng và Chiến sĩ thi đua toàn miền Nam lần thứ II, Ủy ban Trung ương Mặt trận Dân tộc Giải phóng miền Nam Việt Nam long trọng phong tặng quân dân Củ Chi - An Nhơn Tây danh hiệu vinh dự cao quý cùng Huân chương Thành đồng hạng Nhất.',
-    source: 'Văn kiện Lịch sử Kháng chiến Nam Bộ & Báo Quân Giải phóng'
+    title: 'Tuy�n duong danh hi?u v? vang "�?t Th�p Th�nh �?ng"',
+    description: 'T?i �?i h?i Anh h�ng v� Chi?n si thi dua to�n mi?n Nam l?n th? II, ?y ban Trung uong M?t tr?n D�n t?c Gi?i ph�ng mi?n Nam Vi?t Nam long tr?ng phong t?ng qu�n d�n C? Chi - An Nhon T�y danh hi?u vinh d? cao qu� c�ng Hu�n chuong Th�nh d?ng h?ng Nh?t.',
+    source: 'Van ki?n L?ch s? Kh�ng chi?n Nam B? & B�o Qu�n Gi?i ph�ng'
   },
   {
     year: '1975 - 1976',
-    title: 'Hợp nhất huyện Củ Chi trực thuộc TP. Hồ Chí Minh',
-    description: 'Sau ngày 30/4/1975 thống nhất non sông, quận Phú Hòa (Bình Dương) và quận Củ Chi (Hậu Nghĩa) hợp nhất thành huyện Củ Chi trực thuộc TP.HCM. Xã An Nhơn Tây chính thức là đơn vị hành chính cấp xã của TP.HCM, bước vào công cuộc rà phá bom mìn và kiến thiết quê hương.',
-    source: 'Lịch sử Hành chính Thành phố Hồ Chí Minh'
+    title: 'H?p nh?t huy?n C? Chi tr?c thu?c TP. H? Ch� Minh',
+    description: 'Sau ng�y 30/4/1975 th?ng nh?t non s�ng, qu?n Ph� H�a (B�nh Duong) v� qu?n C? Chi (H?u Nghia) h?p nh?t th�nh huy?n C? Chi tr?c thu?c TP.HCM. X� An Nhon T�y ch�nh th?c l� don v? h�nh ch�nh c?p x� c?a TP.HCM, bu?c v�o c�ng cu?c r� ph� bom m�n v� ki?n thi?t qu� huong.',
+    source: 'L?ch s? H�nh ch�nh Th�nh ph? H? Ch� Minh'
   },
   {
     year: '1993 - 1995',
-    title: 'Khánh thành Đền tưởng niệm liệt sĩ Bến Dược',
-    description: 'Công trình lịch sử - văn hóa - tâm linh quy mô lớn được khởi công xây dựng và long trọng khánh thành tại ấp Phú Hiệp, xã An Nhơn Tây, đời đời khắc ghi danh tính 44.752 anh hùng liệt sĩ đã hy sinh vì nền độc lập, tự do của Tổ quốc.',
-    source: 'Khu Di tích Lịch sử Địa đạo Bến Dược'
+    title: 'Kh�nh th�nh �?n tu?ng ni?m li?t si B?n Du?c',
+    description: 'C�ng tr�nh l?ch s? - van h�a - t�m linh quy m� l?n du?c kh?i c�ng x�y d?ng v� long tr?ng kh�nh th�nh t?i ?p Ph� Hi?p, x� An Nhon T�y, d?i d?i kh?c ghi danh t�nh 44.752 anh h�ng li?t si d� hy sinh v� n?n d?c l?p, t? do c?a T? qu?c.',
+    source: 'Khu Di t�ch L?ch s? �?a d?o B?n Du?c'
   },
   {
     year: '23/12/2015',
-    title: 'Xếp hạng Di tích Quốc gia Đặc biệt',
-    description: 'Thủ tướng Chính phủ ký Quyết định số 2367/QĐ-TTg xếp hạng Di tích lịch sử Địa đạo Củ Chi (với trung tâm bảo tồn trọng điểm là Địa đạo Bến Dược - An Nhơn Tây) là Di tích Quốc gia Đặc biệt, khẳng định giá trị lịch sử và quân sự vô giá.',
-    source: 'Quyết định số 2367/QĐ-TTg của Thủ tướng Chính phủ'
+    title: 'X?p h?ng Di t�ch Qu?c gia �?c bi?t',
+    description: 'Th? tu?ng Ch�nh ph? k� Quy?t d?nh s? 2367/Q�-TTg x?p h?ng Di t�ch l?ch s? �?a d?o C? Chi (v?i trung t�m b?o t?n tr?ng di?m l� �?a d?o B?n Du?c - An Nhon T�y) l� Di t�ch Qu?c gia �?c bi?t, kh?ng d?nh gi� tr? l?ch s? v� qu�n s? v� gi�.',
+    source: 'Quy?t d?nh s? 2367/Q�-TTg c?a Th? tu?ng Ch�nh ph?'
   },
   {
     year: '2020',
-    title: 'Đạt chuẩn Xã Nông thôn mới nâng cao',
-    description: 'Xã An Nhơn Tây được UBND TP.HCM công nhận đạt chuẩn Xã Nông thôn mới nâng cao. Cơ sở hạ tầng giao thông nhựa hóa đồng bộ, trường học trạm y tế chuẩn hóa, đời sống vật chất và tinh thần của người dân được nâng cao toàn diện.',
-    source: 'Quyết định công nhận của UBND Thành phố Hồ Chí Minh'
+    title: '�?t chu?n X� N�ng th�n m?i n�ng cao',
+    description: 'X� An Nhon T�y du?c UBND TP.HCM c�ng nh?n d?t chu?n X� N�ng th�n m?i n�ng cao. Co s? h? t?ng giao th�ng nh?a h�a d?ng b?, tru?ng h?c tr?m y t? chu?n h�a, d?i s?ng v?t ch?t v� tinh th?n c?a ngu?i d�n du?c n�ng cao to�n di?n.',
+    source: 'Quy?t d?nh c�ng nh?n c?a UBND Th�nh ph? H? Ch� Minh'
   },
   {
     year: '11/11/2022',
-    title: 'Ra mắt Không gian VH Hồ Chí Minh tại Chùa Hoằng Linh',
-    description: 'Chùa Hoằng Linh (ấp Chợ Củ, xã An Nhơn Tây) là một trong những cơ sở Phật giáo đầu tiên trên địa bàn TP.HCM ra mắt Không gian văn hóa Hồ Chí Minh, lan tỏa sâu rộng tinh thần đại đoàn kết dân tộc, gắn kết đạo pháp với tình yêu Tổ quốc.',
-    source: 'Báo Quân khu 7 & Báo Giác Ngộ TP.HCM'
+    title: 'Ra m?t Kh�ng gian VH H? Ch� Minh t?i Ch�a Ho?ng Linh',
+    description: 'Ch�a Ho?ng Linh (?p Ch? C?, x� An Nhon T�y) l� m?t trong nh?ng co s? Ph?t gi�o d?u ti�n tr�n d?a b�n TP.HCM ra m?t Kh�ng gian van h�a H? Ch� Minh, lan t?a s�u r?ng tinh th?n d?i do�n k?t d�n t?c, g?n k?t d?o ph�p v?i t�nh y�u T? qu?c.',
+    source: 'B�o Qu�n khu 7 & B�o Gi�c Ng? TP.HCM'
   },
   {
     year: '2024 - 2025',
-    title: 'Nghị quyết thành lập Xã An Nhơn Tây mới sáp nhập 3 xã',
-    description: 'Thực hiện Nghị quyết số 1685/NQ-UBTVQH15 của Ủy ban Thường vụ Quốc hội về sắp xếp ĐVHC cấp xã tại TP.HCM, chính thức hợp nhất toàn diện 3 xã An Nhơn Tây, An Phú và Phú Mỹ Hưng thành Xã An Nhơn Tây mới với diện tích 77,70 km², dân số 40.896 người và 14 ấp, mở ra không gian phát triển đột phá.',
-    source: 'Nghị quyết số 1685/NQ-UBTVQH15 & Đề án sắp xếp ĐVHC của UBND TP.HCM'
+    title: 'Ngh? quy?t th�nh l?p X� An Nhon T�y m?i s�p nh?p 3 x�',
+    description: 'Th?c hi?n Ngh? quy?t s? 1685/NQ-UBTVQH15 c?a ?y ban Thu?ng v? Qu?c h?i v? s?p x?p �VHC c?p x� t?i TP.HCM, ch�nh th?c h?p nh?t to�n di?n 3 x� An Nhon T�y, An Ph� v� Ph� M? Hung th�nh X� An Nhon T�y m?i v?i di?n t�ch 77,70 km�, d�n s? 40.896 ngu?i v� 14 ?p, m? ra kh�ng gian ph�t tri?n d?t ph�.',
+    source: 'Ngh? quy?t s? 1685/NQ-UBTVQH15 & �? �n s?p x?p �VHC c?a UBND TP.HCM'
   }
 ];
 
 export const CUCHI_STATS = {
-  area: "434,77 km²",
-  population: "Gần 500.000 người (Theo Niên giám thống kê TP.HCM)",
-  administrativeUnits: "1 Thị trấn An Nhơn Tây và 20 xã ngoại thành",
-  tunnelLength: "Hơn 250 km đường hầm dưới lòng đất",
-  martyrsHonored: "44.752 Anh hùng Liệt sĩ được ghi danh tại Đền Bến Dược",
-  heroicTitle: "Đất Thép Thành Đồng (Phong tặng 17/9/1967)",
-  specialNationalMonument: "Di tích Quốc gia đặc biệt (Quyết định năm 2015)",
+  area: "434,77 km�",
+  population: "G?n 500.000 ngu?i (Theo Ni�n gi�m th?ng k� TP.HCM)",
+  administrativeUnits: "1 Th? tr?n An Nhon T�y v� 20 x� ngo?i th�nh",
+  tunnelLength: "Hon 250 km du?ng h?m du?i l�ng d?t",
+  martyrsHonored: "44.752 Anh h�ng Li?t si du?c ghi danh t?i �?n B?n Du?c",
+  heroicTitle: "�?t Th�p Th�nh �?ng (Phong t?ng 17/9/1967)",
+  specialNationalMonument: "Di t�ch Qu?c gia d?c bi?t (Quy?t d?nh nam 2015)",
 };
