@@ -59,15 +59,20 @@ export function VideoSection() {
     const v = videoRef.current;
     if (!v) return;
 
+    const syncDuration = () => {
+      if (isFinite(v.duration) && v.duration > 0) {
+        setDuration(v.duration);
+      }
+    };
+
     const onTimeUpdate = () => {
       if (!isDraggingProgress) setCurrentTime(v.currentTime);
-      // Buffered
-      if (v.buffered.length > 0) {
+      syncDuration();
+      if (v.buffered.length > 0 && isFinite(v.duration) && v.duration > 0) {
         setBuffered((v.buffered.end(v.buffered.length - 1) / v.duration) * 100);
       }
     };
-    const onDuration = () => setDuration(v.duration);
-    const onPlay = () => { setPlaying(true); setStarted(true); };
+    const onPlay = () => { setPlaying(true); setStarted(true); syncDuration(); };
     const onPause = () => setPlaying(false);
     const onEnded = () => { setPlaying(false); setShowControls(true); };
     const onVolumeChange = () => {
@@ -78,9 +83,15 @@ export function VideoSection() {
       setIsFullscreen(!!document.fullscreenElement);
     };
 
+    if (v.readyState >= 1) {
+      syncDuration();
+    }
+
     v.addEventListener("timeupdate", onTimeUpdate);
-    v.addEventListener("loadedmetadata", onDuration);
-    v.addEventListener("durationchange", onDuration);
+    v.addEventListener("loadedmetadata", syncDuration);
+    v.addEventListener("loadeddata", syncDuration);
+    v.addEventListener("durationchange", syncDuration);
+    v.addEventListener("canplay", syncDuration);
     v.addEventListener("play", onPlay);
     v.addEventListener("pause", onPause);
     v.addEventListener("ended", onEnded);
@@ -89,8 +100,10 @@ export function VideoSection() {
 
     return () => {
       v.removeEventListener("timeupdate", onTimeUpdate);
-      v.removeEventListener("loadedmetadata", onDuration);
-      v.removeEventListener("durationchange", onDuration);
+      v.removeEventListener("loadedmetadata", syncDuration);
+      v.removeEventListener("loadeddata", syncDuration);
+      v.removeEventListener("durationchange", syncDuration);
+      v.removeEventListener("canplay", syncDuration);
       v.removeEventListener("play", onPlay);
       v.removeEventListener("pause", onPause);
       v.removeEventListener("ended", onEnded);
