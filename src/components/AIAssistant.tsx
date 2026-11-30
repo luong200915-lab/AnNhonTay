@@ -31,18 +31,18 @@ interface AIAssistantProps {
 const INITIAL_GREETING: AIChatMessage = {
   id: 'welcome',
   sender: 'assistant',
-  text: 'Xin chào! Mình là trợ lý AI chuyên tìm hiểu về xã An Nhơn Tây và huyện Củ Chi trước đây. Bạn có thể hỏi mình về lịch sử, văn hóa, địa lý, địa đạo, các địa điểm tham quan, con người và nhiều chủ đề khác liên quan đến Củ Chi.',
+  text: 'Xin chào! Mình là Trợ lý AI thông tin, lịch sử, văn hóa, địa lý và đời sống xã An Nhơn Tây (TP. Hồ Chí Minh). Bạn có thể hỏi mình từ tổng quan đến chuyên sâu về quá trình hình thành xã, 14 ấp, di tích Bến Dược, Không gian Văn hóa Hồ Chí Minh, địa lý – thiên nhiên, làng nghề, đời sống và định hướng phát triển địa phương.',
   timestamp: 'Vừa xong',
-  sources: ['Cổng thông tin UBND Huyện Củ Chi', 'Ban Quản lý Di tích Địa đạo Củ Chi']
+  sources: ['Cổng thông tin UBND Xã An Nhơn Tây', 'UBND Thành phố Hồ Chí Minh', 'Ban Quản lý Di tích Địa đạo Củ Chi']
 };
 
 const SUGGESTED_QUESTIONS = [
-  'An Nhơn Tây được hình thành từ những đơn vị hành chính nào?',
-  'Địa đạo Củ Chi có ý nghĩa gì trong kháng chiến?',
-  'Những địa điểm lịch sử nổi bật ở Củ Chi là gì?',
-  'Văn hóa và đời sống của người dân Củ Chi có gì đặc trưng?',
-  'Những đặc sản nổi tiếng của vùng đất Củ Chi là gì?',
-  'Hãy giúp tôi soạn bài thuyết trình về Củ Chi.'
+  'Xã An Nhơn Tây hiện nay được hình thành như thế nào?',
+  'Những địa danh lịch sử nào gắn với xã An Nhơn Tây?',
+  'Không gian văn hóa Hồ Chí Minh tại xã An Nhơn Tây có ý nghĩa gì?',
+  'An Nhơn Tây có những đặc điểm địa lý và thiên nhiên nào?',
+  'Đời sống, làng nghề và văn hóa người dân An Nhơn Tây có gì đặc trưng?',
+  'Phân tích tiềm năng du lịch và phát triển của xã An Nhơn Tây.'
 ];
 
 export const AIAssistant: React.FC<AIAssistantProps> = ({
@@ -258,7 +258,7 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
               )}
             </div>
             <span className="text-[10px] font-mono text-[#FAF6ED]/75">
-              Mô hình trí tuệ nhân tạo • Lịch sử & Văn hóa
+              Chuyên sâu Xã An Nhơn Tây • Lịch sử, Văn hóa & Đời sống
             </span>
           </div>
         </div>
@@ -475,7 +475,7 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
             <RefreshCw className="w-4 h-4 animate-spin text-[#C76B45]" />
             <div className="flex flex-col">
               <span className="font-bold">{loadingStatus}</span>
-              <span className="text-[10px] text-[#352C24]/70">Tra cứu tri thức Củ Chi & tổng hợp ngôn ngữ</span>
+              <span className="text-[10px] text-[#352C24]/70">Tra cứu tri thức Xã An Nhơn Tây & tổng hợp ngôn ngữ</span>
             </div>
           </div>
         )}
@@ -529,7 +529,7 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
           onKeyDown={handleKeyDown}
           placeholder={
             isConfigured()
-              ? 'Hỏi về lịch sử, địa đạo, địa lý, ẩm thực Huyện Củ Chi... (Enter để gửi)'
+              ? 'Hỏi về lịch sử, địa lý, di tích, văn hóa, đời sống Xã An Nhơn Tây... (Enter để gửi)'
               : 'Nhập API Key (nhấn 🔑) rồi đặt câu hỏi...'
           }
           disabled={isLoading}

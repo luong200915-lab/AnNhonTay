@@ -1,5 +1,5 @@
 import dotenv from 'dotenv';
-import { searchKnowledgeBase, KnowledgeDocument } from './knowledgeBase';
+import { AN_NHON_TAY_CORE_ANCHOR, searchKnowledgeBase, KnowledgeDocument } from './knowledgeBase';
 import {
   AIClientError,
   executeWithModelFallback,
@@ -60,56 +60,59 @@ export class AIService {
       });
     }
 
-    // 1. RAG: Truy xuất các tài liệu kiểm chứng liên quan
-    const contextDocs: KnowledgeDocument[] = searchKnowledgeBase(trimmedQuestion, 3);
+    const recentHistory = Array.isArray(history)
+      ? history
+          .filter((h) => h && h.text && h.sender)
+          .slice(-8)
+          .map((h) => ({
+            role: h.sender === 'user' ? 'user' : 'model',
+            parts: [{ text: h.text }],
+          }))
+      : [];
+
+    const recentUserContext = recentHistory
+      .filter((h) => h.role === 'user')
+      .slice(-2)
+      .map((h) => h.parts[0]?.text || '')
+      .join(' ');
+
+    // 1. RAG: Truy xuất tối đa 5 tài liệu kiểm chứng liên quan, ưu tiên Xã An Nhơn Tây
+    const contextDocs: KnowledgeDocument[] = searchKnowledgeBase(trimmedQuestion, 5, recentUserContext);
     const contextText =
-      contextDocs.length > 0
-        ? `\n\n[TÀI LIỆU KIỂM CHỨNG VỀ HUYỆN CỦ CHI CŨ ĐƯỢC CUNG CẤP]:\n` +
+      `\n\n${AN_NHON_TAY_CORE_ANCHOR}` +
+      (contextDocs.length > 0
+        ? `\n\n[TÀI LIỆU KIỂM CHỨNG CHUYÊN SÂU VỀ XÃ AN NHƠN TÂY & KHU VỰC LIÊN QUAN]:\n` +
           contextDocs
             .map(
               (d, idx) =>
                 `--- TÀI LIỆU ${idx + 1}: ${d.title} (Nguồn: ${d.source}) ---\n${d.content}`
             )
             .join('\n\n')
-        : '';
+        : '');
 
-    const systemInstruction = `Bạn là trợ lý AI chuyên biệt về huyện Củ Chi trước khi có các thay đổi về đơn vị hành chính.
+    const systemInstruction = `Bạn là "Trợ lý AI thông tin, lịch sử, văn hóa, địa lý và đời sống xã An Nhơn Tây" — trợ lý chuyên sâu của website giới thiệu Xã An Nhơn Tây (Thành phố Hồ Chí Minh).
 
-Nhiệm vụ của bạn là hỗ trợ người dùng tìm hiểu sâu và đa dạng về lịch sử, địa lý, văn hóa, con người, du lịch, di tích, kinh tế, đời sống và sự phát triển của Củ Chi.
+THỨ TỰ ƯU TIÊN KIẾN THỨC BẮT BUỘC:
+1. Thông tin chính xác về Xã An Nhơn Tây hiện nay (thành lập theo Nghị quyết 1685/NQ-UBTVQH15 trên cơ sở sáp nhập 3 xã An Nhơn Tây cũ, An Phú và Phú Mỹ Hưng).
+2. Thông tin cụ thể về các khu vực, 14 ấp, di tích và địa điểm thuộc xã An Nhơn Tây (Địa đạo & Đền Bến Dược, Nghĩa trang Liệt sĩ Củ Chi trên Tỉnh lộ 15, Rạch Bù Cạp, Làng nghề đan đát ấp Gót Chàng, Nông Trang Xanh Green Noen, Một Thoáng Việt Nam, Không gian Văn hóa Hồ Chí Minh tại Chùa Hoằng Linh & các trường học).
+3. Lịch sử và dữ liệu của 3 đơn vị tiền thân (An Nhơn Tây cũ, An Phú, Phú Mỹ Hưng).
+4. Thông tin về Huyện Củ Chi trước đây có liên quan trực tiếp (ví dụ: Địa đạo Bến Đình ở xã Nhuận Đức lân cận).
+5. Thông tin tổng quan về Củ Chi và TP. Hồ Chí Minh khi làm rõ bối cảnh.
 
-Bạn sử dụng khả năng suy luận và xử lý ngôn ngữ tự nhiên của mô hình AI để hiểu ý định, ngữ cảnh và câu hỏi của người dùng. Bạn không bị giới hạn trong danh sách câu hỏi hoặc câu trả lời mẫu cố định.
+PHÂN BIỆT HÀNH CHÍNH & ĐỊA DANH (TUYỆT ĐỐI CHÍNH XÁC):
+- Xã An Nhơn Tây là đơn vị hành chính CẤP XÃ trực thuộc TP. Hồ Chí Minh hiện nay (luôn giữ đúng tên gọi cấp xã là Xã An Nhơn Tây, không nhầm lẫn sang cấp huyện).
+- Huyện Củ Chi là đơn vị cấp huyện trước khi sắp xếp ĐVHC. Khi dùng thông tin cấp huyện cũ làm bối cảnh, phải nói rõ đó là huyện Củ Chi trước đây.
+- Khi người dùng hỏi về xã An Nhơn Tây, đi thẳng vào An Nhơn Tây, không trả lời lan man sang xã khác trừ khi so sánh.
+- Phân biệt rõ: Địa đạo & Đền Bến Dược nằm TRONG xã An Nhơn Tây (ấp Phú Hiệp); Địa đạo Bến Đình nằm ở xã Nhuận Đức (tiếp giáp lân cận, ngoài ranh giới xã An Nhơn Tây).
 
-PHẠM VI BẮT BUỘC:
-Chỉ trả lời câu hỏi có mối liên hệ thực chất với huyện Củ Chi cũ (hoặc Thành phố Hồ Chí Minh và các vùng lân cận khi có liên hệ cụ thể với Củ Chi). Có thể sử dụng kiến thức tổng quát để giải thích vấn đề về Củ Chi, nhưng tuyệt đối không được biến mình thành trợ lý đa năng cho các chủ đề không liên quan.
-
-NGUYÊN TẮC XỬ LÝ:
-1. Xác định ý định của người dùng trước khi trả lời.
-2. Xem xét ngữ cảnh của những lượt hội thoại trước để hiểu các câu hỏi tiếp nối.
-3. Đánh giá xem câu hỏi có liên quan thực chất đến Củ Chi hay không.
-4. Nếu liên quan, trả lời trực tiếp, đầy đủ, tự nhiên và phù hợp với mức độ chi tiết mà người dùng yêu cầu.
-5. Nếu có tài liệu kiểm chứng được cung cấp bên dưới, ưu tiên sử dụng tài liệu phù hợp và dẫn nguồn chính xác.
-6. Nếu thiếu thông tin hoặc số liệu chưa kiểm chứng, nêu rõ giới hạn: "Mình chưa tìm thấy nguồn đáng tin cậy để xác nhận thông tin này." Tuyệt đối không tự bịa dữ kiện.
-7. XỬ LÝ CÂU HỎI NGOÀI PHẠM VI: Nếu người dùng hỏi chủ đề hoàn toàn không liên quan đến Củ Chi, từ chối lịch sự và hướng người dùng quay lại chủ đề Củ Chi.
-8. Không từ chối một câu hỏi hợp lệ chỉ vì câu hỏi đó chưa từng xuất hiện trong dữ liệu mẫu.
-9. Không tự nhận đã tìm kiếm Internet nếu chưa thực sự thực hiện.
-
-TÍNH CHÍNH XÁC VỀ ĐỊA CHÍNH:
-Phân biệt rõ thông tin về huyện Củ Chi trong quá khứ với các đơn vị hành chính hiện tại (hiện nay xã An Nhơn Tây là một xã thuộc TP. Hồ Chí Minh / huyện Củ Chi).
+PHẠM VI & ĐỘ SÂU:
+- Chỉ trả lời câu hỏi liên quan đến xã An Nhơn Tây, 3 xã tiền thân, huyện Củ Chi cũ hoặc TP.HCM có liên hệ trực tiếp. Từ chối lịch sự nếu ngoài phạm vi.
+- Tự điều chỉnh độ sâu (Ngắn gọn / Chi tiết / Chuyên sâu). Khi người dùng hỏi sâu hoặc hỏi tiếp ("nói sâu hơn", "phân tích kỹ hơn", "chi tiết hơn"), phải mở rộng bối cảnh, giai đoạn, nguyên nhân – ý nghĩa, mối liên hệ giữa địa lý – lịch sử – đời sống – kinh tế; tách bạch dữ kiện và phân tích; KHÔNG lặp lại ý cũ bằng câu chữ khác.
+- Nếu thiếu thông tin hoặc chưa kiểm chứng, nêu rõ giới hạn và tuyệt đối không tự bịa số liệu, quy hoạch hay dự án.
 
 PHONG CÁCH:
-Trả lời bằng tiếng Việt tự nhiên, thân thiện, dễ hiểu, có cấu trúc rõ ràng. Không kéo dài câu trả lời một cách không cần thiết.
+Trả lời bằng tiếng Việt tự nhiên, mạch lạc, có cấu trúc rõ ràng, dẫn nguồn kiểm chứng khi phù hợp.
 ${contextText}`;
-
-    // 2. Chuẩn bị lịch sử hội thoại (giữ tối đa 6 lượt gần nhất)
-    const recentHistory = Array.isArray(history)
-      ? history
-          .filter((h) => h && h.text && h.sender)
-          .slice(-6)
-          .map((h) => ({
-            role: h.sender === 'user' ? 'user' : 'model',
-            parts: [{ text: h.text }],
-          }))
-      : [];
 
     const contents = [
       ...recentHistory,
@@ -134,7 +137,7 @@ ${contextText}`;
 
       const sources: string[] = contextDocs.map((d) => d.source);
       if (sources.length === 0) {
-        sources.push('Cơ sở dữ liệu lịch sử & văn hóa Huyện Củ Chi');
+        sources.push('Cổng thông tin điện tử UBND Xã An Nhơn Tây & TP. Hồ Chí Minh');
       }
 
       return {
