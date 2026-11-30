@@ -13,7 +13,13 @@ import {
   HelpCircle,
 } from 'lucide-react';
 import { AIChatMessage, LocationPoint } from '../types';
-import { generateAnswer, isConfigured, getApiKey, setUserApiKey } from '../utils/aiClient';
+import {
+  generateAnswer,
+  isConfigured,
+  setUserApiKey,
+  AIClientError,
+} from '../utils/aiClient';
+import { sanitizeSecretText } from '../utils/geminiModelManager';
 
 interface AIAssistantProps {
   locations: LocationPoint[];
@@ -48,6 +54,7 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
   const [messages, setMessages] = useState<AIChatMessage[]>([INITIAL_GREETING]);
   const [inputQuestion, setInputQuestion] = useState('');
   const [isLoading, setIsLoading] = useState(false);
+  const [loadingStatus, setLoadingStatus] = useState('Trợ lý AI đang xử lý...');
   const [lastFailedQuestion, setLastFailedQuestion] = useState<string | null>(null);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
   const [copiedMessageId, setCopiedMessageId] = useState<string | null>(null);
@@ -128,13 +135,17 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
 
     const newHistory = [...messages, userMsg];
     setMessages(newHistory);
+    setLoadingStatus('Đang kết nối trợ lý AI...');
     setIsLoading(true);
 
     try {
-      const result = await generateAnswer(
-        q,
-        messages.map((m) => ({ sender: m.sender, text: m.text }))
-      );
+      const cleanHistory = messages
+        .filter((m) => !m.isDeclined && !m.id.startsWith('error-'))
+        .map((m) => ({ sender: m.sender, text: m.text }));
+
+      const result = await generateAnswer(q, cleanHistory, {
+        onStatusChange: (status) => setLoadingStatus(status),
+      });
 
       let relatedLoc: { name: string; id: string } | undefined;
       const answerText = result.reply || '';
@@ -161,18 +172,23 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
 
       setMessages((prev) => [...prev, botMsg]);
     } catch (err: any) {
-      console.error('Lỗi khi gọi AI:', err);
-      const isConfigErr = err?.message?.includes('CONFIG_REQUIRED');
-      if (isConfigErr) setShowConfigGuide(true);
+      console.error('Lỗi khi gọi AI:', sanitizeSecretText(err?.message || 'Unknown error'));
+      const isAuthOrConfigErr =
+        err instanceof AIClientError &&
+        (err.code === 'CONFIG_REQUIRED' || err.code === 'UNAUTHENTICATED' || err.code === 'PERMISSION_DENIED');
+      if (isAuthOrConfigErr) setShowConfigGuide(true);
 
-      const errText = err?.message || 'Không thể kết nối đến AI. Vui lòng kiểm tra lại API Key hoặc kết nối mạng.';
+      const errText =
+        err instanceof AIClientError
+          ? err.userMessage
+          : 'Hệ thống Trợ lý AI đang tạm thời gián đoạn kết nối. Câu hỏi của bạn vẫn được giữ nguyên, vui lòng thử lại sau ít giây.';
       setErrorMessage(errText);
       setLastFailedQuestion(q);
 
       const errorMsg: AIChatMessage = {
         id: `error-${Date.now()}`,
         sender: 'assistant',
-        text: `⚠️ **Không thể hoàn thành câu trả lời:**\n\n${errText}`,
+        text: `⚠️ **Thông báo từ Trợ lý AI:**\n\n${errText}`,
         timestamp: new Date().toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' }),
         isDeclined: true
       };
@@ -458,7 +474,7 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
           <div className="flex items-center gap-2.5 text-xs text-[#243D2B] font-mono bg-[#F2E8D5] p-3.5 rounded-2xl max-w-xs border border-[#243D2B]/10 shadow-sm animate-pulse">
             <RefreshCw className="w-4 h-4 animate-spin text-[#C76B45]" />
             <div className="flex flex-col">
-              <span className="font-bold">Trợ lý AI đang xử lý...</span>
+              <span className="font-bold">{loadingStatus}</span>
               <span className="text-[10px] text-[#352C24]/70">Tra cứu tri thức Củ Chi & tổng hợp ngôn ngữ</span>
             </div>
           </div>

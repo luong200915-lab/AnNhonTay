@@ -3,6 +3,7 @@ import { createServer as createViteServer } from 'vite';
 import dotenv from 'dotenv';
 import { aiService } from './server/aiService';
 import { syncDataToSource } from './server/syncDataService';
+import { AIClientError, sanitizeSecretText } from './src/utils/geminiModelManager';
 
 dotenv.config();
 
@@ -15,8 +16,8 @@ app.use(express.json({ limit: '50mb' }));
 app.get('/api/ai-status', (_req, res) => {
   res.json({
     configured: aiService.isConfigured(),
-    provider: 'Google Gemini AI (Real LLM)',
-    model: 'gemini-3.5-flash'
+    provider: 'Google Gemini AI (Auto-Discovery & Fallback)',
+    model: aiService.getActiveModelLabel()
   });
 });
 
@@ -74,27 +75,26 @@ app.post('/api/ai-chat', async (req, res) => {
     const result = await aiService.generateAnswer(question, history);
     return res.json(result);
   } catch (err: any) {
-    console.error('Lỗi khi xử lý yêu cầu AI:', err?.message || err);
+    console.error('Lỗi khi xử lý yêu cầu AI:', sanitizeSecretText(err?.message || String(err)));
 
-    const errorMessage = err?.message || 'Đã xảy ra lỗi không xác định khi kết nối với mô hình AI.';
-
-    let statusCode = 500;
-    let errorCode = 'API_ERROR';
-
-    if (errorMessage.includes('RATE_LIMIT')) {
-      statusCode = 429;
-      errorCode = 'RATE_LIMIT';
-    } else if (errorMessage.includes('TIMEOUT')) {
-      statusCode = 504;
-      errorCode = 'TIMEOUT';
-    } else if (errorMessage.includes('INVALID_API_KEY')) {
-      statusCode = 401;
-      errorCode = 'INVALID_API_KEY';
+    if (err instanceof AIClientError) {
+      const statusMap: Record<string, number> = {
+        CONFIG_REQUIRED: 503,
+        UNAUTHENTICATED: 401,
+        PERMISSION_DENIED: 403,
+        INVALID_ARGUMENT: 400,
+        RATE_LIMIT: 429,
+        TIMEOUT: 504,
+      };
+      return res.status(statusMap[err.code] || 503).json({
+        error: err.code,
+        message: err.userMessage,
+      });
     }
 
-    return res.status(statusCode).json({
-      error: errorCode,
-      message: errorMessage
+    return res.status(503).json({
+      error: 'SERVICE_UNAVAILABLE',
+      message: 'Hệ thống Trợ lý AI đang tạm thời gián đoạn phản hồi. Vui lòng thử lại sau ít giây.',
     });
   }
 });

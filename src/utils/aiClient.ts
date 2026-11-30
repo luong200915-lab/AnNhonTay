@@ -1,10 +1,20 @@
 /**
- * Client-side AI Service cho GitHub Pages (static hosting).
- * Gọi trực tiếp Google Generative Language REST API từ trình duyệt.
- * Tích hợp cơ chế RAG (Retrieval-Augmented Generation) từ knowledgeBase.
+ * Client-side AI Service cho Trợ lý AI An Nhơn Tây.
+ * - Hỗ trợ Backend Proxy (VITE_AI_PROXY_URL hoặc /api/ai-chat khi chạy local Express) để bảo vệ API key.
+ * - Trên GitHub Pages (static hosting), gọi trực tiếp Google Generative Language REST API
+ *   qua header `x-goog-api-key` kèm cơ chế tự kiểm tra model, dự phòng (fallback) và tự phục hồi.
+ * - Tích hợp cơ chế RAG (Retrieval-Augmented Generation) từ knowledgeBase.
  */
 
 import { searchKnowledgeBase } from './knowledgeBase';
+import {
+  AIClientError,
+  executeWithModelFallback,
+  getFriendlyErrorMessage,
+  sanitizeSecretText,
+} from './geminiModelManager';
+
+export { AIClientError };
 
 export interface ChatMessageInput {
   sender: 'user' | 'assistant';
@@ -14,23 +24,56 @@ export interface ChatMessageInput {
 export interface AIResponseOutput {
   reply: string;
   sources: string[];
+  modelUsed?: string;
 }
 
-// Lấy API key: ưu tiên biến môi trường build-time (Vite), fallback localStorage
+export interface GenerateAnswerOptions {
+  onStatusChange?: (status: string) => void;
+}
+
+const PROXY_TIMEOUT_MS = 30000;
+
+function getProxyUrl(): string {
+  const configuredProxy = (import.meta.env.VITE_AI_PROXY_URL as string | undefined)?.trim();
+  if (configuredProxy) return configuredProxy.replace(/\/+$/, '');
+
+  // Khi chạy local Express dev server (`npm run dev`), ưu tiên gọi backend /api/ai-chat
+  if (import.meta.env.DEV && typeof window !== 'undefined') {
+    return '/api/ai-chat';
+  }
+  return '';
+}
+
+function getUserOverrideKey(): string {
+  try {
+    if (typeof localStorage === 'undefined') return '';
+    return (localStorage.getItem('gemini_api_key') || '').trim();
+  } catch {
+    return '';
+  }
+}
+
+// Lấy API key: ưu tiên khóa người dùng tự nhập (nếu có), sau đó đến biến môi trường build-time
 export function getApiKey(): string {
+  const userKey = getUserOverrideKey();
+  if (userKey && userKey.length >= 10) {
+    return userKey;
+  }
   const envKey = import.meta.env.VITE_GEMINI_API_KEY as string | undefined;
-  if (envKey && envKey.trim() && envKey !== 'YOUR_GEMINI_API_KEY') {
+  if (envKey && envKey.trim() && envKey !== 'YOUR_GEMINI_API_KEY' && envKey !== 'MY_GEMINI_API_KEY') {
     return envKey.trim();
   }
-  // Fallback: người dùng tự nhập trong session (lưu tạm localStorage)
-  return localStorage.getItem('gemini_api_key') || '';
+  return '';
 }
 
 export function setUserApiKey(key: string): void {
-  localStorage.setItem('gemini_api_key', key.trim());
+  if (typeof localStorage !== 'undefined') {
+    localStorage.setItem('gemini_api_key', key.trim());
+  }
 }
 
 export function isConfigured(): boolean {
+  if (getProxyUrl()) return true;
   const k = getApiKey();
   return Boolean(k && k.length > 10);
 }
@@ -53,80 +96,115 @@ NGUYÊN TẮC XỬ LÝ:
 8. Không từ chối câu hỏi hợp lệ chỉ vì chưa từng thấy trong dữ liệu mẫu.
 
 TÍNH CHÍNH XÁC VỀ ĐỊA CHÍNH:
-Phân biệt rõ thông tin về huyện Củ Chi trong quá khứ với các đơn vị hành chính hiện tại.
+Phân biệt rõ thông tin về huyện Củ Chi trong quá khứ với các đơn vị hành chính hiện tại (hiện nay xã An Nhơn Tây là một xã thuộc TP. Hồ Chí Minh / huyện Củ Chi).
 
 PHONG CÁCH:
 Trả lời bằng tiếng Việt tự nhiên, thân thiện, dễ hiểu, có cấu trúc rõ ràng (dùng gạch đầu dòng, danh sách khi cần). Không kéo dài câu trả lời một cách không cần thiết.`;
 
-// Danh sách model ưu tiên sử dụng (tự động chuyển sang model tiếp theo khi gặp lỗi/404/timeout)
-const MODEL_CANDIDATES = [
-  'gemini-2.0-flash',
-  'gemini-2.0-flash-lite',
-  'gemini-1.5-flash',
-  'gemini-1.5-flash-8b',
-];
-
-async function callGeminiREST(
-  model: string,
+async function callBackendProxy(
+  proxyUrl: string,
+  question: string,
+  history: ChatMessageInput[],
   systemPrompt: string,
-  contents: { role: string; parts: { text: string }[] }[],
-  apiKey: string
-): Promise<string> {
-  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
-
+  fallbackSources: string[]
+): Promise<AIResponseOutput | null> {
   const controller = new AbortController();
-  const timeoutId = setTimeout(() => controller.abort(), 45000);
+  const timer = setTimeout(() => controller.abort(), PROXY_TIMEOUT_MS);
 
   try {
-    const response = await fetch(endpoint, {
+    const res = await fetch(proxyUrl, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       signal: controller.signal,
-      body: JSON.stringify({
-        system_instruction: { parts: [{ text: systemPrompt }] },
-        contents,
-        generationConfig: {
-          temperature: 0.7,
-          maxOutputTokens: 2048,
-        }
-      })
+      body: JSON.stringify({ question, history, systemPrompt }),
     });
+    clearTimeout(timer);
 
-    clearTimeout(timeoutId);
-
-    if (!response.ok) {
-      const errBody = await response.text();
-      if (response.status === 429) throw new Error('RATE_LIMIT: Quá giới hạn tần suất gọi API (429). Vui lòng thử lại sau ít giây.');
-      if (response.status === 400) throw new Error(`INVALID_REQUEST (400): ${errBody.slice(0, 200)}`);
-      if (response.status === 403) throw new Error('INVALID_API_KEY: Khóa API không có quyền truy cập hoặc bị từ chối (403).');
-      if (response.status === 404) throw new Error(`MODEL_NOT_FOUND: Mô hình "${model}" không tồn tại hoặc không khả dụng (404).`);
-      throw new Error(`API_ERROR (${response.status}): ${errBody.slice(0, 200)}`);
+    if (!res.ok) {
+      // Nếu là dev proxy chưa cấu hình key hoặc route không tồn tại, trả null để fallback nếu có key client
+      if ((res.status === 404 || res.status === 503) && getApiKey()) {
+        return null;
+      }
+      if (res.status === 429) {
+        throw new AIClientError({
+          code: 'RATE_LIMIT',
+          httpStatus: 429,
+          retryableWithFallback: false,
+          technicalMessage: 'Proxy 429',
+          userMessage: getFriendlyErrorMessage('RATE_LIMIT'),
+        });
+      }
+      if (res.status === 401 || res.status === 403) {
+        throw new AIClientError({
+          code: 'UNAUTHENTICATED',
+          httpStatus: res.status,
+          retryableWithFallback: false,
+          technicalMessage: `Proxy auth error ${res.status}`,
+          userMessage: getFriendlyErrorMessage('UNAUTHENTICATED'),
+        });
+      }
+      throw new AIClientError({
+        code: 'SERVICE_UNAVAILABLE',
+        httpStatus: res.status,
+        retryableWithFallback: false,
+        technicalMessage: `Proxy HTTP ${res.status}`,
+        userMessage: getFriendlyErrorMessage('SERVICE_UNAVAILABLE'),
+      });
     }
 
-    const data = await response.json();
-    const text = data?.candidates?.[0]?.content?.parts?.[0]?.text;
-    if (!text) throw new Error('Mô hình không trả về nội dung hợp lệ.');
-    return text;
+    const data = await res.json();
+    if (data && typeof data.reply === 'string' && data.reply.trim()) {
+      const proxySources = Array.isArray(data.sources) && data.sources.length > 0 ? data.sources : fallbackSources;
+      return {
+        reply: data.reply,
+        sources: Array.from(new Set(proxySources)),
+        modelUsed: typeof data.modelUsed === 'string' ? data.modelUsed : undefined,
+      };
+    }
+    return null;
   } catch (err: any) {
-    clearTimeout(timeoutId);
-    if (err.name === 'AbortError') {
-      throw new Error('TIMEOUT: Quá thời gian chờ phản hồi từ AI (45 giây). Vui lòng thử lại.');
+    clearTimeout(timer);
+    if (err instanceof AIClientError) throw err;
+    // Khi chạy dev local nhưng backend không bật hoặc không khả dụng, fallback sang key nếu có
+    if (getApiKey()) return null;
+    if (err?.name === 'AbortError') {
+      throw new AIClientError({
+        code: 'TIMEOUT',
+        retryableWithFallback: false,
+        technicalMessage: 'Proxy timeout',
+        userMessage: getFriendlyErrorMessage('TIMEOUT'),
+      });
     }
-    throw err;
+    throw new AIClientError({
+      code: 'NETWORK_ERROR',
+      retryableWithFallback: false,
+      technicalMessage: sanitizeSecretText(err?.message || 'Proxy network error'),
+      userMessage: getFriendlyErrorMessage('NETWORK_ERROR'),
+    });
   }
 }
 
 export async function generateAnswer(
   question: string,
-  history: ChatMessageInput[] = []
+  history: ChatMessageInput[] = [],
+  options?: GenerateAnswerOptions
 ): Promise<AIResponseOutput> {
-  const apiKey = getApiKey();
-  if (!apiKey) {
-    throw new Error('CONFIG_REQUIRED: Chưa cấu hình Gemini API Key. Vui lòng nhấn biểu tượng 🔑 để nhập API Key.');
+  const trimmedQuestion = question.trim();
+  if (!trimmedQuestion) {
+    throw new AIClientError({
+      code: 'INVALID_ARGUMENT',
+      retryableWithFallback: false,
+      technicalMessage: 'Empty question',
+      userMessage: 'Vui lòng nhập câu hỏi trước khi gửi.',
+    });
   }
 
-  const trimmedQuestion = question.trim();
-  if (!trimmedQuestion) throw new Error('Câu hỏi trống không hợp lệ.');
+  // Chuẩn bị lịch sử hội thoại sạch (tối đa 6 lượt gần nhất)
+  const recentHistory = Array.isArray(history)
+    ? history
+        .filter((h) => h && h.text && h.sender)
+        .slice(-6)
+    : [];
 
   // RAG: Truy xuất tài liệu kiểm chứng từ knowledge base
   const contextDocs = searchKnowledgeBase(trimmedQuestion, 3);
@@ -139,46 +217,57 @@ export async function generateAnswer(
       : '';
 
   const fullSystemPrompt = SYSTEM_INSTRUCTION + contextText;
+  const fallbackSources = contextDocs.map((d) => d.source);
+  if (fallbackSources.length === 0) {
+    fallbackSources.push('Cơ sở dữ liệu lịch sử & văn hóa Huyện Củ Chi');
+  }
 
-  // Chuẩn bị lịch sử hội thoại (tối đa 6 lượt gần nhất)
-  const recentHistory = Array.isArray(history)
-    ? history
-        .filter((h) => h && h.text && h.sender)
-        .slice(-6)
-        .map((h) => ({
-          role: h.sender === 'user' ? 'user' : 'model',
-          parts: [{ text: h.text }]
-        }))
-    : [];
-
-  const contents = [
-    ...recentHistory,
-    { role: 'user', parts: [{ text: trimmedQuestion }] }
-  ];
-
-  let replyText = '';
-  let lastError: any = null;
-  for (const model of MODEL_CANDIDATES) {
-    try {
-      replyText = await callGeminiREST(model, fullSystemPrompt, contents, apiKey);
-      if (replyText) break;
-    } catch (err: any) {
-      lastError = err;
-      if (err?.message?.includes('INVALID_API_KEY')) {
-        throw err;
-      }
-      console.warn(`${model} thất bại (${err?.message}), thử model tiếp theo...`);
+  // 1. Nếu có Proxy Backend (và người dùng không tự nhập key riêng), ưu tiên gọi qua Proxy để bảo vệ API key
+  const proxyUrl = getProxyUrl();
+  const userOverrideKey = getUserOverrideKey();
+  if (proxyUrl && !userOverrideKey) {
+    options?.onStatusChange?.('Đang kết nối trợ lý AI...');
+    const proxyResult = await callBackendProxy(proxyUrl, trimmedQuestion, recentHistory, fullSystemPrompt, fallbackSources);
+    if (proxyResult) {
+      return proxyResult;
     }
   }
-  if (!replyText) {
-    throw lastError || new Error('Không thể kết nối đến mô hình AI. Vui lòng thử lại.');
+
+  // 2. Gọi trực tiếp từ trình duyệt qua cơ chế tự kiểm tra & tự chuyển model
+  const apiKey = getApiKey();
+  if (!apiKey) {
+    throw new AIClientError({
+      code: 'CONFIG_REQUIRED',
+      retryableWithFallback: false,
+      technicalMessage: 'API key missing',
+      userMessage: getFriendlyErrorMessage('CONFIG_REQUIRED'),
+    });
   }
 
-  const sources = contextDocs.map((d) => d.source);
-  if (sources.length === 0) sources.push('Cơ sở dữ liệu lịch sử & văn hóa Huyện Củ Chi');
+  const contents = [
+    ...recentHistory.map((h) => ({
+      role: h.sender === 'user' ? 'user' : 'model',
+      parts: [{ text: h.text }],
+    })),
+    { role: 'user', parts: [{ text: trimmedQuestion }] },
+  ];
+
+  const result = await executeWithModelFallback({
+    apiKey,
+    systemPrompt: fullSystemPrompt,
+    contents,
+    generationConfig: {
+      temperature: 0.7,
+      maxOutputTokens: 4096,
+    },
+    timeoutMs: 25000,
+    maxAttempts: 4,
+    onStatusChange: options?.onStatusChange,
+  });
 
   return {
-    reply: replyText,
-    sources: Array.from(new Set(sources))
+    reply: result.text,
+    sources: Array.from(new Set(fallbackSources)),
+    modelUsed: result.modelUsed,
   };
 }
