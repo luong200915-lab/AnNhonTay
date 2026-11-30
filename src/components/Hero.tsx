@@ -135,10 +135,9 @@ export const Hero: React.FC<HeroProps> = ({
               
               <h1
                 style={{ fontFamily: "Verdana, 'Be Vietnam Pro', 'Oswald', sans-serif" }}
-                className="anim-title w-full max-w-full text-[clamp(3rem,13vw,5rem)] sm:text-8xl md:text-9xl text-center font-bold tracking-tight text-white leading-[0.98] sm:leading-none mb-3 drop-shadow-[0_10px_20px_rgba(0,0,0,0.8)]"
+                className="anim-title w-full max-w-full text-[clamp(2rem,9vw,5rem)] sm:text-8xl md:text-9xl text-center font-bold tracking-tight text-white leading-[0.98] sm:leading-none mb-3 drop-shadow-[0_10px_20px_rgba(0,0,0,0.8)] whitespace-nowrap"
               >
-                <span className="block sm:inline">AN NHƠN</span>{" "}
-                <span className="block sm:inline">TÂY</span>
+                AN NHƠN TÂY
               </h1>
               <div className="anim-sub text-center text-xs md:text-sm font-mono uppercase tracking-[0.25em] text-[#FAF6ED] font-bold mb-6 drop-shadow-md">
                 DẤU ẤN LỊCH SỬ · SẮC MÀU VĂN HÓA
