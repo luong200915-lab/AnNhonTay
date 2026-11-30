@@ -112,7 +112,7 @@ export const Hero: React.FC<HeroProps> = ({
             muted
             loop
             playsInline
-            preload="auto"
+            preload="metadata"
             poster="/AnNhonTay/assets/aistudio/hero_img/lsdt.jpg"
           >
             <source src="/AnNhonTay/assets/aistudio/hero-background.mp4" type="video/mp4" />

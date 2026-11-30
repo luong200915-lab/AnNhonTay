@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect } from "react";
 import { Article } from "../types";
 import {
   X,
@@ -20,6 +20,17 @@ export const ArticleDetailModal: React.FC<ArticleDetailModalProps> = ({
   onClose,
   onViewOnMap,
 }) => {
+  // Hook phải đứng trước mọi early return (Rules of Hooks)
+  // Đóng modal khi nhấn ESC; không đăng ký khi article=null
+  useEffect(() => {
+    if (!article) return;
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose();
+    };
+    document.addEventListener('keydown', handleKeyDown);
+    return () => document.removeEventListener('keydown', handleKeyDown);
+  }, [article, onClose]);
+
   if (!article) return null;
 
   return (

@@ -1,4 +1,4 @@
-{
+﻿{
   "syncedAt": "2026-11-20T07:50:23.699Z",
   "articlesCount": 12,
   "locationsCount": 11,
@@ -41,7 +41,7 @@
           "id": "src-4",
           "name": "Cục Di sản Văn hóa Việt Nam",
           "organization": "Bộ Văn hóa, Thể thao và Du lịch",
-          "url": "http://dsvh.gov.vn",
+          "url": "https://dsvh.gov.vn",
           "publishDate": "2015-12-23",
           "verifiedDate": "2026-10-15",
           "supportedFacts": [
@@ -185,8 +185,8 @@
       "sources": [
         {
           "id": "src-1",
-          "name": "Cổng thông tin điện tử UBND Huyện An Nhơn Tây",
-          "organization": "Ủy ban Nhân dân Huyện An Nhơn Tây, TP. Hồ Chí Minh",
+          "name": "Cổng thông tin điện tử UBND Xã An Nhơn Tây",
+          "organization": "Ủy ban Nhân dân Xã An Nhơn Tây, Huyện Củ Chi, TP. Hồ Chí Minh",
           "url": "https://cuchi.hochiminhcity.gov.vn",
           "publishDate": "2026-01-15",
           "verifiedDate": "2026-10-18",
@@ -246,8 +246,8 @@
       "sources": [
         {
           "id": "src-1",
-          "name": "Cổng thông tin điện tử UBND Huyện An Nhơn Tây",
-          "organization": "Ủy ban Nhân dân Huyện An Nhơn Tây, TP. Hồ Chí Minh",
+          "name": "Cổng thông tin điện tử UBND Xã An Nhơn Tây",
+          "organization": "Ủy ban Nhân dân Xã An Nhơn Tây, Huyện Củ Chi, TP. Hồ Chí Minh",
           "url": "https://cuchi.hochiminhcity.gov.vn",
           "publishDate": "2026-01-15",
           "verifiedDate": "2026-10-18",
@@ -344,8 +344,8 @@
       "sources": [
         {
           "id": "src-1",
-          "name": "Cổng thông tin điện tử UBND Huyện An Nhơn Tây",
-          "organization": "Ủy ban Nhân dân Huyện An Nhơn Tây, TP. Hồ Chí Minh",
+          "name": "Cổng thông tin điện tử UBND Xã An Nhơn Tây",
+          "organization": "Ủy ban Nhân dân Xã An Nhơn Tây, Huyện Củ Chi, TP. Hồ Chí Minh",
           "url": "https://cuchi.hochiminhcity.gov.vn",
           "publishDate": "2026-01-15",
           "verifiedDate": "2026-10-18",
@@ -404,8 +404,8 @@
       "sources": [
         {
           "id": "src-1795156177354",
-          "name": "Cổng thông tin UBND Huyện An Nhơn Tây",
-          "organization": "UBND Huyện An Nhơn Tây",
+          "name": "Cổng thông tin UBND Xã An Nhơn Tây",
+          "organization": "UBND Xã An Nhơn Tây, Huyện Củ Chi",
           "url": "https://cuchi.hochiminhcity.gov.vn",
           "verifiedDate": "2026-11-20",
           "supportedFacts": [
@@ -448,8 +448,8 @@
       "sources": [
         {
           "id": "src-1794922324395",
-          "name": "Cổng thông tin UBND Huyện An Nhơn Tây",
-          "organization": "UBND Huyện An Nhơn Tây",
+          "name": "Cổng thông tin UBND Xã An Nhơn Tây",
+          "organization": "UBND Xã An Nhơn Tây, Huyện Củ Chi",
           "url": "https://cuchi.hochiminhcity.gov.vn",
           "verifiedDate": "2026-11-17",
           "supportedFacts": [
@@ -501,7 +501,7 @@
           "id": "src-4",
           "name": "Cục Di sản Văn hóa Việt Nam",
           "organization": "Bộ Văn hóa, Thể thao và Du lịch",
-          "url": "http://dsvh.gov.vn",
+          "url": "https://dsvh.gov.vn",
           "publishDate": "2015-12-23",
           "verifiedDate": "2026-10-15",
           "supportedFacts": [
@@ -583,15 +583,15 @@
       "fullDescription": "Tập trung hàng trăm hộ gia đình làm nghề tráng bánh truyền thống kết hợp công nghệ hiện đại. Du khách có thể tận mắt xem và thử tự tay tráng bánh.",
       "lat": 11.0542,
       "lng": 106.5925,
-      "address": "Tỉnh lộ 15, Xã Phú Hòa Đông, Huyện An Nhơn Tây, TP. Hồ Chí Minh",
+      "address": "Tỉnh lộ 15, Xã Phú Hòa Đông, Huyện Củ Chi, TP. Hồ Chí Minh",
       "coverImage": "/AnNhonTay/assets/aistudio/media_articles/media4.jpg",
       "openingHours": "06:00 – 18:00 hằng ngày",
       "ticketPrice": "Miễn phí tham quan lò bánh",
       "sources": [
         {
           "id": "src-1",
-          "name": "Cổng thông tin điện tử UBND Huyện An Nhơn Tây",
-          "organization": "Ủy ban Nhân dân Huyện An Nhơn Tây, TP. Hồ Chí Minh",
+          "name": "Cổng thông tin điện tử UBND Xã An Nhơn Tây",
+          "organization": "Ủy ban Nhân dân Xã An Nhơn Tây, Huyện Củ Chi, TP. Hồ Chí Minh",
           "url": "https://cuchi.hochiminhcity.gov.vn",
           "publishDate": "2026-01-15",
           "verifiedDate": "2026-10-18",
@@ -634,8 +634,8 @@
       "sources": [
         {
           "id": "src-1",
-          "name": "Cổng thông tin điện tử UBND Huyện An Nhơn Tây",
-          "organization": "Ủy ban Nhân dân Huyện An Nhơn Tây, TP. Hồ Chí Minh",
+          "name": "Cổng thông tin điện tử UBND Xã An Nhơn Tây",
+          "organization": "Ủy ban Nhân dân Xã An Nhơn Tây, Huyện Củ Chi, TP. Hồ Chí Minh",
           "url": "https://cuchi.hochiminhcity.gov.vn",
           "publishDate": "2026-01-15",
           "verifiedDate": "2026-10-18",
@@ -664,8 +664,8 @@
       "sources": [
         {
           "id": "src-1",
-          "name": "Cổng thông tin điện tử UBND Huyện An Nhơn Tây",
-          "organization": "Ủy ban Nhân dân Huyện An Nhơn Tây, TP. Hồ Chí Minh",
+          "name": "Cổng thông tin điện tử UBND Xã An Nhơn Tây",
+          "organization": "Ủy ban Nhân dân Xã An Nhơn Tây, Huyện Củ Chi, TP. Hồ Chí Minh",
           "url": "https://cuchi.hochiminhcity.gov.vn",
           "publishDate": "2026-01-15",
           "verifiedDate": "2026-10-18",
@@ -700,15 +700,15 @@
       "fullDescription": "Khu vực tập trung nhiều nhà vườn sinh thái thoáng mát đón gió sông, nơi du khách vừa thưởng thức trái chín vừa đắm chìm trong không gian thanh bình.",
       "lat": 11.0664,
       "lng": 106.6358,
-      "address": "Đường Sông Lu, Xã Trung An, Huyện An Nhơn Tây, TP. Hồ Chí Minh",
+      "address": "Đường Sông Lu, Xã Trung An, Huyện Củ Chi, TP. Hồ Chí Minh",
       "coverImage": "/AnNhonTay/assets/aistudio/media_articles/media7.jpg",
       "openingHours": "07:00 – 18:00",
       "ticketPrice": "30.000 – 50.000 VNĐ (tùy mùa vụ và nhà vườn)",
       "sources": [
         {
           "id": "src-1",
-          "name": "Cổng thông tin điện tử UBND Huyện An Nhơn Tây",
-          "organization": "Ủy ban Nhân dân Huyện An Nhơn Tây, TP. Hồ Chí Minh",
+          "name": "Cổng thông tin điện tử UBND Xã An Nhơn Tây",
+          "organization": "Ủy ban Nhân dân Xã An Nhơn Tây, Huyện Củ Chi, TP. Hồ Chí Minh",
           "url": "https://cuchi.hochiminhcity.gov.vn",
           "publishDate": "2026-01-15",
           "verifiedDate": "2026-10-18",
@@ -744,7 +744,7 @@
       "fullDescription": "Nơi phục vụ các món bò tơ luộc cuốn rau rừng, bò nướng y than hoa, lẩu bò tơ thơm lừng với chất lượng thịt bò mềm ngọt chuẩn vị truyền thống.",
       "lat": 10.9702,
       "lng": 106.5054,
-      "address": "Khu phố 2, Quốc lộ 22, Thị trấn An Nhơn Tây, Huyện An Nhơn Tây, TP. Hồ Chí Minh",
+      "address": "Khu phố 2, Quốc lộ 22, Thị trấn An Nhơn Tây, Huyện Củ Chi, TP. Hồ Chí Minh",
       "coverImage": "/AnNhonTay/assets/aistudio/media_articles/media8.jpg",
       "openingHours": "08:30 – 21:00 hằng ngày",
       "ticketPrice": "150.000 – 300.000 VNĐ / người",
@@ -783,8 +783,8 @@
       "sources": [
         {
           "id": "src-1",
-          "name": "Cổng thông tin điện tử UBND Huyện An Nhơn Tây",
-          "organization": "Ủy ban Nhân dân Huyện An Nhơn Tây, TP. Hồ Chí Minh",
+          "name": "Cổng thông tin điện tử UBND Xã An Nhơn Tây",
+          "organization": "Ủy ban Nhân dân Xã An Nhơn Tây, Huyện Củ Chi, TP. Hồ Chí Minh",
           "url": "https://cuchi.hochiminhcity.gov.vn",
           "publishDate": "2026-01-15",
           "verifiedDate": "2026-10-18",
@@ -826,8 +826,8 @@
       "sources": [
         {
           "id": "src-1",
-          "name": "Cổng thông tin điện tử UBND Huyện An Nhơn Tây",
-          "organization": "Ủy ban Nhân dân Huyện An Nhơn Tây, TP. Hồ Chí Minh",
+          "name": "Cổng thông tin điện tử UBND Xã An Nhơn Tây",
+          "organization": "Ủy ban Nhân dân Xã An Nhơn Tây, Huyện Củ Chi, TP. Hồ Chí Minh",
           "url": "https://cuchi.hochiminhcity.gov.vn",
           "publishDate": "2026-01-15",
           "verifiedDate": "2026-10-18",

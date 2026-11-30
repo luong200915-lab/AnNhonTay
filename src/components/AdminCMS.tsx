@@ -116,8 +116,8 @@ export const AdminCMS: React.FC<AdminCMSProps> = ({
       sources: editingArticle.sources || [
         {
           id: `src-${Date.now()}`,
-          name: 'Cổng thông tin UBND Huyện An Nhơn Tây',
-          organization: 'UBND Huyện An Nhơn Tây',
+          name: 'Cổng thông tin UBND Xã An Nhơn Tây',
+          organization: 'UBND Xã An Nhơn Tây, Huyện Củ Chi',
           url: 'https://cuchi.hochiminhcity.gov.vn',
           verifiedDate: new Date().toISOString().split('T')[0],
           supportedFacts: ['Dữ liệu đã qua kiểm chứng']

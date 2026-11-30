@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { Article, LocationPoint, MediaItem } from '../types';
 import { filterItemsByQuery } from '../utils/rules';
 import { Search, X, FileText, MapPin, Image as ImageIcon, ArrowRight } from 'lucide-react';
@@ -22,6 +22,15 @@ export const SearchModal: React.FC<SearchModalProps> = ({
 }) => {
   const [query, setQuery] = useState('');
   const [filterType, setFilterType] = useState<'all' | 'articles' | 'locations' | 'media'>('all');
+
+  // Đóng modal khi nhấn ESC
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose();
+    };
+    document.addEventListener('keydown', handleKeyDown);
+    return () => document.removeEventListener('keydown', handleKeyDown);
+  }, [onClose]);
 
   const matchedArticles = filterItemsByQuery(articles, query, ['title', 'summary', 'categoryName', 'tags']);
   const matchedLocations = filterItemsByQuery(locations, query, ['name', 'address', 'categoryName', 'shortDescription']);

@@ -32,7 +32,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenAdmin }) => {
             </p>
 
             <div className="text-xs font-mono text-[#FAF6ED]/70 space-y-1">
-              <div>📍 Địa bàn nghiên cứu: Huyện An Nhơn Tây, TP. Hồ Chí Minh</div>
+              <div>📍 Địa bàn nghiên cứu: Xã An Nhơn Tây, TP. Hồ Chí Minh</div>
               <div>📅 Niên khóa: 2026 — 2027</div>
             </div>
           </div>

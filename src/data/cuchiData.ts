@@ -10,8 +10,8 @@
 export const OFFICIAL_SOURCES: VerificationSource[] = [
   {
     id: "src-1",
-    name: "Cổng thông tin điện tử UBND Huyện An Nhơn Tây",
-    organization: "Ủy ban Nhân dân Huyện An Nhơn Tây, TP. Hồ Chí Minh",
+    name: "Cổng thông tin điện tử UBND Xã An Nhơn Tây",
+    organization: "Ủy ban Nhân dân Xã An Nhơn Tây, Huyện Củ Chi, TP. Hồ Chí Minh",
     url: "https://cuchi.hochiminhcity.gov.vn",
     publishDate: "2026-01-15",
     verifiedDate: "2026-10-18",
@@ -50,7 +50,7 @@ export const OFFICIAL_SOURCES: VerificationSource[] = [
     id: "src-4",
     name: "Cục Di sản Văn hóa Việt Nam",
     organization: "Bộ Văn hóa, Thể thao và Du lịch",
-    url: "http://dsvh.gov.vn",
+    url: "https://dsvh.gov.vn",
     publishDate: "2015-12-23",
     verifiedDate: "2026-10-15",
     supportedFacts: [
@@ -110,7 +110,7 @@ export const INITIAL_ARTICLES: Article[] = [
         "id": "src-4",
         "name": "Cục Di sản Văn hóa Việt Nam",
         "organization": "Bộ Văn hóa, Thể thao và Du lịch",
-        "url": "http://dsvh.gov.vn",
+        "url": "https://dsvh.gov.vn",
         "publishDate": "2015-12-23",
         "verifiedDate": "2026-10-15",
         "supportedFacts": [
@@ -254,8 +254,8 @@ export const INITIAL_ARTICLES: Article[] = [
     "sources": [
       {
         "id": "src-1",
-        "name": "Cổng thông tin điện tử UBND Huyện An Nhơn Tây",
-        "organization": "Ủy ban Nhân dân Huyện An Nhơn Tây, TP. Hồ Chí Minh",
+        "name": "Cổng thông tin điện tử UBND Xã An Nhơn Tây",
+        "organization": "Ủy ban Nhân dân Xã An Nhơn Tây, Huyện Củ Chi, TP. Hồ Chí Minh",
         "url": "https://cuchi.hochiminhcity.gov.vn",
         "publishDate": "2026-01-15",
         "verifiedDate": "2026-10-18",
@@ -315,8 +315,8 @@ export const INITIAL_ARTICLES: Article[] = [
     "sources": [
       {
         "id": "src-1",
-        "name": "Cổng thông tin điện tử UBND Huyện An Nhơn Tây",
-        "organization": "Ủy ban Nhân dân Huyện An Nhơn Tây, TP. Hồ Chí Minh",
+        "name": "Cổng thông tin điện tử UBND Xã An Nhơn Tây",
+        "organization": "Ủy ban Nhân dân Xã An Nhơn Tây, Huyện Củ Chi, TP. Hồ Chí Minh",
         "url": "https://cuchi.hochiminhcity.gov.vn",
         "publishDate": "2026-01-15",
         "verifiedDate": "2026-10-18",
@@ -413,8 +413,8 @@ export const INITIAL_ARTICLES: Article[] = [
     "sources": [
       {
         "id": "src-1",
-        "name": "Cổng thông tin điện tử UBND Huyện An Nhơn Tây",
-        "organization": "Ủy ban Nhân dân Huyện An Nhơn Tây, TP. Hồ Chí Minh",
+        "name": "Cổng thông tin điện tử UBND Xã An Nhơn Tây",
+        "organization": "Ủy ban Nhân dân Xã An Nhơn Tây, Huyện Củ Chi, TP. Hồ Chí Minh",
         "url": "https://cuchi.hochiminhcity.gov.vn",
         "publishDate": "2026-01-15",
         "verifiedDate": "2026-10-18",
@@ -473,8 +473,8 @@ export const INITIAL_ARTICLES: Article[] = [
     "sources": [
       {
         "id": "src-1795156177354",
-        "name": "Cổng thông tin UBND Huyện An Nhơn Tây",
-        "organization": "UBND Huyện An Nhơn Tây",
+        "name": "Cổng thông tin UBND Xã An Nhơn Tây",
+        "organization": "UBND Xã An Nhơn Tây, Huyện Củ Chi",
         "url": "https://cuchi.hochiminhcity.gov.vn",
         "verifiedDate": "2026-11-20",
         "supportedFacts": [
@@ -517,8 +517,8 @@ export const INITIAL_ARTICLES: Article[] = [
     "sources": [
       {
         "id": "src-1794922324395",
-        "name": "Cổng thông tin UBND Huyện An Nhơn Tây",
-        "organization": "UBND Huyện An Nhơn Tây",
+        "name": "Cổng thông tin UBND Xã An Nhơn Tây",
+        "organization": "UBND Xã An Nhơn Tây, Huyện Củ Chi",
         "url": "https://cuchi.hochiminhcity.gov.vn",
         "verifiedDate": "2026-11-17",
         "supportedFacts": [
